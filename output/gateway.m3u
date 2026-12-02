@@ -1,5 +1,5 @@
 #EXTM3U url-tvg="https://zengzifeng.ccwu.cc/output/epg.xml"
-#EXTINF:-1 tvg-id="推送时间" tvg-name="推送时间" group-title="🕒 推送时间",2026-12-03 02:06:24 推送
+#EXTINF:-1 tvg-id="推送时间" tvg-name="推送时间" group-title="🕒 推送时间",2026-12-03 03:06:23 推送
 https://zengzifeng.ccwu.cc/output/media/promo.mp4
 #EXTINF:-1 tvg-id="CCTV-1" tvg-name="CCTV-1" tvg-logo="https://zzf.new.tg/data/logos/lib/81505df17c37.png" group-title="🎯 咪咕直播",CCTV-1
 http://47.103.64.145:8014/608807420
@@ -266,10 +266,6 @@ http://183.16.200.23:55555/udp/239.77.0.175:5146
 #EXTINF:-1 tvg-id="CCTV-3" tvg-name="CCTV-3" tvg-logo="https://zzf.new.tg/data/logos/lib/17e98c89b10c.png" group-title="📺 央视频道",CCTV-3
 http://woc.iiiya.cn:18888/rtp/239.61.3.34:9722
 #EXTINF:-1 tvg-id="CCTV-3" tvg-name="CCTV-3" tvg-logo="https://zzf.new.tg/data/logos/lib/17e98c89b10c.png" group-title="📺 央视频道",CCTV-3
-http://113.95.145.41:8880/udp/239.77.0.169:5146
-#EXTINF:-1 tvg-id="CCTV-3" tvg-name="CCTV-3" tvg-logo="https://zzf.new.tg/data/logos/lib/17e98c89b10c.png" group-title="📺 央视频道",CCTV-3
-http://113.95.145.41:8880/udp/239.77.0.175:5146
-#EXTINF:-1 tvg-id="CCTV-3" tvg-name="CCTV-3" tvg-logo="https://zzf.new.tg/data/logos/lib/17e98c89b10c.png" group-title="📺 央视频道",CCTV-3
 http://naslmd2.myqnapcloud.com:4022/rtp/239.3.1.172:8001
 #EXTINF:-1 tvg-id="CCTV-3" tvg-name="CCTV-3" tvg-logo="https://zzf.new.tg/data/logos/lib/17e98c89b10c.png" group-title="📺 央视频道",CCTV-3
 http://home.szjim.top:4000/udp/239.77.0.175:5146
@@ -279,6 +275,10 @@ http://alist.xicp.fun:52057/rtp/239.69.1.122:10370
 http://183.16.200.23:55555/udp/239.77.0.169:5146
 #EXTINF:-1 tvg-id="CCTV-3" tvg-name="CCTV-3" tvg-logo="https://zzf.new.tg/data/logos/lib/17e98c89b10c.png" group-title="📺 央视频道",CCTV-3
 http://home.szjim.top:4000/udp/239.77.0.169:5146
+#EXTINF:-1 tvg-id="CCTV-3" tvg-name="CCTV-3" tvg-logo="https://zzf.new.tg/data/logos/lib/17e98c89b10c.png" group-title="📺 央视频道",CCTV-3
+http://n2.192372.xyz:8888/rtp/239.3.1.172:8001
+#EXTINF:-1 tvg-id="CCTV-3" tvg-name="CCTV-3" tvg-logo="https://zzf.new.tg/data/logos/lib/17e98c89b10c.png" group-title="📺 央视频道",CCTV-3
+http://hsza.f3322.net:4000/rtp/238.1.78.170:7232
 #EXTINF:-1 tvg-id="CCTV-4" tvg-name="CCTV-4" tvg-logo="https://zzf.new.tg/data/logos/lib/6f4b724e8b2c.png" group-title="📺 央视频道",CCTV-4
 http://vpn.ydcb.top:40000/udp/239.94.0.4:5140
 #EXTINF:-1 tvg-id="CCTV-4" tvg-name="CCTV-4" tvg-logo="https://zzf.new.tg/data/logos/lib/6f4b724e8b2c.png" group-title="📺 央视频道",CCTV-4
@@ -548,7 +548,7 @@ http://183.16.200.23:55555/udp/239.77.1.159:5146
 #EXTINF:-1 tvg-id="CCTV-7" tvg-name="CCTV-7" tvg-logo="https://zzf.new.tg/data/logos/lib/371b61b09eab.png" group-title="📺 央视频道",CCTV-7
 http://124.66.96.69:5105/rtp/239.254.96.125:7104
 #EXTINF:-1 tvg-id="CCTV-7" tvg-name="CCTV-7" tvg-logo="https://zzf.new.tg/data/logos/lib/371b61b09eab.png" group-title="📺 央视频道",CCTV-7
-http://113.95.145.41:8880/udp/239.77.1.159:5146
+http://123.122.160.46:23234/rtp/239.3.1.61:8104
 #EXTINF:-1 tvg-id="CCTV-8" tvg-name="CCTV-8" tvg-logo="https://zzf.new.tg/data/logos/lib/100e00389a3a.png" group-title="📺 央视频道",CCTV-8
 http://219.145.59.166:8888/tsfile/live/1018_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="CCTV-8" tvg-name="CCTV-8" tvg-logo="https://zzf.new.tg/data/logos/lib/100e00389a3a.png" group-title="📺 央视频道",CCTV-8
@@ -586,7 +586,7 @@ http://113.121.35.95:8989/tsfile/live/0008_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="CCTV-8" tvg-name="CCTV-8" tvg-logo="https://zzf.new.tg/data/logos/lib/100e00389a3a.png" group-title="📺 央视频道",CCTV-8
 http://tools.hnwsx.cn:802/udp/239.76.246.158:1234
 #EXTINF:-1 tvg-id="CCTV-8" tvg-name="CCTV-8" tvg-logo="https://zzf.new.tg/data/logos/lib/100e00389a3a.png" group-title="📺 央视频道",CCTV-8
-http://113.95.145.41:8880/udp/239.77.0.172:5146
+http://vpn.jk960.cn:8686/udp/239.77.0.172:5146
 #EXTINF:-1 tvg-id="CCTV-9" tvg-name="CCTV-9" tvg-logo="https://zzf.new.tg/data/logos/lib/390a4b65674c.png" group-title="📺 央视频道",CCTV-9
 http://111.193.236.179:8888/rtp/239.3.1.62:8112
 #EXTINF:-1 tvg-id="CCTV-9" tvg-name="CCTV-9" tvg-logo="https://zzf.new.tg/data/logos/lib/390a4b65674c.png" group-title="📺 央视频道",CCTV-9
@@ -616,8 +616,6 @@ http://124.66.96.69:5105/rtp/239.254.96.126:7112
 #EXTINF:-1 tvg-id="CCTV-9" tvg-name="CCTV-9" tvg-logo="https://zzf.new.tg/data/logos/lib/390a4b65674c.png" group-title="📺 央视频道",CCTV-9
 http://tools.hnwsx.cn:802/udp/239.76.246.159:1234
 #EXTINF:-1 tvg-id="CCTV-9" tvg-name="CCTV-9" tvg-logo="https://zzf.new.tg/data/logos/lib/390a4b65674c.png" group-title="📺 央视频道",CCTV-9
-http://113.95.145.41:8880/udp/239.77.1.160:5146
-#EXTINF:-1 tvg-id="CCTV-9" tvg-name="CCTV-9" tvg-logo="https://zzf.new.tg/data/logos/lib/390a4b65674c.png" group-title="📺 央视频道",CCTV-9
 http://www.3872327.top:1225/rtp/239.69.1.104:10262
 #EXTINF:-1 tvg-id="CCTV-9" tvg-name="CCTV-9" tvg-logo="https://zzf.new.tg/data/logos/lib/390a4b65674c.png" group-title="📺 央视频道",CCTV-9
 http://linlian123.top:4022/udp/239.77.1.160:5146
@@ -625,6 +623,8 @@ http://linlian123.top:4022/udp/239.77.1.160:5146
 http://n2.192372.xyz:8888/rtp/239.3.1.62:8112
 #EXTINF:-1 tvg-id="CCTV-9" tvg-name="CCTV-9" tvg-logo="https://zzf.new.tg/data/logos/lib/390a4b65674c.png" group-title="📺 央视频道",CCTV-9
 http://home.szjim.top:4000/udp/239.77.1.160:5146
+#EXTINF:-1 tvg-id="CCTV-9" tvg-name="CCTV-9" tvg-logo="https://zzf.new.tg/data/logos/lib/390a4b65674c.png" group-title="📺 央视频道",CCTV-9
+http://remote.jackye.site:8000/rtp/239.61.2.172:9020
 #EXTINF:-1 tvg-id="CCTV-10" tvg-name="CCTV-10" tvg-logo="https://zzf.new.tg/data/logos/lib/5e33d45cd6a4.png" group-title="📺 央视频道",CCTV-10
 http://113.121.35.95:8989/tsfile/live/0010_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="CCTV-10" tvg-name="CCTV-10" tvg-logo="https://zzf.new.tg/data/logos/lib/5e33d45cd6a4.png" group-title="📺 央视频道",CCTV-10
@@ -776,9 +776,9 @@ http://slq888.cn:9999/udp/233.50.200.97:5140
 #EXTINF:-1 tvg-id="CCTV-13" tvg-name="CCTV-13" tvg-logo="https://zzf.new.tg/data/logos/lib/7cb318300bc8.png" group-title="📺 央视频道",CCTV-13
 http://tools.hnwsx.cn:802/udp/239.76.253.93:9000
 #EXTINF:-1 tvg-id="CCTV-13" tvg-name="CCTV-13" tvg-logo="https://zzf.new.tg/data/logos/lib/7cb318300bc8.png" group-title="📺 央视频道",CCTV-13
-http://113.95.145.41:8880/udp/239.253.43.196:5146
-#EXTINF:-1 tvg-id="CCTV-13" tvg-name="CCTV-13" tvg-logo="https://zzf.new.tg/data/logos/lib/7cb318300bc8.png" group-title="📺 央视频道",CCTV-13
 http://slq888.cn:9999/udp/233.50.201.246:5140
+#EXTINF:-1 tvg-id="CCTV-13" tvg-name="CCTV-13" tvg-logo="https://zzf.new.tg/data/logos/lib/7cb318300bc8.png" group-title="📺 央视频道",CCTV-13
+http://naslmd2.myqnapcloud.com:4022/rtp/239.3.1.124:8128
 #EXTINF:-1 tvg-id="CCTV-14" tvg-name="CCTV-14" tvg-logo="https://zzf.new.tg/data/logos/lib/9f07b42cff38.png" group-title="📺 央视频道",CCTV-14
 http://113.121.35.95:8989/tsfile/live/0014_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="CCTV-14" tvg-name="CCTV-14" tvg-logo="https://zzf.new.tg/data/logos/lib/9f07b42cff38.png" group-title="📺 央视频道",CCTV-14
@@ -936,7 +936,7 @@ http://124.66.96.69:5105/rtp/239.254.96.57:8204
 #EXTINF:-1 tvg-id="CCTV-17" tvg-name="CCTV-17" tvg-logo="https://zzf.new.tg/data/logos/lib/cdb6d3f6df66.png" group-title="📺 央视频道",CCTV-17
 http://family-ph.vividnian.com:8188/udp/233.50.200.113:5140
 #EXTINF:-1 tvg-id="CCTV-17" tvg-name="CCTV-17" tvg-logo="https://zzf.new.tg/data/logos/lib/cdb6d3f6df66.png" group-title="📺 央视频道",CCTV-17
-http://113.95.145.41:8880/udp/239.77.1.121:5146
+http://www.3872327.top:1225/rtp/239.69.1.152:10548
 #EXTINF:-1 tvg-id="CETV-1" tvg-name="CETV-1" tvg-logo="https://zzf.new.tg/data/logos/lib/504247d45e19.png" group-title="📺 央视频道",CETV-1
 http://www.ct123.online:8188/rtp/239.69.1.110:10298
 #EXTINF:-1 tvg-id="CETV-1" tvg-name="CETV-1" tvg-logo="https://zzf.new.tg/data/logos/lib/504247d45e19.png" group-title="📺 央视频道",CETV-1
@@ -1106,8 +1106,6 @@ http://zjhuct.icu:8889/udp/233.50.201.126:5140
 #EXTINF:-1 tvg-id="CGTN" tvg-name="CGTN" tvg-logo="https://zzf.new.tg/data/logos/lib/15cd42d2551b.png" group-title="📺 央视频道",CGTN
 http://linlian123.top:4022/udp/239.77.1.27:5146
 #EXTINF:-1 tvg-id="CGTN" tvg-name="CGTN" tvg-logo="https://zzf.new.tg/data/logos/lib/15cd42d2551b.png" group-title="📺 央视频道",CGTN
-http://113.95.145.41:8880/udp/239.77.0.45:5146
-#EXTINF:-1 tvg-id="CGTN" tvg-name="CGTN" tvg-logo="https://zzf.new.tg/data/logos/lib/15cd42d2551b.png" group-title="📺 央视频道",CGTN
 http://net.manyee.net:18888/udp/239.77.0.45:5146
 #EXTINF:-1 tvg-id="CGTN" tvg-name="CGTN" tvg-logo="https://zzf.new.tg/data/logos/lib/15cd42d2551b.png" group-title="📺 央视频道",CGTN
 http://vpn.jk960.cn:8686/udp/239.77.0.45:5146
@@ -1116,9 +1114,11 @@ http://122.246.146.9:7777/udp/233.50.201.126:5140
 #EXTINF:-1 tvg-id="CGTN" tvg-name="CGTN" tvg-logo="https://zzf.new.tg/data/logos/lib/15cd42d2551b.png" group-title="📺 央视频道",CGTN
 http://woc.iiiya.cn:18888/rtp/239.61.2.19:8108
 #EXTINF:-1 tvg-id="CGTN" tvg-name="CGTN" tvg-logo="https://zzf.new.tg/data/logos/lib/15cd42d2551b.png" group-title="📺 央视频道",CGTN
-http://113.95.145.41:8880/udp/239.77.1.27:5146
-#EXTINF:-1 tvg-id="CGTN" tvg-name="CGTN" tvg-logo="https://zzf.new.tg/data/logos/lib/15cd42d2551b.png" group-title="📺 央视频道",CGTN
 http://e1.woc.iiiya.cn:18888/rtp/239.61.2.19:8108
+#EXTINF:-1 tvg-id="CGTN" tvg-name="CGTN" tvg-logo="https://zzf.new.tg/data/logos/lib/15cd42d2551b.png" group-title="📺 央视频道",CGTN
+http://home.szjim.top:4000/udp/239.77.0.45:5146
+#EXTINF:-1 tvg-id="CGTN" tvg-name="CGTN" tvg-logo="https://zzf.new.tg/data/logos/lib/15cd42d2551b.png" group-title="📺 央视频道",CGTN
+http://home.szjim.top:4000/udp/239.77.1.27:5146
 #EXTINF:-1 tvg-id="CGTN俄语" tvg-name="CGTN俄语" tvg-logo="https://zzf.new.tg/data/logos/lib/8223647c2bac.png" group-title="📺 央视频道",CGTN俄语
 http://vpn.jk960.cn:8686/udp/239.253.43.201:5146
 #EXTINF:-1 tvg-id="CGTN俄语" tvg-name="CGTN俄语" tvg-logo="https://zzf.new.tg/data/logos/lib/8223647c2bac.png" group-title="📺 央视频道",CGTN俄语
@@ -1154,9 +1154,9 @@ http://naslmd2.myqnapcloud.com:4022/rtp/239.3.1.220:4220
 #EXTINF:-1 tvg-id="CGTN俄语" tvg-name="CGTN俄语" tvg-logo="https://zzf.new.tg/data/logos/lib/8223647c2bac.png" group-title="📺 央视频道",CGTN俄语
 http://n2.192372.xyz:8888/rtp/239.3.1.220:4220
 #EXTINF:-1 tvg-id="CGTN俄语" tvg-name="CGTN俄语" tvg-logo="https://zzf.new.tg/data/logos/lib/8223647c2bac.png" group-title="📺 央视频道",CGTN俄语
-http://113.95.145.41:8880/udp/239.253.43.201:5146
-#EXTINF:-1 tvg-id="CGTN俄语" tvg-name="CGTN俄语" tvg-logo="https://zzf.new.tg/data/logos/lib/8223647c2bac.png" group-title="📺 央视频道",CGTN俄语
 http://tv.zhangzp.top:4022/udp/239.125.2.203:4120
+#EXTINF:-1 tvg-id="CGTN俄语" tvg-name="CGTN俄语" tvg-logo="https://zzf.new.tg/data/logos/lib/8223647c2bac.png" group-title="📺 央视频道",CGTN俄语
+http://woc.iiiya.cn:18888/rtp/239.61.3.45:9788
 #EXTINF:-1 tvg-id="CGTN法语" tvg-name="CGTN法语" tvg-logo="https://zzf.new.tg/data/logos/lib/27ff3a89de11.png" group-title="📺 央视频道",CGTN法语
 http://61.49.164.102:1314/rtp/239.3.1.218:4220
 #EXTINF:-1 tvg-id="CGTN法语" tvg-name="CGTN法语" tvg-logo="https://zzf.new.tg/data/logos/lib/27ff3a89de11.png" group-title="📺 央视频道",CGTN法语
@@ -2914,17 +2914,15 @@ http://124.66.96.69:5105/rtp/239.254.96.56:7432
 #EXTINF:-1 tvg-id="CCTV-4K" tvg-name="CCTV-4K" tvg-logo="https://zzf.new.tg/data/logos/lib/456479b1cc03.png" group-title="🎬 4K节目",CCTV-4K
 http://home.szjim.top:4000/udp/239.77.1.180:5146
 #EXTINF:-1 tvg-id="CCTV-4K" tvg-name="CCTV-4K" tvg-logo="https://zzf.new.tg/data/logos/lib/456479b1cc03.png" group-title="🎬 4K节目",CCTV-4K
-http://113.95.145.41:8880/udp/239.77.1.180:5146
-#EXTINF:-1 tvg-id="CCTV-4K" tvg-name="CCTV-4K" tvg-logo="https://zzf.new.tg/data/logos/lib/456479b1cc03.png" group-title="🎬 4K节目",CCTV-4K
 http://60.13.87.102:5105/rtp/239.254.96.56:7432
 #EXTINF:-1 tvg-id="CCTV-4K" tvg-name="CCTV-4K" tvg-logo="https://zzf.new.tg/data/logos/lib/456479b1cc03.png" group-title="🎬 4K节目",CCTV-4K
 http://cloud.sunrisecom.wang:8888/rtp/233.18.204.204:5140
 #EXTINF:-1 tvg-id="CCTV-4K" tvg-name="CCTV-4K" tvg-logo="https://zzf.new.tg/data/logos/lib/456479b1cc03.png" group-title="🎬 4K节目",CCTV-4K
 http://www.3872327.top:1225/rtp/239.69.1.111:10304
+#EXTINF:-1 tvg-id="CCTV-4K" tvg-name="CCTV-4K" tvg-logo="https://zzf.new.tg/data/logos/lib/456479b1cc03.png" group-title="🎬 4K节目",CCTV-4K
+http://wsc2007123.myds.me:30100/rtp/233.18.204.188:5140
 #EXTINF:-1 tvg-id="CCTV-4K 4K50p" tvg-name="CCTV-4K 4K50p" tvg-logo="https://zzf.new.tg/data/logos/lib/6f4b724e8b2c.png" group-title="🎬 4K节目",CCTV-4K 4K50p
 http://home.szjim.top:4000/udp/239.77.0.174:5146
-#EXTINF:-1 tvg-id="CCTV-4K 4K50p" tvg-name="CCTV-4K 4K50p" tvg-logo="https://zzf.new.tg/data/logos/lib/6f4b724e8b2c.png" group-title="🎬 4K节目",CCTV-4K 4K50p
-http://113.95.145.41:8880/udp/239.77.0.174:5146
 #EXTINF:-1 tvg-id="CCTV-4K 4K50p" tvg-name="CCTV-4K 4K50p" tvg-logo="https://zzf.new.tg/data/logos/lib/6f4b724e8b2c.png" group-title="🎬 4K节目",CCTV-4K 4K50p
 http://xhyx.gz.cn:1698/udp/239.77.0.174:5146
 #EXTINF:-1 tvg-id="CCTV-4K 4K50p" tvg-name="CCTV-4K 4K50p" tvg-logo="https://zzf.new.tg/data/logos/lib/6f4b724e8b2c.png" group-title="🎬 4K节目",CCTV-4K 4K50p
@@ -2966,9 +2964,9 @@ http://tools.hnwsx.cn:802/udp/239.76.246.214:1234
 #EXTINF:-1 tvg-id="CCTV16 4K" tvg-name="CCTV16 4K" tvg-logo="https://zzf.new.tg/data/logos/lib/543274d57b3b.png" group-title="🎬 4K节目",CCTV16 4K
 http://101.68.56.165:8188/rtp/233.50.201.63:5140
 #EXTINF:-1 tvg-id="CCTV16 4K" tvg-name="CCTV16 4K" tvg-logo="https://zzf.new.tg/data/logos/lib/543274d57b3b.png" group-title="🎬 4K节目",CCTV16 4K
-http://113.95.145.41:8880/udp/239.77.0.165:5146
-#EXTINF:-1 tvg-id="CCTV16 4K" tvg-name="CCTV16 4K" tvg-logo="https://zzf.new.tg/data/logos/lib/543274d57b3b.png" group-title="🎬 4K节目",CCTV16 4K
 http://60.13.87.102:5105/rtp/239.254.96.170:8206
+#EXTINF:-1 tvg-id="CCTV16 4K" tvg-name="CCTV16 4K" tvg-logo="https://zzf.new.tg/data/logos/lib/543274d57b3b.png" group-title="🎬 4K节目",CCTV16 4K
+http://jellyfin.eversouthhangzhou.com.cn:8188/rtp/233.50.201.63:5140
 #EXTINF:-1 tvg-id="东方卫视4K" tvg-name="东方卫视4K" tvg-logo="https://zzf.new.tg/data/logos/lib/08f03c1a2d88.png" group-title="🎬 4K节目",东方卫视4K
 http://wsc2007123.myds.me:30100/rtp/233.18.204.224:5140
 #EXTINF:-1 tvg-id="东方卫视4K" tvg-name="东方卫视4K" tvg-logo="https://zzf.new.tg/data/logos/lib/08f03c1a2d88.png" group-title="🎬 4K节目",东方卫视4K
@@ -3042,8 +3040,6 @@ http://bit.famcloud.top:9878/rtp/239.3.1.140:8001
 #EXTINF:-1 tvg-id="北京卫视4K" tvg-name="北京卫视4K" tvg-logo="https://zzf.new.tg/data/logos/lib/1d09bca501de.png" group-title="🎬 4K节目",北京卫视4K
 http://vpn.famcloud.top:9878/rtp/239.3.1.140:8001
 #EXTINF:-1 tvg-id="北京卫视4K" tvg-name="北京卫视4K" tvg-logo="https://zzf.new.tg/data/logos/lib/1d09bca501de.png" group-title="🎬 4K节目",北京卫视4K
-http://113.95.145.41:8880/udp/239.77.0.153:5146
-#EXTINF:-1 tvg-id="北京卫视4K" tvg-name="北京卫视4K" tvg-logo="https://zzf.new.tg/data/logos/lib/1d09bca501de.png" group-title="🎬 4K节目",北京卫视4K
 http://183.16.200.23:55555/udp/239.77.0.153:5146
 #EXTINF:-1 tvg-id="北京卫视4K" tvg-name="北京卫视4K" tvg-logo="https://zzf.new.tg/data/logos/lib/1d09bca501de.png" group-title="🎬 4K节目",北京卫视4K
 http://wsc2007123.myds.me:30100/rtp/233.18.204.209:5140
@@ -3061,12 +3057,12 @@ http://rfx2025.shunderen.top:2345/udp/239.77.0.2:5146
 http://183.16.200.23:55555/udp/239.77.0.3:5146
 #EXTINF:-1 tvg-id="北京卫视4K" tvg-name="北京卫视4K" tvg-logo="https://zzf.new.tg/data/logos/lib/1d09bca501de.png" group-title="🎬 4K节目",北京卫视4K
 http://183.16.200.23:55555/udp/239.77.1.13:5146
+#EXTINF:-1 tvg-id="北京卫视4K" tvg-name="北京卫视4K" tvg-logo="https://zzf.new.tg/data/logos/lib/1d09bca501de.png" group-title="🎬 4K节目",北京卫视4K
+http://tools.hnwsx.cn:802/udp/239.76.246.246:1234
 #EXTINF:-1 tvg-id="南国都市4K" tvg-name="南国都市4K" tvg-logo="https://zzf.new.tg/data/logos/lib/318adcee8199.png" group-title="🎬 4K节目",南国都市4K
 http://183.16.200.23:55555/udp/239.253.43.99:5146
 #EXTINF:-1 tvg-id="南国都市4K" tvg-name="南国都市4K" tvg-logo="https://zzf.new.tg/data/logos/lib/318adcee8199.png" group-title="🎬 4K节目",南国都市4K
 http://rfx2025.shunderen.top:2345/udp/239.253.43.99:5146
-#EXTINF:-1 tvg-id="南国都市4K" tvg-name="南国都市4K" tvg-logo="https://zzf.new.tg/data/logos/lib/318adcee8199.png" group-title="🎬 4K节目",南国都市4K
-http://113.95.145.41:8880/udp/239.253.43.99:5146
 #EXTINF:-1 tvg-id="南国都市4K" tvg-name="南国都市4K" tvg-logo="https://zzf.new.tg/data/logos/lib/318adcee8199.png" group-title="🎬 4K节目",南国都市4K
 http://home.szjim.top:4000/udp/239.253.43.99:5146
 #EXTINF:-1 tvg-id="南国都市4K" tvg-name="南国都市4K" tvg-logo="https://zzf.new.tg/data/logos/lib/318adcee8199.png" group-title="🎬 4K节目",南国都市4K
@@ -3110,9 +3106,9 @@ http://tools.hnwsx.cn:802/udp/239.76.254.232:9000
 #EXTINF:-1 tvg-id="四川卫视4K" tvg-name="四川卫视4K" tvg-logo="https://zzf.new.tg/data/logos/lib/8873a0fa6400.png" group-title="🎬 4K节目",四川卫视4K
 http://61.49.164.102:1314/rtp/239.3.1.131:3001
 #EXTINF:-1 tvg-id="四川卫视4K" tvg-name="四川卫视4K" tvg-logo="https://zzf.new.tg/data/logos/lib/8873a0fa6400.png" group-title="🎬 4K节目",四川卫视4K
-http://113.95.145.41:8880/udp/239.77.0.60:5146
-#EXTINF:-1 tvg-id="四川卫视4K" tvg-name="四川卫视4K" tvg-logo="https://zzf.new.tg/data/logos/lib/8873a0fa6400.png" group-title="🎬 4K节目",四川卫视4K
 http://naslmd2.myqnapcloud.com:4022/rtp/239.3.1.131:3001
+#EXTINF:-1 tvg-id="四川卫视4K" tvg-name="四川卫视4K" tvg-logo="https://zzf.new.tg/data/logos/lib/8873a0fa6400.png" group-title="🎬 4K节目",四川卫视4K
+http://www.3872327.top:1225/rtp/239.69.1.28:9808
 #EXTINF:-1 tvg-id="山东卫视4K" tvg-name="山东卫视4K" tvg-logo="https://zzf.new.tg/data/logos/lib/cd4c552e46f5.png" group-title="🎬 4K节目",山东卫视4K
 http://221.232.103.236:10001/rtp/239.69.1.26:9796
 #EXTINF:-1 tvg-id="山东卫视4K" tvg-name="山东卫视4K" tvg-logo="https://zzf.new.tg/data/logos/lib/cd4c552e46f5.png" group-title="🎬 4K节目",山东卫视4K
@@ -3150,9 +3146,9 @@ http://tools.hnwsx.cn:802/udp/239.76.254.230:9000
 #EXTINF:-1 tvg-id="山东卫视4K" tvg-name="山东卫视4K" tvg-logo="https://zzf.new.tg/data/logos/lib/cd4c552e46f5.png" group-title="🎬 4K节目",山东卫视4K
 http://n2.192372.xyz:8888/rtp/239.3.1.144:3005
 #EXTINF:-1 tvg-id="山东卫视4K" tvg-name="山东卫视4K" tvg-logo="https://zzf.new.tg/data/logos/lib/cd4c552e46f5.png" group-title="🎬 4K节目",山东卫视4K
-http://113.95.145.41:8880/udp/239.77.0.61:5146
-#EXTINF:-1 tvg-id="山东卫视4K" tvg-name="山东卫视4K" tvg-logo="https://zzf.new.tg/data/logos/lib/cd4c552e46f5.png" group-title="🎬 4K节目",山东卫视4K
 http://www.3872327.top:1225/rtp/239.69.2.38:11382
+#EXTINF:-1 tvg-id="山东卫视4K" tvg-name="山东卫视4K" tvg-logo="https://zzf.new.tg/data/logos/lib/cd4c552e46f5.png" group-title="🎬 4K节目",山东卫视4K
+http://home.szjim.top:4000/udp/239.77.0.61:5146
 #EXTINF:-1 tvg-id="广东卫视4K" tvg-name="广东卫视4K" tvg-logo="https://zzf.new.tg/data/logos/lib/0d77ae0569c8.png" group-title="🎬 4K节目",广东卫视4K
 http://1266.kshome1266.top:8701/rtp/233.18.204.218:5140
 #EXTINF:-1 tvg-id="广东卫视4K" tvg-name="广东卫视4K" tvg-logo="https://zzf.new.tg/data/logos/lib/0d77ae0569c8.png" group-title="🎬 4K节目",广东卫视4K
@@ -3184,15 +3180,15 @@ http://113.205.183.157:8001/udp/225.0.4.102:7980
 #EXTINF:-1 tvg-id="广东卫视4K" tvg-name="广东卫视4K" tvg-logo="https://zzf.new.tg/data/logos/lib/0d77ae0569c8.png" group-title="🎬 4K节目",广东卫视4K
 http://home.szjim.top:4000/udp/239.77.0.66:5146
 #EXTINF:-1 tvg-id="广东卫视4K" tvg-name="广东卫视4K" tvg-logo="https://zzf.new.tg/data/logos/lib/0d77ae0569c8.png" group-title="🎬 4K节目",广东卫视4K
-http://113.95.145.41:8880/udp/239.77.0.65:5146
-#EXTINF:-1 tvg-id="广东卫视4K" tvg-name="广东卫视4K" tvg-logo="https://zzf.new.tg/data/logos/lib/0d77ae0569c8.png" group-title="🎬 4K节目",广东卫视4K
 http://60.13.87.102:5105/rtp/239.254.96.159:8220
 #EXTINF:-1 tvg-id="广东卫视4K" tvg-name="广东卫视4K" tvg-logo="https://zzf.new.tg/data/logos/lib/0d77ae0569c8.png" group-title="🎬 4K节目",广东卫视4K
 http://113.205.167.22:8003/udp/225.0.4.102:7980
 #EXTINF:-1 tvg-id="广东卫视4K" tvg-name="广东卫视4K" tvg-logo="https://zzf.new.tg/data/logos/lib/0d77ae0569c8.png" group-title="🎬 4K节目",广东卫视4K
-http://113.95.145.41:8880/udp/239.77.0.66:5146
-#EXTINF:-1 tvg-id="广东卫视4K" tvg-name="广东卫视4K" tvg-logo="https://zzf.new.tg/data/logos/lib/0d77ae0569c8.png" group-title="🎬 4K节目",广东卫视4K
 http://home.szjim.top:4000/udp/239.77.0.65:5146
+#EXTINF:-1 tvg-id="广东卫视4K" tvg-name="广东卫视4K" tvg-logo="https://zzf.new.tg/data/logos/lib/0d77ae0569c8.png" group-title="🎬 4K节目",广东卫视4K
+http://110.7.128.84:4022/udp/239.125.1.224:4120
+#EXTINF:-1 tvg-id="广东卫视4K" tvg-name="广东卫视4K" tvg-logo="https://zzf.new.tg/data/logos/lib/0d77ae0569c8.png" group-title="🎬 4K节目",广东卫视4K
+http://www.3872327.top:1225/rtp/239.69.2.27:11316
 #EXTINF:-1 tvg-id="广东综艺4K" tvg-name="广东综艺4K" tvg-logo="https://zzf.new.tg/data/logos/lib/727e4e4b613e.png" group-title="🎬 4K节目",广东综艺4K
 http://183.16.200.23:55555/udp/239.77.0.245:5146
 #EXTINF:-1 tvg-id="广东综艺4K" tvg-name="广东综艺4K" tvg-logo="https://zzf.new.tg/data/logos/lib/727e4e4b613e.png" group-title="🎬 4K节目",广东综艺4K
@@ -3210,8 +3206,6 @@ http://vpn.jk960.cn:8686/udp/239.77.0.244:5146
 #EXTINF:-1 tvg-id="广东综艺4K" tvg-name="广东综艺4K" tvg-logo="https://zzf.new.tg/data/logos/lib/727e4e4b613e.png" group-title="🎬 4K节目",广东综艺4K
 http://rfx2025.shunderen.top:2345/udp/239.77.0.245:5146
 #EXTINF:-1 tvg-id="广东综艺4K" tvg-name="广东综艺4K" tvg-logo="https://zzf.new.tg/data/logos/lib/727e4e4b613e.png" group-title="🎬 4K节目",广东综艺4K
-http://113.95.145.41:8880/udp/239.77.0.245:5146
-#EXTINF:-1 tvg-id="广东综艺4K" tvg-name="广东综艺4K" tvg-logo="https://zzf.new.tg/data/logos/lib/727e4e4b613e.png" group-title="🎬 4K节目",广东综艺4K
 http://linlian123.top:4022/udp/239.77.0.245:5146
 #EXTINF:-1 tvg-id="广东综艺4K" tvg-name="广东综艺4K" tvg-logo="https://zzf.new.tg/data/logos/lib/727e4e4b613e.png" group-title="🎬 4K节目",广东综艺4K
 http://linlian123.top:4022/udp/239.77.0.244:5146
@@ -3219,10 +3213,6 @@ http://linlian123.top:4022/udp/239.77.0.244:5146
 http://rfx2025.shunderen.top:2345/udp/239.77.1.237:5146
 #EXTINF:-1 tvg-id="广东综艺4K" tvg-name="广东综艺4K" tvg-logo="https://zzf.new.tg/data/logos/lib/727e4e4b613e.png" group-title="🎬 4K节目",广东综艺4K
 http://home.szjim.top:4000/udp/239.77.1.237:5146
-#EXTINF:-1 tvg-id="广东综艺4K" tvg-name="广东综艺4K" tvg-logo="https://zzf.new.tg/data/logos/lib/727e4e4b613e.png" group-title="🎬 4K节目",广东综艺4K
-http://113.95.145.41:8880/udp/239.77.0.244:5146
-#EXTINF:-1 tvg-id="广东综艺4K" tvg-name="广东综艺4K" tvg-logo="https://zzf.new.tg/data/logos/lib/727e4e4b613e.png" group-title="🎬 4K节目",广东综艺4K
-http://113.95.145.41:8880/udp/239.77.1.237:5146
 #EXTINF:-1 tvg-id="广东综艺4K" tvg-name="广东综艺4K" tvg-logo="https://zzf.new.tg/data/logos/lib/727e4e4b613e.png" group-title="🎬 4K节目",广东综艺4K
 http://home.szjim.top:4000/udp/239.77.0.244:5146
 #EXTINF:-1 tvg-id="广东综艺4K" tvg-name="广东综艺4K" tvg-logo="https://zzf.new.tg/data/logos/lib/727e4e4b613e.png" group-title="🎬 4K节目",广东综艺4K
@@ -3233,8 +3223,12 @@ http://net.manyee.net:18888/udp/239.77.0.244:5146
 http://net.manyee.net:18888/udp/239.77.0.245:5146
 #EXTINF:-1 tvg-id="广东综艺4K" tvg-name="广东综艺4K" tvg-logo="https://zzf.new.tg/data/logos/lib/727e4e4b613e.png" group-title="🎬 4K节目",广东综艺4K
 http://net.manyee.net:18888/udp/239.77.1.237:5146
-#EXTINF:-1 tvg-id="广东综艺 4K50p" tvg-name="广东综艺 4K50p" tvg-logo="https://zzf.new.tg/data/logos/lib/727e4e4b613e.png" group-title="🎬 4K节目",广东综艺 4K50p
-http://113.95.145.41:8880/udp/239.77.1.236:5146
+#EXTINF:-1 tvg-id="广东综艺4K" tvg-name="广东综艺4K" tvg-logo="https://zzf.new.tg/data/logos/lib/727e4e4b613e.png" group-title="🎬 4K节目",广东综艺4K
+http://xhyx.gz.cn:1698/udp/239.77.0.244:5146
+#EXTINF:-1 tvg-id="广东综艺4K" tvg-name="广东综艺4K" tvg-logo="https://zzf.new.tg/data/logos/lib/727e4e4b613e.png" group-title="🎬 4K节目",广东综艺4K
+http://xhyx.gz.cn:1698/udp/239.77.0.245:5146
+#EXTINF:-1 tvg-id="广东综艺4K" tvg-name="广东综艺4K" tvg-logo="https://zzf.new.tg/data/logos/lib/727e4e4b613e.png" group-title="🎬 4K节目",广东综艺4K
+http://xhyx.gz.cn:1698/udp/239.77.1.237:5146
 #EXTINF:-1 tvg-id="广东综艺 4K50p" tvg-name="广东综艺 4K50p" tvg-logo="https://zzf.new.tg/data/logos/lib/727e4e4b613e.png" group-title="🎬 4K节目",广东综艺 4K50p
 http://linlian123.top:4022/udp/239.77.1.236:5146
 #EXTINF:-1 tvg-id="广东综艺 4K50p" tvg-name="广东综艺 4K50p" tvg-logo="https://zzf.new.tg/data/logos/lib/727e4e4b613e.png" group-title="🎬 4K节目",广东综艺 4K50p
@@ -3316,8 +3310,6 @@ http://tools.hnwsx.cn:802/udp/239.76.254.218:9000
 #EXTINF:-1 tvg-id="江苏卫视4K" tvg-name="江苏卫视4K" tvg-logo="https://zzf.new.tg/data/logos/lib/9ab7a83fce2b.png" group-title="🎬 4K节目",江苏卫视4K
 http://alist.xicp.fun:52057/rtp/239.69.2.36:11370
 #EXTINF:-1 tvg-id="江苏卫视4K" tvg-name="江苏卫视4K" tvg-logo="https://zzf.new.tg/data/logos/lib/9ab7a83fce2b.png" group-title="🎬 4K节目",江苏卫视4K
-http://113.95.145.41:8880/udp/239.77.0.57:5146
-#EXTINF:-1 tvg-id="江苏卫视4K" tvg-name="江苏卫视4K" tvg-logo="https://zzf.new.tg/data/logos/lib/9ab7a83fce2b.png" group-title="🎬 4K节目",江苏卫视4K
 http://home.szjim.top:4000/udp/239.77.0.57:5146
 #EXTINF:-1 tvg-id="江苏卫视4K" tvg-name="江苏卫视4K" tvg-logo="https://zzf.new.tg/data/logos/lib/9ab7a83fce2b.png" group-title="🎬 4K节目",江苏卫视4K
 http://n2.192372.xyz:8888/rtp/239.3.1.113:3003
@@ -3325,6 +3317,8 @@ http://n2.192372.xyz:8888/rtp/239.3.1.113:3003
 http://www.3872327.top:1225/rtp/239.69.1.24:9784
 #EXTINF:-1 tvg-id="江苏卫视4K" tvg-name="江苏卫视4K" tvg-logo="https://zzf.new.tg/data/logos/lib/9ab7a83fce2b.png" group-title="🎬 4K节目",江苏卫视4K
 http://175.0.79.127:8888/udp/239.76.254.216:9000
+#EXTINF:-1 tvg-id="江苏卫视4K" tvg-name="江苏卫视4K" tvg-logo="https://zzf.new.tg/data/logos/lib/9ab7a83fce2b.png" group-title="🎬 4K节目",江苏卫视4K
+http://www.3872327.top:1225/rtp/239.69.2.36:11370
 #EXTINF:-1 tvg-id="河南卫视4K" tvg-name="河南卫视4K" tvg-logo="https://zzf.new.tg/data/logos/lib/5360cbb6453f.png" group-title="🎬 4K节目",河南卫视4K
 http://www.siyao.xin:4000/rtp/225.1.4.254:1300
 #EXTINF:-1 tvg-id="浙江卫视4K" tvg-name="浙江卫视4K" tvg-logo="https://zzf.new.tg/data/logos/lib/a12a07484c8f.png" group-title="🎬 4K节目",浙江卫视4K
@@ -3362,11 +3356,11 @@ http://n2.192372.xyz:8888/rtp/239.3.1.114:3004
 #EXTINF:-1 tvg-id="浙江卫视4K" tvg-name="浙江卫视4K" tvg-logo="https://zzf.new.tg/data/logos/lib/a12a07484c8f.png" group-title="🎬 4K节目",浙江卫视4K
 http://home.szjim.top:4000/udp/239.77.0.58:5146
 #EXTINF:-1 tvg-id="浙江卫视4K" tvg-name="浙江卫视4K" tvg-logo="https://zzf.new.tg/data/logos/lib/a12a07484c8f.png" group-title="🎬 4K节目",浙江卫视4K
-http://113.95.145.41:8880/udp/239.77.0.58:5146
-#EXTINF:-1 tvg-id="浙江卫视4K" tvg-name="浙江卫视4K" tvg-logo="https://zzf.new.tg/data/logos/lib/a12a07484c8f.png" group-title="🎬 4K节目",浙江卫视4K
 http://123.117.173.7:8118/rtp/239.3.1.114:3004
 #EXTINF:-1 tvg-id="浙江卫视4K" tvg-name="浙江卫视4K" tvg-logo="https://zzf.new.tg/data/logos/lib/a12a07484c8f.png" group-title="🎬 4K节目",浙江卫视4K
 http://www.3872327.top:1225/rtp/239.69.1.25:9790
+#EXTINF:-1 tvg-id="浙江卫视4K" tvg-name="浙江卫视4K" tvg-logo="https://zzf.new.tg/data/logos/lib/a12a07484c8f.png" group-title="🎬 4K节目",浙江卫视4K
+http://110.7.128.84:4022/udp/239.125.1.234:4120
 #EXTINF:-1 tvg-id="深圳卫视4K" tvg-name="深圳卫视4K" tvg-logo="https://zzf.new.tg/data/logos/lib/38a395acd796.png" group-title="🎬 4K节目",深圳卫视4K
 http://www.rongrong.me:14022/rtp/233.18.204.219:5140
 #EXTINF:-1 tvg-id="深圳卫视4K" tvg-name="深圳卫视4K" tvg-logo="https://zzf.new.tg/data/logos/lib/38a395acd796.png" group-title="🎬 4K节目",深圳卫视4K
@@ -3392,21 +3386,21 @@ http://124.66.96.69:5105/rtp/239.254.96.68:7528
 #EXTINF:-1 tvg-id="深圳卫视4K" tvg-name="深圳卫视4K" tvg-logo="https://zzf.new.tg/data/logos/lib/38a395acd796.png" group-title="🎬 4K节目",深圳卫视4K
 http://124.66.96.69:5105/rtp/239.254.96.160:8220
 #EXTINF:-1 tvg-id="深圳卫视4K" tvg-name="深圳卫视4K" tvg-logo="https://zzf.new.tg/data/logos/lib/38a395acd796.png" group-title="🎬 4K节目",深圳卫视4K
-http://113.95.145.41:8880/udp/239.77.1.14:5146
-#EXTINF:-1 tvg-id="深圳卫视4K" tvg-name="深圳卫视4K" tvg-logo="https://zzf.new.tg/data/logos/lib/38a395acd796.png" group-title="🎬 4K节目",深圳卫视4K
 http://www.3872327.top:1225/rtp/239.69.2.28:11322
 #EXTINF:-1 tvg-id="深圳卫视4K" tvg-name="深圳卫视4K" tvg-logo="https://zzf.new.tg/data/logos/lib/38a395acd796.png" group-title="🎬 4K节目",深圳卫视4K
 http://vpn.jk960.cn:8686/udp/239.77.0.67:5146
 #EXTINF:-1 tvg-id="深圳卫视4K" tvg-name="深圳卫视4K" tvg-logo="https://zzf.new.tg/data/logos/lib/38a395acd796.png" group-title="🎬 4K节目",深圳卫视4K
 http://home.szjim.top:4000/udp/239.77.1.14:5146
 #EXTINF:-1 tvg-id="深圳卫视4K" tvg-name="深圳卫视4K" tvg-logo="https://zzf.new.tg/data/logos/lib/38a395acd796.png" group-title="🎬 4K节目",深圳卫视4K
-http://113.95.145.41:8880/udp/239.77.0.67:5146
-#EXTINF:-1 tvg-id="深圳卫视4K" tvg-name="深圳卫视4K" tvg-logo="https://zzf.new.tg/data/logos/lib/38a395acd796.png" group-title="🎬 4K节目",深圳卫视4K
 http://home.szjim.top:4000/udp/239.77.0.67:5146
 #EXTINF:-1 tvg-id="深圳卫视4K" tvg-name="深圳卫视4K" tvg-logo="https://zzf.new.tg/data/logos/lib/38a395acd796.png" group-title="🎬 4K节目",深圳卫视4K
 http://linlian123.top:4022/udp/239.77.0.67:5146
 #EXTINF:-1 tvg-id="深圳卫视4K" tvg-name="深圳卫视4K" tvg-logo="https://zzf.new.tg/data/logos/lib/38a395acd796.png" group-title="🎬 4K节目",深圳卫视4K
 http://alist.xicp.fun:52057/rtp/239.69.2.28:11322
+#EXTINF:-1 tvg-id="深圳卫视4K" tvg-name="深圳卫视4K" tvg-logo="https://zzf.new.tg/data/logos/lib/38a395acd796.png" group-title="🎬 4K节目",深圳卫视4K
+http://1266.kshome1266.top:8701/rtp/233.18.204.219:5140
+#EXTINF:-1 tvg-id="深圳卫视4K" tvg-name="深圳卫视4K" tvg-logo="https://zzf.new.tg/data/logos/lib/38a395acd796.png" group-title="🎬 4K节目",深圳卫视4K
+http://tv.zhangzp.top:4022/udp/239.125.1.223:4120
 #EXTINF:-1 tvg-id="湖南卫视4K" tvg-name="湖南卫视4K" tvg-logo="https://zzf.new.tg/data/logos/lib/48304ffa72f6.png" group-title="🎬 4K节目",湖南卫视4K
 http://1266.kshome1266.top:8701/rtp/233.18.204.227:5140
 #EXTINF:-1 tvg-id="湖南卫视4K" tvg-name="湖南卫视4K" tvg-logo="https://zzf.new.tg/data/logos/lib/48304ffa72f6.png" group-title="🎬 4K节目",湖南卫视4K
@@ -3766,15 +3760,15 @@ http://vpn.jk960.cn:8686/udp/239.77.1.4:5146
 #EXTINF:-1 tvg-id="北京卫视" tvg-name="北京卫视" tvg-logo="https://zzf.new.tg/data/logos/lib/1d09bca501de.png" group-title="📡 卫视频道",北京卫视
 http://tools.hnwsx.cn:802/udp/239.76.253.184:9000
 #EXTINF:-1 tvg-id="北京卫视" tvg-name="北京卫视" tvg-logo="https://zzf.new.tg/data/logos/lib/1d09bca501de.png" group-title="📡 卫视频道",北京卫视
-http://113.95.145.41:8880/udp/239.77.0.91:5146
-#EXTINF:-1 tvg-id="北京卫视" tvg-name="北京卫视" tvg-logo="https://zzf.new.tg/data/logos/lib/1d09bca501de.png" group-title="📡 卫视频道",北京卫视
-http://113.95.145.41:8880/udp/239.77.1.151:5146
-#EXTINF:-1 tvg-id="北京卫视" tvg-name="北京卫视" tvg-logo="https://zzf.new.tg/data/logos/lib/1d09bca501de.png" group-title="📡 卫视频道",北京卫视
 http://124.66.96.69:5105/rtp/239.254.96.84:7656
 #EXTINF:-1 tvg-id="北京卫视" tvg-name="北京卫视" tvg-logo="https://zzf.new.tg/data/logos/lib/1d09bca501de.png" group-title="📡 卫视频道",北京卫视
 http://linlian123.top:4022/udp/239.77.0.91:5146
 #EXTINF:-1 tvg-id="北京卫视" tvg-name="北京卫视" tvg-logo="https://zzf.new.tg/data/logos/lib/1d09bca501de.png" group-title="📡 卫视频道",北京卫视
 http://124.165.232.26:8084/rtp/226.0.2.177:9328
+#EXTINF:-1 tvg-id="北京卫视" tvg-name="北京卫视" tvg-logo="https://zzf.new.tg/data/logos/lib/1d09bca501de.png" group-title="📡 卫视频道",北京卫视
+http://family-ph.vividnian.com:8188/udp/233.50.201.40:5140
+#EXTINF:-1 tvg-id="北京卫视" tvg-name="北京卫视" tvg-logo="https://zzf.new.tg/data/logos/lib/1d09bca501de.png" group-title="📡 卫视频道",北京卫视
+http://183.16.200.23:55555/udp/239.77.1.151:5146
 #EXTINF:-1 tvg-id="厦门卫视" tvg-name="厦门卫视" tvg-logo="https://zzf.new.tg/data/logos/lib/54a5b18cf586.png" group-title="📡 卫视频道",厦门卫视
 http://123.114.17.174:8686/rtp/239.3.1.143:4120
 #EXTINF:-1 tvg-id="厦门卫视" tvg-name="厦门卫视" tvg-logo="https://zzf.new.tg/data/logos/lib/54a5b18cf586.png" group-title="📡 卫视频道",厦门卫视
@@ -3888,8 +3882,6 @@ http://120.196.235.42:9901/tsfile/live/1040_1.m3u8?key=txiptv&playlive=1&authid=
 #EXTINF:-1 tvg-id="嘉佳卡通" tvg-name="嘉佳卡通" tvg-logo="https://zzf.new.tg/data/logos/lib/a4a871885ed3.png" group-title="📡 卫视频道",嘉佳卡通
 http://120.238.84.45:9901/tsfile/live/1038_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="嘉佳卡通" tvg-name="嘉佳卡通" tvg-logo="https://zzf.new.tg/data/logos/lib/a4a871885ed3.png" group-title="📡 卫视频道",嘉佳卡通
-http://113.95.145.41:8880/udp/239.77.1.15:5146
-#EXTINF:-1 tvg-id="嘉佳卡通" tvg-name="嘉佳卡通" tvg-logo="https://zzf.new.tg/data/logos/lib/a4a871885ed3.png" group-title="📡 卫视频道",嘉佳卡通
 http://123.114.17.174:8686/rtp/239.3.1.147:9268
 #EXTINF:-1 tvg-id="嘉佳卡通" tvg-name="嘉佳卡通" tvg-logo="https://zzf.new.tg/data/logos/lib/a4a871885ed3.png" group-title="📡 卫视频道",嘉佳卡通
 http://123.122.160.46:23234/rtp/239.3.1.147:9268
@@ -3902,15 +3894,11 @@ http://183.16.200.23:55555/udp/239.77.0.13:5146
 #EXTINF:-1 tvg-id="嘉佳卡通" tvg-name="嘉佳卡通" tvg-logo="https://zzf.new.tg/data/logos/lib/a4a871885ed3.png" group-title="📡 卫视频道",嘉佳卡通
 http://vpn.jk960.cn:8686/udp/239.77.0.179:5146
 #EXTINF:-1 tvg-id="嘉佳卡通" tvg-name="嘉佳卡通" tvg-logo="https://zzf.new.tg/data/logos/lib/a4a871885ed3.png" group-title="📡 卫视频道",嘉佳卡通
-http://113.95.145.41:8880/udp/239.77.0.13:5146
-#EXTINF:-1 tvg-id="嘉佳卡通" tvg-name="嘉佳卡通" tvg-logo="https://zzf.new.tg/data/logos/lib/a4a871885ed3.png" group-title="📡 卫视频道",嘉佳卡通
 http://183.16.200.23:55555/udp/239.77.1.15:5146
 #EXTINF:-1 tvg-id="嘉佳卡通" tvg-name="嘉佳卡通" tvg-logo="https://zzf.new.tg/data/logos/lib/a4a871885ed3.png" group-title="📡 卫视频道",嘉佳卡通
 http://linlian123.top:4022/udp/239.77.1.15:5146
 #EXTINF:-1 tvg-id="嘉佳卡通" tvg-name="嘉佳卡通" tvg-logo="https://zzf.new.tg/data/logos/lib/a4a871885ed3.png" group-title="📡 卫视频道",嘉佳卡通
 http://linlian123.top:4022/udp/239.77.0.179:5146
-#EXTINF:-1 tvg-id="嘉佳卡通" tvg-name="嘉佳卡通" tvg-logo="https://zzf.new.tg/data/logos/lib/a4a871885ed3.png" group-title="📡 卫视频道",嘉佳卡通
-http://113.95.145.41:8880/udp/239.77.0.179:5146
 #EXTINF:-1 tvg-id="嘉佳卡通" tvg-name="嘉佳卡通" tvg-logo="https://zzf.new.tg/data/logos/lib/a4a871885ed3.png" group-title="📡 卫视频道",嘉佳卡通
 http://n2.192372.xyz:8888/rtp/239.3.1.147:9268
 #EXTINF:-1 tvg-id="嘉佳卡通" tvg-name="嘉佳卡通" tvg-logo="https://zzf.new.tg/data/logos/lib/a4a871885ed3.png" group-title="📡 卫视频道",嘉佳卡通
@@ -3925,6 +3913,12 @@ http://home.szjim.top:4000/udp/239.77.0.179:5146
 http://woc.iiiya.cn:18888/rtp/239.61.2.72:8426
 #EXTINF:-1 tvg-id="嘉佳卡通" tvg-name="嘉佳卡通" tvg-logo="https://zzf.new.tg/data/logos/lib/a4a871885ed3.png" group-title="📡 卫视频道",嘉佳卡通
 http://123.117.173.7:8118/rtp/239.3.1.147:9268
+#EXTINF:-1 tvg-id="嘉佳卡通" tvg-name="嘉佳卡通" tvg-logo="https://zzf.new.tg/data/logos/lib/a4a871885ed3.png" group-title="📡 卫视频道",嘉佳卡通
+http://e3.woc.iiiya.cn:18888/rtp/239.61.2.72:8426
+#EXTINF:-1 tvg-id="嘉佳卡通" tvg-name="嘉佳卡通" tvg-logo="https://zzf.new.tg/data/logos/lib/a4a871885ed3.png" group-title="📡 卫视频道",嘉佳卡通
+http://e1.woc.iiiya.cn:18888/rtp/239.61.2.72:8426
+#EXTINF:-1 tvg-id="嘉佳卡通" tvg-name="嘉佳卡通" tvg-logo="https://zzf.new.tg/data/logos/lib/a4a871885ed3.png" group-title="📡 卫视频道",嘉佳卡通
+http://remote.jackye.site:8000/rtp/239.61.2.72:8426
 #EXTINF:-1 tvg-id="四川卫视" tvg-name="四川卫视" tvg-logo="https://zzf.new.tg/data/logos/lib/8873a0fa6400.png" group-title="📡 卫视频道",四川卫视
 http://www.ct123.online:8188/rtp/239.69.1.169:10650
 #EXTINF:-1 tvg-id="四川卫视" tvg-name="四川卫视" tvg-logo="https://zzf.new.tg/data/logos/lib/8873a0fa6400.png" group-title="📡 卫视频道",四川卫视
@@ -3962,23 +3956,17 @@ http://183.164.55.125:5000/rtp/238.1.78.30:6168
 #EXTINF:-1 tvg-id="四川卫视" tvg-name="四川卫视" tvg-logo="https://zzf.new.tg/data/logos/lib/8873a0fa6400.png" group-title="📡 卫视频道",四川卫视
 http://tools.hnwsx.cn:802/udp/239.76.246.91:1234
 #EXTINF:-1 tvg-id="四川卫视" tvg-name="四川卫视" tvg-logo="https://zzf.new.tg/data/logos/lib/8873a0fa6400.png" group-title="📡 卫视频道",四川卫视
-http://113.95.145.41:8880/udp/239.77.1.30:5146
-#EXTINF:-1 tvg-id="四川卫视" tvg-name="四川卫视" tvg-logo="https://zzf.new.tg/data/logos/lib/8873a0fa6400.png" group-title="📡 卫视频道",四川卫视
 http://n2.192372.xyz:8888/rtp/239.3.1.29:8288
+#EXTINF:-1 tvg-id="四川卫视" tvg-name="四川卫视" tvg-logo="https://zzf.new.tg/data/logos/lib/8873a0fa6400.png" group-title="📡 卫视频道",四川卫视
+http://family-ph.vividnian.com:8188/udp/233.50.201.61:5140
 #EXTINF:-1 tvg-id="大湾区卫视" tvg-name="大湾区卫视" tvg-logo="https://zzf.new.tg/data/logos/lib/6fa8ce022230.png" group-title="📡 卫视频道",大湾区卫视
 http://183.16.200.23:55555/udp/239.77.1.12:5146
 #EXTINF:-1 tvg-id="大湾区卫视" tvg-name="大湾区卫视" tvg-logo="https://zzf.new.tg/data/logos/lib/6fa8ce022230.png" group-title="📡 卫视频道",大湾区卫视
 http://home.szjim.top:4000/udp/239.77.1.12:5146
 #EXTINF:-1 tvg-id="大湾区卫视" tvg-name="大湾区卫视" tvg-logo="https://zzf.new.tg/data/logos/lib/6fa8ce022230.png" group-title="📡 卫视频道",大湾区卫视
-http://113.95.145.41:8880/udp/239.77.0.9:5146
-#EXTINF:-1 tvg-id="大湾区卫视" tvg-name="大湾区卫视" tvg-logo="https://zzf.new.tg/data/logos/lib/6fa8ce022230.png" group-title="📡 卫视频道",大湾区卫视
 http://183.16.200.23:55555/udp/239.77.0.9:5146
 #EXTINF:-1 tvg-id="大湾区卫视" tvg-name="大湾区卫视" tvg-logo="https://zzf.new.tg/data/logos/lib/6fa8ce022230.png" group-title="📡 卫视频道",大湾区卫视
-http://113.95.145.41:8880/udp/239.77.1.12:5146
-#EXTINF:-1 tvg-id="大湾区卫视" tvg-name="大湾区卫视" tvg-logo="https://zzf.new.tg/data/logos/lib/6fa8ce022230.png" group-title="📡 卫视频道",大湾区卫视
 http://linlian123.top:4022/udp/239.77.0.215:5146
-#EXTINF:-1 tvg-id="大湾区卫视" tvg-name="大湾区卫视" tvg-logo="https://zzf.new.tg/data/logos/lib/6fa8ce022230.png" group-title="📡 卫视频道",大湾区卫视
-http://113.95.145.41:8880/udp/239.77.0.215:5146
 #EXTINF:-1 tvg-id="大湾区卫视" tvg-name="大湾区卫视" tvg-logo="https://zzf.new.tg/data/logos/lib/6fa8ce022230.png" group-title="📡 卫视频道",大湾区卫视
 http://183.16.200.23:55555/udp/239.77.0.215:5146
 #EXTINF:-1 tvg-id="大湾区卫视" tvg-name="大湾区卫视" tvg-logo="https://zzf.new.tg/data/logos/lib/6fa8ce022230.png" group-title="📡 卫视频道",大湾区卫视
@@ -4005,6 +3993,12 @@ http://rfx2025.shunderen.top:2345/udp/239.77.0.9:5146
 http://rfx2025.shunderen.top:2345/udp/239.77.1.12:5146
 #EXTINF:-1 tvg-id="大湾区卫视" tvg-name="大湾区卫视" tvg-logo="https://zzf.new.tg/data/logos/lib/6fa8ce022230.png" group-title="📡 卫视频道",大湾区卫视
 http://e1.woc.iiiya.cn:18888/rtp/239.61.3.5:9548
+#EXTINF:-1 tvg-id="大湾区卫视" tvg-name="大湾区卫视" tvg-logo="https://zzf.new.tg/data/logos/lib/6fa8ce022230.png" group-title="📡 卫视频道",大湾区卫视
+http://e3.woc.iiiya.cn:18888/rtp/239.61.3.5:9548
+#EXTINF:-1 tvg-id="大湾区卫视" tvg-name="大湾区卫视" tvg-logo="https://zzf.new.tg/data/logos/lib/6fa8ce022230.png" group-title="📡 卫视频道",大湾区卫视
+http://woc.iiiya.cn:18888/rtp/239.61.3.5:9548
+#EXTINF:-1 tvg-id="大湾区卫视" tvg-name="大湾区卫视" tvg-logo="https://zzf.new.tg/data/logos/lib/6fa8ce022230.png" group-title="📡 卫视频道",大湾区卫视
+http://123.114.17.174:8686/rtp/239.3.1.161:8001
 #EXTINF:-1 tvg-id="天津卫视" tvg-name="天津卫视" tvg-logo="https://zzf.new.tg/data/logos/lib/07d27d529eac.png" group-title="📡 卫视频道",天津卫视
 http://219.145.59.166:8888/tsfile/live/1039_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="天津卫视" tvg-name="天津卫视" tvg-logo="https://zzf.new.tg/data/logos/lib/07d27d529eac.png" group-title="📡 卫视频道",天津卫视
@@ -4120,11 +4114,11 @@ http://bit.famcloud.top:9878/rtp/239.3.1.211:8064
 #EXTINF:-1 tvg-id="安徽卫视" tvg-name="安徽卫视" tvg-logo="https://zzf.new.tg/data/logos/lib/4d1c23e3a352.png" group-title="📡 卫视频道",安徽卫视
 http://home.pinkfloyd.cn:5000/rtp/238.1.79.27:4328
 #EXTINF:-1 tvg-id="安徽卫视" tvg-name="安徽卫视" tvg-logo="https://zzf.new.tg/data/logos/lib/4d1c23e3a352.png" group-title="📡 卫视频道",安徽卫视
-http://113.95.145.41:8880/udp/239.77.0.183:5146
-#EXTINF:-1 tvg-id="安徽卫视" tvg-name="安徽卫视" tvg-logo="https://zzf.new.tg/data/logos/lib/4d1c23e3a352.png" group-title="📡 卫视频道",安徽卫视
 http://naslmd2.myqnapcloud.com:4022/rtp/239.3.1.211:8064
 #EXTINF:-1 tvg-id="安徽卫视" tvg-name="安徽卫视" tvg-logo="https://zzf.new.tg/data/logos/lib/4d1c23e3a352.png" group-title="📡 卫视频道",安徽卫视
 http://tools.hnwsx.cn:802/udp/239.76.245.196:1234
+#EXTINF:-1 tvg-id="安徽卫视" tvg-name="安徽卫视" tvg-logo="https://zzf.new.tg/data/logos/lib/4d1c23e3a352.png" group-title="📡 卫视频道",安徽卫视
+http://family-ph.vividnian.com:8188/udp/233.50.201.113:5140
 #EXTINF:-1 tvg-id="山东卫视" tvg-name="山东卫视" tvg-logo="https://zzf.new.tg/data/logos/lib/cd4c552e46f5.png" group-title="📡 卫视频道",山东卫视
 http://120.238.84.45:9901/tsfile/live/1052_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="山东卫视" tvg-name="山东卫视" tvg-logo="https://zzf.new.tg/data/logos/lib/cd4c552e46f5.png" group-title="📡 卫视频道",山东卫视
@@ -4156,15 +4150,15 @@ http://www.ct123.online:8188/rtp/239.69.1.69:10054
 #EXTINF:-1 tvg-id="山东卫视" tvg-name="山东卫视" tvg-logo="https://zzf.new.tg/data/logos/lib/cd4c552e46f5.png" group-title="📡 卫视频道",山东卫视
 http://family-ph.vividnian.com:8188/udp/233.50.201.64:5140
 #EXTINF:-1 tvg-id="山东卫视" tvg-name="山东卫视" tvg-logo="https://zzf.new.tg/data/logos/lib/cd4c552e46f5.png" group-title="📡 卫视频道",山东卫视
-http://113.95.145.41:8880/udp/239.77.1.142:5146
-#EXTINF:-1 tvg-id="山东卫视" tvg-name="山东卫视" tvg-logo="https://zzf.new.tg/data/logos/lib/cd4c552e46f5.png" group-title="📡 卫视频道",山东卫视
-http://113.95.145.41:8880/udp/239.77.0.94:5146
-#EXTINF:-1 tvg-id="山东卫视" tvg-name="山东卫视" tvg-logo="https://zzf.new.tg/data/logos/lib/cd4c552e46f5.png" group-title="📡 卫视频道",山东卫视
 http://net.manyee.net:18888/udp/239.77.1.153:5146
 #EXTINF:-1 tvg-id="山东卫视" tvg-name="山东卫视" tvg-logo="https://zzf.new.tg/data/logos/lib/cd4c552e46f5.png" group-title="📡 卫视频道",山东卫视
 http://jyb7928.host:8066/udp/239.1.1.47:8047
 #EXTINF:-1 tvg-id="山东卫视" tvg-name="山东卫视" tvg-logo="https://zzf.new.tg/data/logos/lib/cd4c552e46f5.png" group-title="📡 卫视频道",山东卫视
 http://183.16.200.23:55555/udp/239.77.0.132:5146
+#EXTINF:-1 tvg-id="山东卫视" tvg-name="山东卫视" tvg-logo="https://zzf.new.tg/data/logos/lib/cd4c552e46f5.png" group-title="📡 卫视频道",山东卫视
+http://woc.iiiya.cn:18888/rtp/239.61.2.119:8708
+#EXTINF:-1 tvg-id="山东卫视" tvg-name="山东卫视" tvg-logo="https://zzf.new.tg/data/logos/lib/cd4c552e46f5.png" group-title="📡 卫视频道",山东卫视
+http://naslmd2.myqnapcloud.com:4022/rtp/239.3.1.209:8052
 #EXTINF:-1 tvg-id="山东教育卫视" tvg-name="山东教育卫视" tvg-logo="https://zzf.new.tg/data/logos/lib/648e7946a577.png" group-title="📡 卫视频道",山东教育卫视
 http://123.114.17.174:8686/rtp/239.3.1.52:4120
 #EXTINF:-1 tvg-id="山东教育卫视" tvg-name="山东教育卫视" tvg-logo="https://zzf.new.tg/data/logos/lib/648e7946a577.png" group-title="📡 卫视频道",山东教育卫视
@@ -4270,8 +4264,6 @@ http://183.16.200.23:55555/udp/239.77.1.2:5146
 #EXTINF:-1 tvg-id="广东卫视" tvg-name="广东卫视" tvg-logo="https://zzf.new.tg/data/logos/lib/0d77ae0569c8.png" group-title="📡 卫视频道",广东卫视
 http://183.16.200.23:55555/udp/239.77.0.166:5146
 #EXTINF:-1 tvg-id="广东卫视" tvg-name="广东卫视" tvg-logo="https://zzf.new.tg/data/logos/lib/0d77ae0569c8.png" group-title="📡 卫视频道",广东卫视
-http://113.95.145.41:8880/udp/239.77.0.84:5146
-#EXTINF:-1 tvg-id="广东卫视" tvg-name="广东卫视" tvg-logo="https://zzf.new.tg/data/logos/lib/0d77ae0569c8.png" group-title="📡 卫视频道",广东卫视
 http://183.16.200.23:55555/udp/239.77.0.84:5146
 #EXTINF:-1 tvg-id="广东卫视" tvg-name="广东卫视" tvg-logo="https://zzf.new.tg/data/logos/lib/0d77ae0569c8.png" group-title="📡 卫视频道",广东卫视
 http://183.16.200.23:55555/udp/239.77.1.152:5146
@@ -4283,6 +4275,8 @@ http://tools.hnwsx.cn:802/udp/239.76.245.189:1234
 http://tools.hnwsx.cn:802/udp/239.76.252.189:9000
 #EXTINF:-1 tvg-id="广东卫视" tvg-name="广东卫视" tvg-logo="https://zzf.new.tg/data/logos/lib/0d77ae0569c8.png" group-title="📡 卫视频道",广东卫视
 http://alist.xicp.fun:52057/rtp/239.254.96.140:8914
+#EXTINF:-1 tvg-id="广东卫视" tvg-name="广东卫视" tvg-logo="https://zzf.new.tg/data/logos/lib/0d77ae0569c8.png" group-title="📡 卫视频道",广东卫视
+http://naslmd2.myqnapcloud.com:4022/rtp/239.3.1.142:8048
 #EXTINF:-1 tvg-id="广西卫视" tvg-name="广西卫视" tvg-logo="https://zzf.new.tg/data/logos/lib/eb3e5dc90c59.png" group-title="📡 卫视频道",广西卫视
 http://wsc2007123.myds.me:30100/rtp/233.18.204.107:5140
 #EXTINF:-1 tvg-id="广西卫视" tvg-name="广西卫视" tvg-logo="https://zzf.new.tg/data/logos/lib/eb3e5dc90c59.png" group-title="📡 卫视频道",广西卫视
@@ -4626,11 +4620,7 @@ http://120.238.84.45:9901/tsfile/live/1054_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="深圳卫视" tvg-name="深圳卫视" tvg-logo="https://zzf.new.tg/data/logos/lib/38a395acd796.png" group-title="📡 卫视频道",深圳卫视
 http://zjhuct.icu:8889/udp/233.50.201.101:5140
 #EXTINF:-1 tvg-id="深圳卫视" tvg-name="深圳卫视" tvg-logo="https://zzf.new.tg/data/logos/lib/38a395acd796.png" group-title="📡 卫视频道",深圳卫视
-http://113.95.145.41:8880/udp/239.77.1.3:5146
-#EXTINF:-1 tvg-id="深圳卫视" tvg-name="深圳卫视" tvg-logo="https://zzf.new.tg/data/logos/lib/38a395acd796.png" group-title="📡 卫视频道",深圳卫视
 http://home.szjim.top:4000/udp/239.77.1.3:5146
-#EXTINF:-1 tvg-id="深圳卫视" tvg-name="深圳卫视" tvg-logo="https://zzf.new.tg/data/logos/lib/38a395acd796.png" group-title="📡 卫视频道",深圳卫视
-http://113.95.145.41:8880/udp/239.77.1.21:5146
 #EXTINF:-1 tvg-id="深圳卫视" tvg-name="深圳卫视" tvg-logo="https://zzf.new.tg/data/logos/lib/38a395acd796.png" group-title="📡 卫视频道",深圳卫视
 http://zjhuct.icu:8889/udp/233.50.200.188:5140
 #EXTINF:-1 tvg-id="深圳卫视" tvg-name="深圳卫视" tvg-logo="https://zzf.new.tg/data/logos/lib/38a395acd796.png" group-title="📡 卫视频道",深圳卫视
@@ -4642,9 +4632,13 @@ http://183.16.200.23:55555/udp/239.77.1.3:5146
 #EXTINF:-1 tvg-id="深圳卫视" tvg-name="深圳卫视" tvg-logo="https://zzf.new.tg/data/logos/lib/38a395acd796.png" group-title="📡 卫视频道",深圳卫视
 http://net.manyee.net:18888/udp/239.77.1.21:5146
 #EXTINF:-1 tvg-id="深圳卫视" tvg-name="深圳卫视" tvg-logo="https://zzf.new.tg/data/logos/lib/38a395acd796.png" group-title="📡 卫视频道",深圳卫视
-http://113.95.145.41:8880/udp/239.77.0.130:5146
+http://183.16.200.23:55555/udp/239.77.1.148:5146
 #EXTINF:-1 tvg-id="深圳卫视" tvg-name="深圳卫视" tvg-logo="https://zzf.new.tg/data/logos/lib/38a395acd796.png" group-title="📡 卫视频道",深圳卫视
-http://113.95.145.41:8880/udp/239.77.1.148:5146
+http://183.16.200.23:55555/udp/239.77.0.92:5146
+#EXTINF:-1 tvg-id="深圳卫视" tvg-name="深圳卫视" tvg-logo="https://zzf.new.tg/data/logos/lib/38a395acd796.png" group-title="📡 卫视频道",深圳卫视
+http://183.16.200.23:55555/udp/239.77.1.21:5146
+#EXTINF:-1 tvg-id="深圳卫视" tvg-name="深圳卫视" tvg-logo="https://zzf.new.tg/data/logos/lib/38a395acd796.png" group-title="📡 卫视频道",深圳卫视
+http://flyriven.synology.me:8001/rtp/226.0.2.47:8288
 #EXTINF:-1 tvg-id="湖北卫视" tvg-name="湖北卫视" tvg-logo="https://zzf.new.tg/data/logos/lib/67278846212a.png" group-title="📡 卫视频道",湖北卫视
 http://vpn.jk960.cn:8686/udp/239.77.0.128:5146
 #EXTINF:-1 tvg-id="湖北卫视" tvg-name="湖北卫视" tvg-logo="https://zzf.new.tg/data/logos/lib/67278846212a.png" group-title="📡 卫视频道",湖北卫视
@@ -7656,8 +7650,6 @@ http://122.5.194.152:8899/udp/239.21.1.74:5002
 #EXTINF:-1 tvg-id="青州文化旅游" tvg-name="青州文化旅游" group-title="🗻 山东节目",青州文化旅游
 http://122.5.194.152:8899/udp/239.21.1.231:5002
 #EXTINF:-1 tvg-id="大象新闻" tvg-name="大象新闻" tvg-logo="https://zzf.new.tg/data/logos/bbfca7324765.png" group-title="🌾 河南节目",大象新闻
-http://123.162.221.153:8000/rtp/239.16.20.216:12160
-#EXTINF:-1 tvg-id="大象新闻" tvg-name="大象新闻" tvg-logo="https://zzf.new.tg/data/logos/bbfca7324765.png" group-title="🌾 河南节目",大象新闻
 http://www.siyao.xin:4000/rtp/225.1.5.45:1355
 #EXTINF:-1 tvg-id="巩义综合" tvg-name="巩义综合" tvg-logo="https://zzf.new.tg/data/logos/830dbbe9e880.png" group-title="🌾 河南节目",巩义综合
 http://123.162.221.153:8000/rtp/239.16.10.33:2000
@@ -7679,8 +7671,6 @@ http://www.siyao.xin:4000/rtp/225.1.4.53:1082
 http://123.162.221.153:8000/rtp/239.16.10.121:2000
 #EXTINF:-1 tvg-id="河南法制" tvg-name="河南法制" tvg-logo="https://zzf.new.tg/data/logos/7fed9081ddb9.png" group-title="🌾 河南节目",河南法制
 http://www.siyao.xin:4000/rtp/225.1.4.54:1083
-#EXTINF:-1 tvg-id="河南法制" tvg-name="河南法制" tvg-logo="https://zzf.new.tg/data/logos/7fed9081ddb9.png" group-title="🌾 河南节目",河南法制
-http://123.162.221.153:8000/rtp/239.16.20.166:11660
 #EXTINF:-1 tvg-id="河南电视剧" tvg-name="河南电视剧" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/%E6%B2%B3%E5%8D%97%E7%94%B5%E8%A7%86%E5%89%A7.png" group-title="🌾 河南节目",河南电视剧
 http://www.siyao.xin:4000/rtp/225.1.4.55:1084
 #EXTINF:-1 tvg-id="河南睛彩中原" tvg-name="河南睛彩中原" tvg-logo="https://zzf.new.tg/data/logos/094c7ac668e4.png" group-title="🌾 河南节目",河南睛彩中原
@@ -7691,8 +7681,14 @@ http://123.162.221.153:8000/rtp/239.16.20.164:11640
 http://123.162.221.153:8000/rtp/239.16.10.120:2000
 #EXTINF:-1 tvg-id="河南都市" tvg-name="河南都市" tvg-logo="https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@main/png/%E6%B2%B3%E5%8D%97%E9%83%BD%E5%B8%82.png" group-title="🌾 河南节目",河南都市
 http://www.siyao.xin:4000/rtp/225.1.4.52:1081
+#EXTINF:-1 tvg-id="洛阳文旅" tvg-name="洛阳文旅" group-title="🌾 河南节目",洛阳文旅
+http://123.162.221.153:8000/rtp/239.16.20.178:11780
+#EXTINF:-1 tvg-id="濮阳新闻综合" tvg-name="濮阳新闻综合" tvg-logo="https://zzf.new.tg/data/logos/d828414d2d60.png" group-title="🌾 河南节目",濮阳新闻综合
+http://123.162.221.153:8000/rtp/239.16.20.175:11750
 #EXTINF:-1 tvg-id="登封综合" tvg-name="登封综合" tvg-logo="https://zzf.new.tg/data/logos/0b29cea06af7.png" group-title="🌾 河南节目",登封综合
 http://123.162.221.153:8000/rtp/239.16.10.32:2000
+#EXTINF:-1 tvg-id="荥阳综合频道" tvg-name="荥阳综合频道" tvg-logo="https://zzf.new.tg/data/logos/b1e203c8255e.png" group-title="🌾 河南节目",荥阳综合频道
+http://123.162.221.153:8000/rtp/239.16.10.34:2000
 #EXTINF:-1 tvg-id="西平电视台" tvg-name="西平电视台" tvg-logo="https://zzf.new.tg/data/logos/ac03c0b7ca09.png" group-title="🌾 河南节目",西平电视台
 http://www.siyao.xin:4000/rtp/225.1.5.28:1340
 #EXTINF:-1 tvg-id="驻马店公共" tvg-name="驻马店公共" tvg-logo="https://zzf.new.tg/data/logos/7daeb849ebe9.png" group-title="🌾 河南节目",驻马店公共
@@ -8294,11 +8290,7 @@ http://rfx2025.shunderen.top:2345/udp/239.77.0.247:5146
 #EXTINF:-1 tvg-id="HZTV1" tvg-name="HZTV1" tvg-logo="https://zzf.new.tg/data/logos/08aa6a0f8b3a.png" group-title="🌴 广东频道",HZTV1
 http://rfx2025.shunderen.top:2345/udp/239.77.1.154:5146
 #EXTINF:-1 tvg-id="HZTV1" tvg-name="HZTV1" tvg-logo="https://zzf.new.tg/data/logos/08aa6a0f8b3a.png" group-title="🌴 广东频道",HZTV1
-http://113.95.145.41:8880/udp/239.77.1.232:5146
-#EXTINF:-1 tvg-id="HZTV1" tvg-name="HZTV1" tvg-logo="https://zzf.new.tg/data/logos/08aa6a0f8b3a.png" group-title="🌴 广东频道",HZTV1
 http://183.16.200.23:55555/udp/239.77.1.232:5146
-#EXTINF:-1 tvg-id="HZTV1" tvg-name="HZTV1" tvg-logo="https://zzf.new.tg/data/logos/08aa6a0f8b3a.png" group-title="🌴 广东频道",HZTV1
-http://linlian123.top:4022/udp/239.77.1.232:5146
 #EXTINF:-1 tvg-id="HZTV1" tvg-name="HZTV1" tvg-logo="https://zzf.new.tg/data/logos/08aa6a0f8b3a.png" group-title="🌴 广东频道",HZTV1
 http://home.szjim.top:4000/udp/239.77.1.232:5146
 #EXTINF:-1 tvg-id="HZTV1" tvg-name="HZTV1" tvg-logo="https://zzf.new.tg/data/logos/08aa6a0f8b3a.png" group-title="🌴 广东频道",HZTV1
@@ -8309,10 +8301,6 @@ http://xhyx.gz.cn:1698/udp/239.77.1.232:5146
 http://vpn.jk960.cn:8686/udp/239.77.1.232:5146
 #EXTINF:-1 tvg-id="HZTV1" tvg-name="HZTV1" tvg-logo="https://zzf.new.tg/data/logos/08aa6a0f8b3a.png" group-title="🌴 广东频道",HZTV1
 http://rfx2025.shunderen.top:2345/udp/239.77.1.232:5146
-#EXTINF:-1 tvg-id="HZTV2" tvg-name="HZTV2" tvg-logo="https://zzf.new.tg/data/logos/223e3b2d65dc.png" group-title="🌴 广东频道",HZTV2
-http://113.95.145.41:8880/udp/239.77.0.248:5146
-#EXTINF:-1 tvg-id="HZTV2" tvg-name="HZTV2" tvg-logo="https://zzf.new.tg/data/logos/223e3b2d65dc.png" group-title="🌴 广东频道",HZTV2
-http://113.95.145.41:8880/udp/239.77.1.173:5146
 #EXTINF:-1 tvg-id="HZTV2" tvg-name="HZTV2" tvg-logo="https://zzf.new.tg/data/logos/223e3b2d65dc.png" group-title="🌴 广东频道",HZTV2
 http://linlian123.top:4022/udp/239.77.0.248:5146
 #EXTINF:-1 tvg-id="HZTV2" tvg-name="HZTV2" tvg-logo="https://zzf.new.tg/data/logos/223e3b2d65dc.png" group-title="🌴 广东频道",HZTV2
@@ -8327,8 +8315,6 @@ http://vpn.jk960.cn:8686/udp/239.77.1.173:5146
 http://rfx2025.shunderen.top:2345/udp/239.77.0.248:5146
 #EXTINF:-1 tvg-id="HZTV2" tvg-name="HZTV2" tvg-logo="https://zzf.new.tg/data/logos/223e3b2d65dc.png" group-title="🌴 广东频道",HZTV2
 http://rfx2025.shunderen.top:2345/udp/239.77.1.173:5146
-#EXTINF:-1 tvg-id="HZTV2" tvg-name="HZTV2" tvg-logo="https://zzf.new.tg/data/logos/223e3b2d65dc.png" group-title="🌴 广东频道",HZTV2
-http://113.95.145.41:8880/udp/239.77.1.233:5146
 #EXTINF:-1 tvg-id="HZTV2" tvg-name="HZTV2" tvg-logo="https://zzf.new.tg/data/logos/223e3b2d65dc.png" group-title="🌴 广东频道",HZTV2
 http://183.16.200.23:55555/udp/239.77.1.233:5146
 #EXTINF:-1 tvg-id="HZTV2" tvg-name="HZTV2" tvg-logo="https://zzf.new.tg/data/logos/223e3b2d65dc.png" group-title="🌴 广东频道",HZTV2
@@ -8356,8 +8342,6 @@ http://vpn.jk960.cn:8686/udp/239.253.43.105:5146
 #EXTINF:-1 tvg-id="东莞生活资讯" tvg-name="东莞生活资讯" tvg-logo="https://zzf.new.tg/data/logos/bcab6d7a26db.png" group-title="🌴 广东频道",东莞生活资讯
 http://rfx2025.shunderen.top:2345/udp/239.253.43.105:5146
 #EXTINF:-1 tvg-id="东莞综合" tvg-name="东莞综合" tvg-logo="https://zzf.new.tg/data/logos/d0cfd02696d9.png" group-title="🌴 广东频道",东莞综合
-http://113.95.145.41:8880/udp/239.253.43.102:5146
-#EXTINF:-1 tvg-id="东莞综合" tvg-name="东莞综合" tvg-logo="https://zzf.new.tg/data/logos/d0cfd02696d9.png" group-title="🌴 广东频道",东莞综合
 http://net.manyee.net:18888/udp/239.253.43.102:5146
 #EXTINF:-1 tvg-id="东莞综合" tvg-name="东莞综合" tvg-logo="https://zzf.new.tg/data/logos/d0cfd02696d9.png" group-title="🌴 广东频道",东莞综合
 http://xhyx.gz.cn:1698/udp/239.253.43.102:5146
@@ -8374,15 +8358,11 @@ http://183.16.200.23:55555/udp/239.253.43.104:5146
 #EXTINF:-1 tvg-id="东莞综合" tvg-name="东莞综合" tvg-logo="https://zzf.new.tg/data/logos/d0cfd02696d9.png" group-title="🌴 广东频道",东莞综合
 http://vpn.jk960.cn:8686/udp/239.253.43.104:5146
 #EXTINF:-1 tvg-id="东莞综合" tvg-name="东莞综合" tvg-logo="https://zzf.new.tg/data/logos/d0cfd02696d9.png" group-title="🌴 广东频道",东莞综合
-http://113.95.145.41:8880/udp/239.253.43.104:5146
-#EXTINF:-1 tvg-id="东莞综合" tvg-name="东莞综合" tvg-logo="https://zzf.new.tg/data/logos/d0cfd02696d9.png" group-title="🌴 广东频道",东莞综合
 http://home.szjim.top:4000/udp/239.253.43.104:5146
 #EXTINF:-1 tvg-id="东莞综合" tvg-name="东莞综合" tvg-logo="https://zzf.new.tg/data/logos/d0cfd02696d9.png" group-title="🌴 广东频道",东莞综合
 http://xhyx.gz.cn:1698/udp/239.253.43.104:5146
 #EXTINF:-1 tvg-id="东莞综合" tvg-name="东莞综合" tvg-logo="https://zzf.new.tg/data/logos/d0cfd02696d9.png" group-title="🌴 广东频道",东莞综合
 http://rfx2025.shunderen.top:2345/udp/239.253.43.104:5146
-#EXTINF:-1 tvg-id="中山教育" tvg-name="中山教育" tvg-logo="https://zzf.new.tg/data/logos/8543a0fcd05c.png" group-title="🌴 广东频道",中山教育
-http://113.95.145.41:8880/udp/239.253.43.61:5146
 #EXTINF:-1 tvg-id="中山教育" tvg-name="中山教育" tvg-logo="https://zzf.new.tg/data/logos/8543a0fcd05c.png" group-title="🌴 广东频道",中山教育
 http://net.manyee.net:18888/udp/239.253.43.61:5146
 #EXTINF:-1 tvg-id="中山教育" tvg-name="中山教育" tvg-logo="https://zzf.new.tg/data/logos/8543a0fcd05c.png" group-title="🌴 广东频道",中山教育
@@ -8402,11 +8382,7 @@ http://rfx2025.shunderen.top:2345/udp/239.253.43.64:5146
 #EXTINF:-1 tvg-id="中山综合" tvg-name="中山综合" tvg-logo="https://zzf.new.tg/data/logos/2bfdf97d309b.png" group-title="🌴 广东频道",中山综合
 http://183.16.200.23:55555/udp/239.253.43.62:5146
 #EXTINF:-1 tvg-id="中山综合" tvg-name="中山综合" tvg-logo="https://zzf.new.tg/data/logos/2bfdf97d309b.png" group-title="🌴 广东频道",中山综合
-http://113.95.145.41:8880/udp/239.253.43.62:5146
-#EXTINF:-1 tvg-id="中山综合" tvg-name="中山综合" tvg-logo="https://zzf.new.tg/data/logos/2bfdf97d309b.png" group-title="🌴 广东频道",中山综合
 http://home.szjim.top:4000/udp/239.253.43.62:5146
-#EXTINF:-1 tvg-id="中山综合" tvg-name="中山综合" tvg-logo="https://zzf.new.tg/data/logos/2bfdf97d309b.png" group-title="🌴 广东频道",中山综合
-http://113.95.145.41:8880/udp/239.253.43.59:5146
 #EXTINF:-1 tvg-id="中山综合" tvg-name="中山综合" tvg-logo="https://zzf.new.tg/data/logos/2bfdf97d309b.png" group-title="🌴 广东频道",中山综合
 http://net.manyee.net:18888/udp/239.253.43.59:5146
 #EXTINF:-1 tvg-id="中山综合" tvg-name="中山综合" tvg-logo="https://zzf.new.tg/data/logos/2bfdf97d309b.png" group-title="🌴 广东频道",中山综合
@@ -8430,8 +8406,6 @@ http://vpn.jk960.cn:8686/udp/239.253.43.60:5146
 #EXTINF:-1 tvg-id="中山香山文化" tvg-name="中山香山文化" group-title="🌴 广东频道",中山香山文化
 http://rfx2025.shunderen.top:2345/udp/239.253.43.60:5146
 #EXTINF:-1 tvg-id="中山香山文化" tvg-name="中山香山文化" group-title="🌴 广东频道",中山香山文化
-http://113.95.145.41:8880/udp/239.253.43.63:5146
-#EXTINF:-1 tvg-id="中山香山文化" tvg-name="中山香山文化" group-title="🌴 广东频道",中山香山文化
 http://net.manyee.net:18888/udp/239.253.43.63:5146
 #EXTINF:-1 tvg-id="中山香山文化" tvg-name="中山香山文化" group-title="🌴 广东频道",中山香山文化
 http://xhyx.gz.cn:1698/udp/239.253.43.63:5146
@@ -8441,8 +8415,6 @@ http://183.16.200.23:55555/udp/239.253.43.63:5146
 http://vpn.jk960.cn:8686/udp/239.253.43.63:5146
 #EXTINF:-1 tvg-id="中山香山文化" tvg-name="中山香山文化" group-title="🌴 广东频道",中山香山文化
 http://rfx2025.shunderen.top:2345/udp/239.253.43.63:5146
-#EXTINF:-1 tvg-id="云浮文旅" tvg-name="云浮文旅" tvg-logo="https://zzf.new.tg/data/logos/5ae80fb4a0a0.png" group-title="🌴 广东频道",云浮文旅
-http://113.95.145.41:8880/udp/239.253.43.194:5146
 #EXTINF:-1 tvg-id="云浮文旅" tvg-name="云浮文旅" tvg-logo="https://zzf.new.tg/data/logos/5ae80fb4a0a0.png" group-title="🌴 广东频道",云浮文旅
 http://net.manyee.net:18888/udp/239.253.43.194:5146
 #EXTINF:-1 tvg-id="云浮文旅" tvg-name="云浮文旅" tvg-logo="https://zzf.new.tg/data/logos/5ae80fb4a0a0.png" group-title="🌴 广东频道",云浮文旅
@@ -8462,8 +8434,6 @@ http://120.196.235.42:9901/tsfile/live/1015_1.m3u8?key=txiptv&playlive=1&authid=
 #EXTINF:-1 tvg-id="云浮综合" tvg-name="云浮综合" tvg-logo="https://zzf.new.tg/data/logos/c40510ca1315.png" group-title="🌴 广东频道",云浮综合
 http://183.16.200.23:55555/udp/239.77.0.253:5146
 #EXTINF:-1 tvg-id="云浮综合" tvg-name="云浮综合" tvg-logo="https://zzf.new.tg/data/logos/c40510ca1315.png" group-title="🌴 广东频道",云浮综合
-http://113.95.145.41:8880/udp/239.77.0.253:5146
-#EXTINF:-1 tvg-id="云浮综合" tvg-name="云浮综合" tvg-logo="https://zzf.new.tg/data/logos/c40510ca1315.png" group-title="🌴 广东频道",云浮综合
 http://home.szjim.top:4000/udp/239.77.0.253:5146
 #EXTINF:-1 tvg-id="云浮综合" tvg-name="云浮综合" tvg-logo="https://zzf.new.tg/data/logos/c40510ca1315.png" group-title="🌴 广东频道",云浮综合
 http://xhyx.gz.cn:1698/udp/239.253.43.195:5146
@@ -8478,8 +8448,6 @@ http://vpn.jk960.cn:8686/udp/239.77.0.253:5146
 #EXTINF:-1 tvg-id="云浮综合" tvg-name="云浮综合" tvg-logo="https://zzf.new.tg/data/logos/c40510ca1315.png" group-title="🌴 广东频道",云浮综合
 http://rfx2025.shunderen.top:2345/udp/239.77.0.253:5146
 #EXTINF:-1 tvg-id="佛山公共" tvg-name="佛山公共" tvg-logo="https://zzf.new.tg/data/logos/b6eba7d03abf.png" group-title="🌴 广东频道",佛山公共
-http://113.95.145.41:8880/udp/239.253.43.48:5146
-#EXTINF:-1 tvg-id="佛山公共" tvg-name="佛山公共" tvg-logo="https://zzf.new.tg/data/logos/b6eba7d03abf.png" group-title="🌴 广东频道",佛山公共
 http://net.manyee.net:18888/udp/239.253.43.48:5146
 #EXTINF:-1 tvg-id="佛山公共" tvg-name="佛山公共" tvg-logo="https://zzf.new.tg/data/logos/b6eba7d03abf.png" group-title="🌴 广东频道",佛山公共
 http://xhyx.gz.cn:1698/udp/239.253.43.48:5146
@@ -8492,8 +8460,6 @@ http://183.16.200.23:55555/udp/239.253.43.53:5146
 #EXTINF:-1 tvg-id="佛山公共" tvg-name="佛山公共" tvg-logo="https://zzf.new.tg/data/logos/b6eba7d03abf.png" group-title="🌴 广东频道",佛山公共
 http://home.szjim.top:4000/udp/239.253.43.53:5146
 #EXTINF:-1 tvg-id="佛山公共" tvg-name="佛山公共" tvg-logo="https://zzf.new.tg/data/logos/b6eba7d03abf.png" group-title="🌴 广东频道",佛山公共
-http://113.95.145.41:8880/udp/239.253.43.53:5146
-#EXTINF:-1 tvg-id="佛山公共" tvg-name="佛山公共" tvg-logo="https://zzf.new.tg/data/logos/b6eba7d03abf.png" group-title="🌴 广东频道",佛山公共
 http://net.manyee.net:18888/udp/239.253.43.53:5146
 #EXTINF:-1 tvg-id="佛山公共" tvg-name="佛山公共" tvg-logo="https://zzf.new.tg/data/logos/b6eba7d03abf.png" group-title="🌴 广东频道",佛山公共
 http://xhyx.gz.cn:1698/udp/239.253.43.53:5146
@@ -8504,17 +8470,11 @@ http://rfx2025.shunderen.top:2345/udp/239.253.43.53:5146
 #EXTINF:-1 tvg-id="佛山南海" tvg-name="佛山南海" tvg-logo="https://zzf.new.tg/data/logos/6987faa5c548.png" group-title="🌴 广东频道",佛山南海
 http://183.16.200.23:55555/udp/239.77.0.236:5146
 #EXTINF:-1 tvg-id="佛山南海" tvg-name="佛山南海" tvg-logo="https://zzf.new.tg/data/logos/6987faa5c548.png" group-title="🌴 广东频道",佛山南海
-http://113.95.145.41:8880/udp/239.253.43.54:5146
-#EXTINF:-1 tvg-id="佛山南海" tvg-name="佛山南海" tvg-logo="https://zzf.new.tg/data/logos/6987faa5c548.png" group-title="🌴 广东频道",佛山南海
 http://183.16.200.23:55555/udp/239.253.43.54:5146
-#EXTINF:-1 tvg-id="佛山南海" tvg-name="佛山南海" tvg-logo="https://zzf.new.tg/data/logos/6987faa5c548.png" group-title="🌴 广东频道",佛山南海
-http://113.95.145.41:8880/udp/239.77.0.236:5146
 #EXTINF:-1 tvg-id="佛山南海" tvg-name="佛山南海" tvg-logo="https://zzf.new.tg/data/logos/6987faa5c548.png" group-title="🌴 广东频道",佛山南海
 http://home.szjim.top:4000/udp/239.77.0.236:5146
 #EXTINF:-1 tvg-id="佛山南海" tvg-name="佛山南海" tvg-logo="https://zzf.new.tg/data/logos/6987faa5c548.png" group-title="🌴 广东频道",佛山南海
 http://home.szjim.top:4000/udp/239.253.43.54:5146
-#EXTINF:-1 tvg-id="佛山南海" tvg-name="佛山南海" tvg-logo="https://zzf.new.tg/data/logos/6987faa5c548.png" group-title="🌴 广东频道",佛山南海
-http://113.95.145.41:8880/udp/239.253.43.49:5146
 #EXTINF:-1 tvg-id="佛山南海" tvg-name="佛山南海" tvg-logo="https://zzf.new.tg/data/logos/6987faa5c548.png" group-title="🌴 广东频道",佛山南海
 http://net.manyee.net:18888/udp/239.253.43.49:5146
 #EXTINF:-1 tvg-id="佛山南海" tvg-name="佛山南海" tvg-logo="https://zzf.new.tg/data/logos/6987faa5c548.png" group-title="🌴 广东频道",佛山南海
@@ -8542,8 +8502,6 @@ http://vpn.jk960.cn:8686/udp/239.253.43.54:5146
 #EXTINF:-1 tvg-id="佛山南海" tvg-name="佛山南海" tvg-logo="https://zzf.new.tg/data/logos/6987faa5c548.png" group-title="🌴 广东频道",佛山南海
 http://rfx2025.shunderen.top:2345/udp/239.253.43.54:5146
 #EXTINF:-1 tvg-id="佛山影视" tvg-name="佛山影视" tvg-logo="https://zzf.new.tg/data/logos/4a5a0fcb0c00.png" group-title="🌴 广东频道",佛山影视
-http://113.95.145.41:8880/udp/239.253.43.51:5146
-#EXTINF:-1 tvg-id="佛山影视" tvg-name="佛山影视" tvg-logo="https://zzf.new.tg/data/logos/4a5a0fcb0c00.png" group-title="🌴 广东频道",佛山影视
 http://net.manyee.net:18888/udp/239.253.43.51:5146
 #EXTINF:-1 tvg-id="佛山影视" tvg-name="佛山影视" tvg-logo="https://zzf.new.tg/data/logos/4a5a0fcb0c00.png" group-title="🌴 广东频道",佛山影视
 http://xhyx.gz.cn:1698/udp/239.253.43.51:5146
@@ -8554,8 +8512,6 @@ http://vpn.jk960.cn:8686/udp/239.253.43.51:5146
 #EXTINF:-1 tvg-id="佛山影视" tvg-name="佛山影视" tvg-logo="https://zzf.new.tg/data/logos/4a5a0fcb0c00.png" group-title="🌴 广东频道",佛山影视
 http://rfx2025.shunderen.top:2345/udp/239.253.43.51:5146
 #EXTINF:-1 tvg-id="佛山影视" tvg-name="佛山影视" tvg-logo="https://zzf.new.tg/data/logos/4a5a0fcb0c00.png" group-title="🌴 广东频道",佛山影视
-http://113.95.145.41:8880/udp/239.253.43.56:5146
-#EXTINF:-1 tvg-id="佛山影视" tvg-name="佛山影视" tvg-logo="https://zzf.new.tg/data/logos/4a5a0fcb0c00.png" group-title="🌴 广东频道",佛山影视
 http://net.manyee.net:18888/udp/239.253.43.56:5146
 #EXTINF:-1 tvg-id="佛山影视" tvg-name="佛山影视" tvg-logo="https://zzf.new.tg/data/logos/4a5a0fcb0c00.png" group-title="🌴 广东频道",佛山影视
 http://xhyx.gz.cn:1698/udp/239.253.43.56:5146
@@ -8565,8 +8521,6 @@ http://183.16.200.23:55555/udp/239.253.43.56:5146
 http://vpn.jk960.cn:8686/udp/239.253.43.56:5146
 #EXTINF:-1 tvg-id="佛山综合" tvg-name="佛山综合" tvg-logo="https://zzf.new.tg/data/logos/d5ecf7fa67ab.png" group-title="🌴 广东频道",佛山综合
 http://183.16.200.23:55555/udp/239.253.43.57:5146
-#EXTINF:-1 tvg-id="佛山综合" tvg-name="佛山综合" tvg-logo="https://zzf.new.tg/data/logos/d5ecf7fa67ab.png" group-title="🌴 广东频道",佛山综合
-http://113.95.145.41:8880/udp/239.253.43.57:5146
 #EXTINF:-1 tvg-id="佛山综合" tvg-name="佛山综合" tvg-logo="https://zzf.new.tg/data/logos/d5ecf7fa67ab.png" group-title="🌴 广东频道",佛山综合
 http://home.szjim.top:4000/udp/239.253.43.57:5146
 #EXTINF:-1 tvg-id="佛山综合" tvg-name="佛山综合" tvg-logo="https://zzf.new.tg/data/logos/d5ecf7fa67ab.png" group-title="🌴 广东频道",佛山综合
@@ -8582,13 +8536,9 @@ http://183.16.200.23:55555/udp/239.253.43.55:5146
 #EXTINF:-1 tvg-id="佛山顺德" tvg-name="佛山顺德" tvg-logo="https://zzf.new.tg/data/logos/fee75eb56eb6.png" group-title="🌴 广东频道",佛山顺德
 http://home.szjim.top:4000/udp/239.253.43.55:5146
 #EXTINF:-1 tvg-id="佛山顺德" tvg-name="佛山顺德" tvg-logo="https://zzf.new.tg/data/logos/fee75eb56eb6.png" group-title="🌴 广东频道",佛山顺德
-http://113.95.145.41:8880/udp/239.253.43.50:5146
-#EXTINF:-1 tvg-id="佛山顺德" tvg-name="佛山顺德" tvg-logo="https://zzf.new.tg/data/logos/fee75eb56eb6.png" group-title="🌴 广东频道",佛山顺德
 http://xhyx.gz.cn:1698/udp/239.253.43.50:5146
 #EXTINF:-1 tvg-id="佛山顺德" tvg-name="佛山顺德" tvg-logo="https://zzf.new.tg/data/logos/fee75eb56eb6.png" group-title="🌴 广东频道",佛山顺德
 http://rfx2025.shunderen.top:2345/udp/239.253.43.50:5146
-#EXTINF:-1 tvg-id="佛山顺德" tvg-name="佛山顺德" tvg-logo="https://zzf.new.tg/data/logos/fee75eb56eb6.png" group-title="🌴 广东频道",佛山顺德
-http://113.95.145.41:8880/udp/239.253.43.55:5146
 #EXTINF:-1 tvg-id="佛山顺德" tvg-name="佛山顺德" tvg-logo="https://zzf.new.tg/data/logos/fee75eb56eb6.png" group-title="🌴 广东频道",佛山顺德
 http://net.manyee.net:18888/udp/239.253.43.55:5146
 #EXTINF:-1 tvg-id="佛山顺德" tvg-name="佛山顺德" tvg-logo="https://zzf.new.tg/data/logos/fee75eb56eb6.png" group-title="🌴 广东频道",佛山顺德
@@ -8616,10 +8566,6 @@ http://net.manyee.net:18888/udp/239.77.0.22:5146
 #EXTINF:-1 tvg-id="南方购物" tvg-name="南方购物" tvg-logo="https://zzf.new.tg/data/logos/lib/b87ff4fd8cc8.png" group-title="🌴 广东频道",南方购物
 http://183.16.200.23:55555/udp/239.77.0.22:5146
 #EXTINF:-1 tvg-id="南方购物" tvg-name="南方购物" tvg-logo="https://zzf.new.tg/data/logos/lib/b87ff4fd8cc8.png" group-title="🌴 广东频道",南方购物
-http://113.95.145.41:8880/udp/239.77.0.19:5146
-#EXTINF:-1 tvg-id="南方购物" tvg-name="南方购物" tvg-logo="https://zzf.new.tg/data/logos/lib/b87ff4fd8cc8.png" group-title="🌴 广东频道",南方购物
-http://113.95.145.41:8880/udp/239.77.0.22:5146
-#EXTINF:-1 tvg-id="南方购物" tvg-name="南方购物" tvg-logo="https://zzf.new.tg/data/logos/lib/b87ff4fd8cc8.png" group-title="🌴 广东频道",南方购物
 http://home.szjim.top:4000/udp/239.77.0.19:5146
 #EXTINF:-1 tvg-id="南方购物" tvg-name="南方购物" tvg-logo="https://zzf.new.tg/data/logos/lib/b87ff4fd8cc8.png" group-title="🌴 广东频道",南方购物
 http://home.szjim.top:4000/udp/239.77.0.22:5146
@@ -8644,8 +8590,6 @@ http://120.238.84.45:9901/tsfile/live/1095_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="岭南戏曲" tvg-name="岭南戏曲" tvg-logo="https://zzf.new.tg/data/logos/lib/ab232271a3d2.png" group-title="🌴 广东频道",岭南戏曲
 http://183.16.200.23:55555/udp/239.77.0.16:5146
 #EXTINF:-1 tvg-id="岭南戏曲" tvg-name="岭南戏曲" tvg-logo="https://zzf.new.tg/data/logos/lib/ab232271a3d2.png" group-title="🌴 广东频道",岭南戏曲
-http://113.95.145.41:8880/udp/239.77.0.16:5146
-#EXTINF:-1 tvg-id="岭南戏曲" tvg-name="岭南戏曲" tvg-logo="https://zzf.new.tg/data/logos/lib/ab232271a3d2.png" group-title="🌴 广东频道",岭南戏曲
 http://home.szjim.top:4000/udp/239.77.0.16:5146
 #EXTINF:-1 tvg-id="岭南戏曲" tvg-name="岭南戏曲" tvg-logo="https://zzf.new.tg/data/logos/lib/ab232271a3d2.png" group-title="🌴 广东频道",岭南戏曲
 http://xhyx.gz.cn:1698/udp/239.77.0.16:5146
@@ -8662,17 +8606,9 @@ http://183.16.200.23:55555/udp/239.77.0.6:5146
 #EXTINF:-1 tvg-id="广东体育" tvg-name="广东体育" tvg-logo="https://zzf.new.tg/data/logos/lib/672783750d3b.png" group-title="🌴 广东频道",广东体育
 http://183.16.200.23:55555/udp/239.77.0.168:5146
 #EXTINF:-1 tvg-id="广东体育" tvg-name="广东体育" tvg-logo="https://zzf.new.tg/data/logos/lib/672783750d3b.png" group-title="🌴 广东频道",广东体育
-http://113.95.145.41:8880/udp/239.77.0.6:5146
-#EXTINF:-1 tvg-id="广东体育" tvg-name="广东体育" tvg-logo="https://zzf.new.tg/data/logos/lib/672783750d3b.png" group-title="🌴 广东频道",广东体育
 http://183.16.200.23:55555/udp/239.77.0.112:5146
 #EXTINF:-1 tvg-id="广东体育" tvg-name="广东体育" tvg-logo="https://zzf.new.tg/data/logos/lib/672783750d3b.png" group-title="🌴 广东频道",广东体育
-http://113.95.145.41:8880/udp/239.77.1.97:5146
-#EXTINF:-1 tvg-id="广东体育" tvg-name="广东体育" tvg-logo="https://zzf.new.tg/data/logos/lib/672783750d3b.png" group-title="🌴 广东频道",广东体育
 http://linlian123.top:4022/udp/239.77.0.6:5146
-#EXTINF:-1 tvg-id="广东体育" tvg-name="广东体育" tvg-logo="https://zzf.new.tg/data/logos/lib/672783750d3b.png" group-title="🌴 广东频道",广东体育
-http://113.95.145.41:8880/udp/239.77.0.168:5146
-#EXTINF:-1 tvg-id="广东体育" tvg-name="广东体育" tvg-logo="https://zzf.new.tg/data/logos/lib/672783750d3b.png" group-title="🌴 广东频道",广东体育
-http://113.95.145.41:8880/udp/239.77.0.112:5146
 #EXTINF:-1 tvg-id="广东体育" tvg-name="广东体育" tvg-logo="https://zzf.new.tg/data/logos/lib/672783750d3b.png" group-title="🌴 广东频道",广东体育
 http://vpn.jk960.cn:8686/udp/239.77.0.168:5146
 #EXTINF:-1 tvg-id="广东体育" tvg-name="广东体育" tvg-logo="https://zzf.new.tg/data/logos/lib/672783750d3b.png" group-title="🌴 广东频道",广东体育
@@ -8693,10 +8629,16 @@ http://xhyx.gz.cn:1698/udp/239.77.0.168:5146
 http://rfx2025.shunderen.top:2345/udp/239.77.0.168:5146
 #EXTINF:-1 tvg-id="广东体育" tvg-name="广东体育" tvg-logo="https://zzf.new.tg/data/logos/lib/672783750d3b.png" group-title="🌴 广东频道",广东体育
 http://net.manyee.net:18888/udp/239.77.0.6:5146
+#EXTINF:-1 tvg-id="广东体育" tvg-name="广东体育" tvg-logo="https://zzf.new.tg/data/logos/lib/672783750d3b.png" group-title="🌴 广东频道",广东体育
+http://net.manyee.net:18888/udp/239.77.1.97:5146
+#EXTINF:-1 tvg-id="广东体育" tvg-name="广东体育" tvg-logo="https://zzf.new.tg/data/logos/lib/672783750d3b.png" group-title="🌴 广东频道",广东体育
+http://xhyx.gz.cn:1698/udp/239.77.0.6:5146
+#EXTINF:-1 tvg-id="广东体育" tvg-name="广东体育" tvg-logo="https://zzf.new.tg/data/logos/lib/672783750d3b.png" group-title="🌴 广东频道",广东体育
+http://xhyx.gz.cn:1698/udp/239.77.1.97:5146
+#EXTINF:-1 tvg-id="广东体育" tvg-name="广东体育" tvg-logo="https://zzf.new.tg/data/logos/lib/672783750d3b.png" group-title="🌴 广东频道",广东体育
+http://120.198.86.186:9901/tsfile/live/1014_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="广东国际" tvg-name="广东国际" tvg-logo="https://zzf.new.tg/data/logos/lib/c240302a52e7.png" group-title="🌴 广东频道",广东国际
 http://183.16.200.23:55555/udp/239.77.0.7:5146
-#EXTINF:-1 tvg-id="广东国际" tvg-name="广东国际" tvg-logo="https://zzf.new.tg/data/logos/lib/c240302a52e7.png" group-title="🌴 广东频道",广东国际
-http://113.95.145.41:8880/udp/239.77.0.7:5146
 #EXTINF:-1 tvg-id="广东国际" tvg-name="广东国际" tvg-logo="https://zzf.new.tg/data/logos/lib/c240302a52e7.png" group-title="🌴 广东频道",广东国际
 http://linlian123.top:4022/udp/239.77.0.7:5146
 #EXTINF:-1 tvg-id="广东国际" tvg-name="广东国际" tvg-logo="https://zzf.new.tg/data/logos/lib/c240302a52e7.png" group-title="🌴 广东频道",广东国际
@@ -8711,10 +8653,6 @@ http://rfx2025.shunderen.top:2345/udp/239.77.0.250:5146
 http://183.16.200.23:55555/udp/239.77.0.250:5146
 #EXTINF:-1 tvg-id="广东少儿" tvg-name="广东少儿" tvg-logo="https://zzf.new.tg/data/logos/lib/90c6c853b4dd.png" group-title="🌴 广东频道",广东少儿
 http://183.16.200.23:55555/udp/239.77.0.12:5146
-#EXTINF:-1 tvg-id="广东少儿" tvg-name="广东少儿" tvg-logo="https://zzf.new.tg/data/logos/lib/90c6c853b4dd.png" group-title="🌴 广东频道",广东少儿
-http://113.95.145.41:8880/udp/239.77.0.12:5146
-#EXTINF:-1 tvg-id="广东少儿" tvg-name="广东少儿" tvg-logo="https://zzf.new.tg/data/logos/lib/90c6c853b4dd.png" group-title="🌴 广东频道",广东少儿
-http://113.95.145.41:8880/udp/239.77.0.250:5146
 #EXTINF:-1 tvg-id="广东少儿" tvg-name="广东少儿" tvg-logo="https://zzf.new.tg/data/logos/lib/90c6c853b4dd.png" group-title="🌴 广东频道",广东少儿
 http://home.szjim.top:4000/udp/239.77.0.12:5146
 #EXTINF:-1 tvg-id="广东少儿" tvg-name="广东少儿" tvg-logo="https://zzf.new.tg/data/logos/lib/90c6c853b4dd.png" group-title="🌴 广东频道",广东少儿
@@ -8736,13 +8674,9 @@ http://183.16.200.23:55555/udp/239.77.0.11:5146
 #EXTINF:-1 tvg-id="广东影视" tvg-name="广东影视" tvg-logo="https://zzf.new.tg/data/logos/lib/6c74569a9376.png" group-title="🌴 广东频道",广东影视
 http://net.manyee.net:18888/udp/239.77.0.11:5146
 #EXTINF:-1 tvg-id="广东影视" tvg-name="广东影视" tvg-logo="https://zzf.new.tg/data/logos/lib/6c74569a9376.png" group-title="🌴 广东频道",广东影视
-http://113.95.145.41:8880/udp/239.77.0.11:5146
-#EXTINF:-1 tvg-id="广东影视" tvg-name="广东影视" tvg-logo="https://zzf.new.tg/data/logos/lib/6c74569a9376.png" group-title="🌴 广东频道",广东影视
 http://183.16.200.23:55555/udp/239.77.0.217:5146
 #EXTINF:-1 tvg-id="广东影视" tvg-name="广东影视" tvg-logo="https://zzf.new.tg/data/logos/lib/6c74569a9376.png" group-title="🌴 广东频道",广东影视
 http://home.szjim.top:4000/udp/239.77.0.11:5146
-#EXTINF:-1 tvg-id="广东影视" tvg-name="广东影视" tvg-logo="https://zzf.new.tg/data/logos/lib/6c74569a9376.png" group-title="🌴 广东频道",广东影视
-http://113.95.145.41:8880/udp/239.77.0.217:5146
 #EXTINF:-1 tvg-id="广东影视" tvg-name="广东影视" tvg-logo="https://zzf.new.tg/data/logos/lib/6c74569a9376.png" group-title="🌴 广东频道",广东影视
 http://home.szjim.top:4000/udp/239.77.0.217:5146
 #EXTINF:-1 tvg-id="广东影视" tvg-name="广东影视" tvg-logo="https://zzf.new.tg/data/logos/lib/6c74569a9376.png" group-title="🌴 广东频道",广东影视
@@ -8757,8 +8691,6 @@ http://vpn.jk960.cn:8686/udp/239.77.0.11:5146
 http://rfx2025.shunderen.top:2345/udp/239.77.0.11:5146
 #EXTINF:-1 tvg-id="广东影视" tvg-name="广东影视" tvg-logo="https://zzf.new.tg/data/logos/lib/6c74569a9376.png" group-title="🌴 广东频道",广东影视
 http://120.198.86.186:9901/tsfile/live/1018_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="广东房产" tvg-name="广东房产" tvg-logo="https://zzf.new.tg/data/logos/lib/76d308ab52e0.png" group-title="🌴 广东频道",广东房产
-http://113.95.145.41:8880/udp/239.77.0.14:5146
 #EXTINF:-1 tvg-id="广东房产" tvg-name="广东房产" tvg-logo="https://zzf.new.tg/data/logos/lib/76d308ab52e0.png" group-title="🌴 广东频道",广东房产
 http://linlian123.top:4022/udp/239.77.0.14:5146
 #EXTINF:-1 tvg-id="广东房产" tvg-name="广东房产" tvg-logo="https://zzf.new.tg/data/logos/lib/76d308ab52e0.png" group-title="🌴 广东频道",广东房产
@@ -8784,13 +8716,9 @@ http://linlian123.top:4022/udp/239.77.0.173:5146
 #EXTINF:-1 tvg-id="广东新闻" tvg-name="广东新闻" tvg-logo="https://zzf.new.tg/data/logos/lib/c4fc98e8529e.png" group-title="🌴 广东频道",广东新闻
 http://vpn.jk960.cn:8686/udp/239.77.0.173:5146
 #EXTINF:-1 tvg-id="广东新闻" tvg-name="广东新闻" tvg-logo="https://zzf.new.tg/data/logos/lib/c4fc98e8529e.png" group-title="🌴 广东频道",广东新闻
-http://113.95.145.41:8880/udp/239.77.0.173:5146
-#EXTINF:-1 tvg-id="广东新闻" tvg-name="广东新闻" tvg-logo="https://zzf.new.tg/data/logos/lib/c4fc98e8529e.png" group-title="🌴 广东频道",广东新闻
 http://home.szjim.top:4000/udp/239.77.0.173:5146
 #EXTINF:-1 tvg-id="广东新闻" tvg-name="广东新闻" tvg-logo="https://zzf.new.tg/data/logos/lib/c4fc98e8529e.png" group-title="🌴 广东频道",广东新闻
 http://home.szjim.top:4000/udp/239.77.0.4:5146
-#EXTINF:-1 tvg-id="广东新闻" tvg-name="广东新闻" tvg-logo="https://zzf.new.tg/data/logos/lib/c4fc98e8529e.png" group-title="🌴 广东频道",广东新闻
-http://113.95.145.41:8880/udp/239.77.0.4:5146
 #EXTINF:-1 tvg-id="广东新闻" tvg-name="广东新闻" tvg-logo="https://zzf.new.tg/data/logos/lib/c4fc98e8529e.png" group-title="🌴 广东频道",广东新闻
 http://xhyx.gz.cn:1698/udp/239.77.0.173:5146
 #EXTINF:-1 tvg-id="广东新闻" tvg-name="广东新闻" tvg-logo="https://zzf.new.tg/data/logos/lib/c4fc98e8529e.png" group-title="🌴 广东频道",广东新闻
@@ -8814,15 +8742,11 @@ http://120.238.84.45:9901/tsfile/live/1011_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="广东民生" tvg-name="广东民生" tvg-logo="https://zzf.new.tg/data/logos/lib/68723ce2e3d3.png" group-title="🌴 广东频道",广东民生
 http://183.16.200.23:55555/udp/239.77.0.5:5146
 #EXTINF:-1 tvg-id="广东民生" tvg-name="广东民生" tvg-logo="https://zzf.new.tg/data/logos/lib/68723ce2e3d3.png" group-title="🌴 广东频道",广东民生
-http://113.95.145.41:8880/udp/239.77.0.225:5146
-#EXTINF:-1 tvg-id="广东民生" tvg-name="广东民生" tvg-logo="https://zzf.new.tg/data/logos/lib/68723ce2e3d3.png" group-title="🌴 广东频道",广东民生
 http://183.16.200.23:55555/udp/239.77.0.225:5146
 #EXTINF:-1 tvg-id="广东民生" tvg-name="广东民生" tvg-logo="https://zzf.new.tg/data/logos/lib/68723ce2e3d3.png" group-title="🌴 广东频道",广东民生
 http://home.szjim.top:4000/udp/239.77.0.225:5146
 #EXTINF:-1 tvg-id="广东民生" tvg-name="广东民生" tvg-logo="https://zzf.new.tg/data/logos/lib/68723ce2e3d3.png" group-title="🌴 广东频道",广东民生
 http://home.szjim.top:4000/udp/239.77.0.5:5146
-#EXTINF:-1 tvg-id="广东民生" tvg-name="广东民生" tvg-logo="https://zzf.new.tg/data/logos/lib/68723ce2e3d3.png" group-title="🌴 广东频道",广东民生
-http://113.95.145.41:8880/udp/239.77.0.5:5146
 #EXTINF:-1 tvg-id="广东民生" tvg-name="广东民生" tvg-logo="https://zzf.new.tg/data/logos/lib/68723ce2e3d3.png" group-title="🌴 广东频道",广东民生
 http://net.manyee.net:18888/udp/239.77.0.225:5146
 #EXTINF:-1 tvg-id="广东民生" tvg-name="广东民生" tvg-logo="https://zzf.new.tg/data/logos/lib/68723ce2e3d3.png" group-title="🌴 广东频道",广东民生
@@ -8854,15 +8778,9 @@ http://vpn.jk960.cn:8686/udp/239.77.0.114:5146
 #EXTINF:-1 tvg-id="广东珠江" tvg-name="广东珠江" tvg-logo="https://zzf.new.tg/data/logos/lib/5941bbcd4db8.png" group-title="🌴 广东频道",广东珠江
 http://home.szjim.top:4000/udp/239.77.1.94:5146
 #EXTINF:-1 tvg-id="广东珠江" tvg-name="广东珠江" tvg-logo="https://zzf.new.tg/data/logos/lib/5941bbcd4db8.png" group-title="🌴 广东频道",广东珠江
-http://113.95.145.41:8880/udp/239.77.1.94:5146
-#EXTINF:-1 tvg-id="广东珠江" tvg-name="广东珠江" tvg-logo="https://zzf.new.tg/data/logos/lib/5941bbcd4db8.png" group-title="🌴 广东频道",广东珠江
 http://home.szjim.top:4000/udp/239.77.0.1:5146
 #EXTINF:-1 tvg-id="广东珠江" tvg-name="广东珠江" tvg-logo="https://zzf.new.tg/data/logos/lib/5941bbcd4db8.png" group-title="🌴 广东频道",广东珠江
-http://113.95.145.41:8880/udp/239.77.0.114:5146
-#EXTINF:-1 tvg-id="广东珠江" tvg-name="广东珠江" tvg-logo="https://zzf.new.tg/data/logos/lib/5941bbcd4db8.png" group-title="🌴 广东频道",广东珠江
 http://home.szjim.top:4000/udp/239.77.0.114:5146
-#EXTINF:-1 tvg-id="广东珠江" tvg-name="广东珠江" tvg-logo="https://zzf.new.tg/data/logos/lib/5941bbcd4db8.png" group-title="🌴 广东频道",广东珠江
-http://113.95.145.41:8880/udp/239.77.0.1:5146
 #EXTINF:-1 tvg-id="广东珠江" tvg-name="广东珠江" tvg-logo="https://zzf.new.tg/data/logos/lib/5941bbcd4db8.png" group-title="🌴 广东频道",广东珠江
 http://xhyx.gz.cn:1698/udp/239.77.0.1:5146
 #EXTINF:-1 tvg-id="广东珠江" tvg-name="广东珠江" tvg-logo="https://zzf.new.tg/data/logos/lib/5941bbcd4db8.png" group-title="🌴 广东频道",广东珠江
@@ -8890,8 +8808,6 @@ http://linlian123.top:4022/udp/239.77.0.85:5146
 #EXTINF:-1 tvg-id="广东经济科教" tvg-name="广东经济科教" tvg-logo="https://zzf.new.tg/data/logos/lib/56180f94d7ec.png" group-title="🌴 广东频道",广东经济科教
 http://home.szjim.top:4000/udp/239.77.0.85:5146
 #EXTINF:-1 tvg-id="广东经济科教" tvg-name="广东经济科教" tvg-logo="https://zzf.new.tg/data/logos/lib/56180f94d7ec.png" group-title="🌴 广东频道",广东经济科教
-http://113.95.145.41:8880/udp/239.77.0.85:5146
-#EXTINF:-1 tvg-id="广东经济科教" tvg-name="广东经济科教" tvg-logo="https://zzf.new.tg/data/logos/lib/56180f94d7ec.png" group-title="🌴 广东频道",广东经济科教
 http://net.manyee.net:18888/udp/239.77.0.85:5146
 #EXTINF:-1 tvg-id="广东经济科教" tvg-name="广东经济科教" tvg-logo="https://zzf.new.tg/data/logos/lib/56180f94d7ec.png" group-title="🌴 广东频道",广东经济科教
 http://xhyx.gz.cn:1698/udp/239.77.0.85:5146
@@ -8901,8 +8817,6 @@ http://rfx2025.shunderen.top:2345/udp/239.77.0.85:5146
 http://vpn.jk960.cn:8686/udp/239.77.0.167:5146
 #EXTINF:-1 tvg-id="广东经济科教" tvg-name="广东经济科教" tvg-logo="https://zzf.new.tg/data/logos/lib/56180f94d7ec.png" group-title="🌴 广东频道",广东经济科教
 http://183.16.200.23:55555/udp/239.77.0.167:5146
-#EXTINF:-1 tvg-id="广东经济科教" tvg-name="广东经济科教" tvg-logo="https://zzf.new.tg/data/logos/lib/56180f94d7ec.png" group-title="🌴 广东频道",广东经济科教
-http://113.95.145.41:8880/udp/239.77.0.167:5146
 #EXTINF:-1 tvg-id="广东经济科教" tvg-name="广东经济科教" tvg-logo="https://zzf.new.tg/data/logos/lib/56180f94d7ec.png" group-title="🌴 广东频道",广东经济科教
 http://home.szjim.top:4000/udp/239.77.0.167:5146
 #EXTINF:-1 tvg-id="广东经济科教" tvg-name="广东经济科教" tvg-logo="https://zzf.new.tg/data/logos/lib/56180f94d7ec.png" group-title="🌴 广东频道",广东经济科教
@@ -8916,8 +8830,6 @@ http://183.16.200.23:55555/udp/239.77.0.8:5146
 #EXTINF:-1 tvg-id="广东经济科教" tvg-name="广东经济科教" tvg-logo="https://zzf.new.tg/data/logos/lib/56180f94d7ec.png" group-title="🌴 广东频道",广东经济科教
 http://home.szjim.top:4000/udp/239.77.0.8:5146
 #EXTINF:-1 tvg-id="广东经济科教" tvg-name="广东经济科教" tvg-logo="https://zzf.new.tg/data/logos/lib/56180f94d7ec.png" group-title="🌴 广东频道",广东经济科教
-http://113.95.145.41:8880/udp/239.77.0.8:5146
-#EXTINF:-1 tvg-id="广东经济科教" tvg-name="广东经济科教" tvg-logo="https://zzf.new.tg/data/logos/lib/56180f94d7ec.png" group-title="🌴 广东频道",广东经济科教
 http://xhyx.gz.cn:1698/udp/239.77.0.8:5146
 #EXTINF:-1 tvg-id="广州影视" tvg-name="广州影视" tvg-logo="https://zzf.new.tg/data/logos/lib/4d8cb0cc9913.png" group-title="🌴 广东频道",广州影视
 http://net.manyee.net:18888/udp/239.253.43.68:5146
@@ -8930,11 +8842,7 @@ http://xhyx.gz.cn:1698/udp/239.253.43.73:5146
 #EXTINF:-1 tvg-id="广州新闻" tvg-name="广州新闻" tvg-logo="https://zzf.new.tg/data/logos/lib/adfbc3c7506f.png" group-title="🌴 广东频道",广州新闻
 http://183.16.200.23:55555/udp/239.253.43.72:5146
 #EXTINF:-1 tvg-id="广州新闻" tvg-name="广州新闻" tvg-logo="https://zzf.new.tg/data/logos/lib/adfbc3c7506f.png" group-title="🌴 广东频道",广州新闻
-http://113.95.145.41:8880/udp/239.253.43.72:5146
-#EXTINF:-1 tvg-id="广州新闻" tvg-name="广州新闻" tvg-logo="https://zzf.new.tg/data/logos/lib/adfbc3c7506f.png" group-title="🌴 广东频道",广州新闻
 http://home.szjim.top:4000/udp/239.253.43.72:5146
-#EXTINF:-1 tvg-id="广州新闻" tvg-name="广州新闻" tvg-logo="https://zzf.new.tg/data/logos/lib/adfbc3c7506f.png" group-title="🌴 广东频道",广州新闻
-http://113.95.145.41:8880/udp/239.253.43.67:5146
 #EXTINF:-1 tvg-id="广州新闻" tvg-name="广州新闻" tvg-logo="https://zzf.new.tg/data/logos/lib/adfbc3c7506f.png" group-title="🌴 广东频道",广州新闻
 http://net.manyee.net:18888/udp/239.253.43.67:5146
 #EXTINF:-1 tvg-id="广州新闻" tvg-name="广州新闻" tvg-logo="https://zzf.new.tg/data/logos/lib/adfbc3c7506f.png" group-title="🌴 广东频道",广州新闻
@@ -8950,8 +8858,6 @@ http://net.manyee.net:18888/udp/239.253.43.72:5146
 #EXTINF:-1 tvg-id="广州新闻" tvg-name="广州新闻" tvg-logo="https://zzf.new.tg/data/logos/lib/adfbc3c7506f.png" group-title="🌴 广东频道",广州新闻
 http://xhyx.gz.cn:1698/udp/239.253.43.72:5146
 #EXTINF:-1 tvg-id="广州法治" tvg-name="广州法治" tvg-logo="https://zzf.new.tg/data/logos/lib/84e877b5b631.png" group-title="🌴 广东频道",广州法治
-http://113.95.145.41:8880/udp/239.253.43.69:5146
-#EXTINF:-1 tvg-id="广州法治" tvg-name="广州法治" tvg-logo="https://zzf.new.tg/data/logos/lib/84e877b5b631.png" group-title="🌴 广东频道",广州法治
 http://net.manyee.net:18888/udp/239.253.43.69:5146
 #EXTINF:-1 tvg-id="广州法治" tvg-name="广州法治" tvg-logo="https://zzf.new.tg/data/logos/lib/84e877b5b631.png" group-title="🌴 广东频道",广州法治
 http://xhyx.gz.cn:1698/udp/239.253.43.69:5146
@@ -8962,8 +8868,6 @@ http://vpn.jk960.cn:8686/udp/239.253.43.69:5146
 #EXTINF:-1 tvg-id="广州法治" tvg-name="广州法治" tvg-logo="https://zzf.new.tg/data/logos/lib/84e877b5b631.png" group-title="🌴 广东频道",广州法治
 http://rfx2025.shunderen.top:2345/udp/239.253.43.69:5146
 #EXTINF:-1 tvg-id="广州法治" tvg-name="广州法治" tvg-logo="https://zzf.new.tg/data/logos/lib/84e877b5b631.png" group-title="🌴 广东频道",广州法治
-http://113.95.145.41:8880/udp/239.253.43.74:5146
-#EXTINF:-1 tvg-id="广州法治" tvg-name="广州法治" tvg-logo="https://zzf.new.tg/data/logos/lib/84e877b5b631.png" group-title="🌴 广东频道",广州法治
 http://net.manyee.net:18888/udp/239.253.43.74:5146
 #EXTINF:-1 tvg-id="广州法治" tvg-name="广州法治" tvg-logo="https://zzf.new.tg/data/logos/lib/84e877b5b631.png" group-title="🌴 广东频道",广州法治
 http://xhyx.gz.cn:1698/udp/239.253.43.74:5146
@@ -8973,8 +8877,6 @@ http://183.16.200.23:55555/udp/239.253.43.74:5146
 http://rfx2025.shunderen.top:2345/udp/239.253.43.74:5146
 #EXTINF:-1 tvg-id="广州竞赛" tvg-name="广州竞赛" tvg-logo="https://zzf.new.tg/data/logos/lib/4a664d1ca79e.png" group-title="🌴 广东频道",广州竞赛
 http://rfx2025.shunderen.top:2345/udp/239.253.43.70:5146
-#EXTINF:-1 tvg-id="广州竞赛" tvg-name="广州竞赛" tvg-logo="https://zzf.new.tg/data/logos/lib/4a664d1ca79e.png" group-title="🌴 广东频道",广州竞赛
-http://113.95.145.41:8880/udp/239.253.43.70:5146
 #EXTINF:-1 tvg-id="广州竞赛" tvg-name="广州竞赛" tvg-logo="https://zzf.new.tg/data/logos/lib/4a664d1ca79e.png" group-title="🌴 广东频道",广州竞赛
 http://home.szjim.top:4000/udp/239.253.43.70:5146
 #EXTINF:-1 tvg-id="广州竞赛" tvg-name="广州竞赛" tvg-logo="https://zzf.new.tg/data/logos/lib/4a664d1ca79e.png" group-title="🌴 广东频道",广州竞赛
@@ -8990,8 +8892,6 @@ http://rfx2025.shunderen.top:2345/udp/239.253.43.75:5146
 #EXTINF:-1 tvg-id="广州竞赛" tvg-name="广州竞赛" tvg-logo="https://zzf.new.tg/data/logos/lib/4a664d1ca79e.png" group-title="🌴 广东频道",广州竞赛
 http://183.16.200.23:55555/udp/239.253.43.75:5146
 #EXTINF:-1 tvg-id="广州竞赛" tvg-name="广州竞赛" tvg-logo="https://zzf.new.tg/data/logos/lib/4a664d1ca79e.png" group-title="🌴 广东频道",广州竞赛
-http://113.95.145.41:8880/udp/239.253.43.75:5146
-#EXTINF:-1 tvg-id="广州竞赛" tvg-name="广州竞赛" tvg-logo="https://zzf.new.tg/data/logos/lib/4a664d1ca79e.png" group-title="🌴 广东频道",广州竞赛
 http://vpn.jk960.cn:8686/udp/239.253.43.75:5146
 #EXTINF:-1 tvg-id="广州竞赛" tvg-name="广州竞赛" tvg-logo="https://zzf.new.tg/data/logos/lib/4a664d1ca79e.png" group-title="🌴 广东频道",广州竞赛
 http://home.szjim.top:4000/udp/239.253.43.75:5146
@@ -9001,8 +8901,6 @@ http://net.manyee.net:18888/udp/239.253.43.75:5146
 http://xhyx.gz.cn:1698/udp/239.253.43.75:5146
 #EXTINF:-1 tvg-id="广州综合" tvg-name="广州综合" tvg-logo="https://zzf.new.tg/data/logos/lib/e609751813b3.png" group-title="🌴 广东频道",广州综合
 http://183.16.200.23:55555/udp/239.253.43.71:5146
-#EXTINF:-1 tvg-id="广州综合" tvg-name="广州综合" tvg-logo="https://zzf.new.tg/data/logos/lib/e609751813b3.png" group-title="🌴 广东频道",广州综合
-http://113.95.145.41:8880/udp/239.253.43.71:5146
 #EXTINF:-1 tvg-id="广州综合" tvg-name="广州综合" tvg-logo="https://zzf.new.tg/data/logos/lib/e609751813b3.png" group-title="🌴 广东频道",广州综合
 http://linlian123.top:4022/udp/239.253.43.71:5146
 #EXTINF:-1 tvg-id="广州综合" tvg-name="广州综合" tvg-logo="https://zzf.new.tg/data/logos/lib/e609751813b3.png" group-title="🌴 广东频道",广州综合
@@ -9040,10 +8938,6 @@ http://vpn.jk960.cn:8686/udp/239.77.0.158:5146
 #EXTINF:-1 tvg-id="揭阳生活" tvg-name="揭阳生活" tvg-logo="https://zzf.new.tg/data/logos/d6cbec5d5974.png" group-title="🌴 广东频道",揭阳生活
 http://rfx2025.shunderen.top:2345/udp/239.77.0.158:5146
 #EXTINF:-1 tvg-id="揭阳生活" tvg-name="揭阳生活" tvg-logo="https://zzf.new.tg/data/logos/d6cbec5d5974.png" group-title="🌴 广东频道",揭阳生活
-http://113.95.145.41:8880/udp/239.77.0.251:5146
-#EXTINF:-1 tvg-id="揭阳生活" tvg-name="揭阳生活" tvg-logo="https://zzf.new.tg/data/logos/d6cbec5d5974.png" group-title="🌴 广东频道",揭阳生活
-http://linlian123.top:4022/udp/239.77.0.251:5146
-#EXTINF:-1 tvg-id="揭阳生活" tvg-name="揭阳生活" tvg-logo="https://zzf.new.tg/data/logos/d6cbec5d5974.png" group-title="🌴 广东频道",揭阳生活
 http://net.manyee.net:18888/udp/239.77.0.251:5146
 #EXTINF:-1 tvg-id="揭阳生活" tvg-name="揭阳生活" tvg-logo="https://zzf.new.tg/data/logos/d6cbec5d5974.png" group-title="🌴 广东频道",揭阳生活
 http://xhyx.gz.cn:1698/udp/239.77.0.251:5146
@@ -9058,11 +8952,7 @@ http://rfx2025.shunderen.top:2345/udp/239.77.0.229:5146
 #EXTINF:-1 tvg-id="揭阳综合" tvg-name="揭阳综合" tvg-logo="https://zzf.new.tg/data/logos/32c1cd9bc701.png" group-title="🌴 广东频道",揭阳综合
 http://183.16.200.23:55555/udp/239.77.0.229:5146
 #EXTINF:-1 tvg-id="揭阳综合" tvg-name="揭阳综合" tvg-logo="https://zzf.new.tg/data/logos/32c1cd9bc701.png" group-title="🌴 广东频道",揭阳综合
-http://113.95.145.41:8880/udp/239.77.0.229:5146
-#EXTINF:-1 tvg-id="揭阳综合" tvg-name="揭阳综合" tvg-logo="https://zzf.new.tg/data/logos/32c1cd9bc701.png" group-title="🌴 广东频道",揭阳综合
 http://home.szjim.top:4000/udp/239.77.0.229:5146
-#EXTINF:-1 tvg-id="揭阳综合" tvg-name="揭阳综合" tvg-logo="https://zzf.new.tg/data/logos/32c1cd9bc701.png" group-title="🌴 广东频道",揭阳综合
-http://113.95.145.41:8880/udp/239.77.0.157:5146
 #EXTINF:-1 tvg-id="揭阳综合" tvg-name="揭阳综合" tvg-logo="https://zzf.new.tg/data/logos/32c1cd9bc701.png" group-title="🌴 广东频道",揭阳综合
 http://linlian123.top:4022/udp/239.77.0.157:5146
 #EXTINF:-1 tvg-id="揭阳综合" tvg-name="揭阳综合" tvg-logo="https://zzf.new.tg/data/logos/32c1cd9bc701.png" group-title="🌴 广东频道",揭阳综合
@@ -9106,13 +8996,13 @@ http://120.238.84.45:9901/tsfile/live/1002_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="梅州综合" tvg-name="梅州综合" group-title="🌴 广东频道",梅州综合
 http://120.198.86.186:9901/tsfile/live/1000_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="汕头文旅体育" tvg-name="汕头文旅体育" tvg-logo="https://zzf.new.tg/data/logos/7dcca22aaa8e.png" group-title="🌴 广东频道",汕头文旅体育
+http://linlian123.top:4022/udp/239.253.43.44:5146
+#EXTINF:-1 tvg-id="汕头文旅体育" tvg-name="汕头文旅体育" tvg-logo="https://zzf.new.tg/data/logos/7dcca22aaa8e.png" group-title="🌴 广东频道",汕头文旅体育
 http://xhyx.gz.cn:1698/udp/239.253.43.44:5146
 #EXTINF:-1 tvg-id="汕头文旅体育" tvg-name="汕头文旅体育" tvg-logo="https://zzf.new.tg/data/logos/7dcca22aaa8e.png" group-title="🌴 广东频道",汕头文旅体育
 http://rfx2025.shunderen.top:2345/udp/239.253.43.44:5146
 #EXTINF:-1 tvg-id="汕头文旅体育" tvg-name="汕头文旅体育" tvg-logo="https://zzf.new.tg/data/logos/7dcca22aaa8e.png" group-title="🌴 广东频道",汕头文旅体育
 http://183.16.200.23:55555/udp/239.77.1.132:5146
-#EXTINF:-1 tvg-id="汕头文旅体育" tvg-name="汕头文旅体育" tvg-logo="https://zzf.new.tg/data/logos/7dcca22aaa8e.png" group-title="🌴 广东频道",汕头文旅体育
-http://113.95.145.41:8880/udp/239.77.1.132:5146
 #EXTINF:-1 tvg-id="汕头文旅体育" tvg-name="汕头文旅体育" tvg-logo="https://zzf.new.tg/data/logos/7dcca22aaa8e.png" group-title="🌴 广东频道",汕头文旅体育
 http://home.szjim.top:4000/udp/239.77.1.132:5146
 #EXTINF:-1 tvg-id="汕头文旅体育" tvg-name="汕头文旅体育" tvg-logo="https://zzf.new.tg/data/logos/7dcca22aaa8e.png" group-title="🌴 广东频道",汕头文旅体育
@@ -9138,11 +9028,7 @@ http://rfx2025.shunderen.top:2345/udp/239.253.43.46:5146
 #EXTINF:-1 tvg-id="汕头经济生活" tvg-name="汕头经济生活" tvg-logo="https://zzf.new.tg/data/logos/d0aed2a0be72.png" group-title="🌴 广东频道",汕头经济生活
 http://183.16.200.23:55555/udp/239.77.1.131:5146
 #EXTINF:-1 tvg-id="汕头经济生活" tvg-name="汕头经济生活" tvg-logo="https://zzf.new.tg/data/logos/d0aed2a0be72.png" group-title="🌴 广东频道",汕头经济生活
-http://113.95.145.41:8880/udp/239.77.1.131:5146
-#EXTINF:-1 tvg-id="汕头经济生活" tvg-name="汕头经济生活" tvg-logo="https://zzf.new.tg/data/logos/d0aed2a0be72.png" group-title="🌴 广东频道",汕头经济生活
 http://home.szjim.top:4000/udp/239.77.1.131:5146
-#EXTINF:-1 tvg-id="汕头经济生活" tvg-name="汕头经济生活" tvg-logo="https://zzf.new.tg/data/logos/d0aed2a0be72.png" group-title="🌴 广东频道",汕头经济生活
-http://113.95.145.41:8880/udp/239.253.43.46:5146
 #EXTINF:-1 tvg-id="汕头经济生活" tvg-name="汕头经济生活" tvg-logo="https://zzf.new.tg/data/logos/d0aed2a0be72.png" group-title="🌴 广东频道",汕头经济生活
 http://home.szjim.top:4000/udp/239.253.43.46:5146
 #EXTINF:-1 tvg-id="汕头经济生活" tvg-name="汕头经济生活" tvg-logo="https://zzf.new.tg/data/logos/d0aed2a0be72.png" group-title="🌴 广东频道",汕头经济生活
@@ -9174,10 +9060,6 @@ http://net.manyee.net:18888/udp/239.77.1.130:5146
 #EXTINF:-1 tvg-id="汕头综合" tvg-name="汕头综合" tvg-logo="https://zzf.new.tg/data/logos/5c1bed6c8ffe.png" group-title="🌴 广东频道",汕头综合
 http://vpn.jk960.cn:8686/udp/239.77.1.130:5146
 #EXTINF:-1 tvg-id="汕头综合" tvg-name="汕头综合" tvg-logo="https://zzf.new.tg/data/logos/5c1bed6c8ffe.png" group-title="🌴 广东频道",汕头综合
-http://113.95.145.41:8880/udp/239.77.1.130:5146
-#EXTINF:-1 tvg-id="汕头综合" tvg-name="汕头综合" tvg-logo="https://zzf.new.tg/data/logos/5c1bed6c8ffe.png" group-title="🌴 广东频道",汕头综合
-http://113.95.145.41:8880/udp/239.253.43.45:5146
-#EXTINF:-1 tvg-id="汕头综合" tvg-name="汕头综合" tvg-logo="https://zzf.new.tg/data/logos/5c1bed6c8ffe.png" group-title="🌴 广东频道",汕头综合
 http://home.szjim.top:4000/udp/239.253.43.45:5146
 #EXTINF:-1 tvg-id="汕头综合" tvg-name="汕头综合" tvg-logo="https://zzf.new.tg/data/logos/5c1bed6c8ffe.png" group-title="🌴 广东频道",汕头综合
 http://183.16.200.23:55555/udp/239.77.1.130:5146
@@ -9185,8 +9067,6 @@ http://183.16.200.23:55555/udp/239.77.1.130:5146
 http://home.szjim.top:4000/udp/239.77.1.130:5146
 #EXTINF:-1 tvg-id="汕头综合" tvg-name="汕头综合" tvg-logo="https://zzf.new.tg/data/logos/5c1bed6c8ffe.png" group-title="🌴 广东频道",汕头综合
 http://183.16.200.23:55555/udp/239.253.43.45:5146
-#EXTINF:-1 tvg-id="汕头综合" tvg-name="汕头综合" tvg-logo="https://zzf.new.tg/data/logos/5c1bed6c8ffe.png" group-title="🌴 广东频道",汕头综合
-http://113.95.145.41:8880/udp/239.253.43.30:5146
 #EXTINF:-1 tvg-id="汕头综合" tvg-name="汕头综合" tvg-logo="https://zzf.new.tg/data/logos/5c1bed6c8ffe.png" group-title="🌴 广东频道",汕头综合
 http://net.manyee.net:18888/udp/239.253.43.30:5146
 #EXTINF:-1 tvg-id="汕头综合" tvg-name="汕头综合" tvg-logo="https://zzf.new.tg/data/logos/5c1bed6c8ffe.png" group-title="🌴 广东频道",汕头综合
@@ -9208,8 +9088,6 @@ http://rfx2025.shunderen.top:2345/udp/239.253.43.45:5146
 #EXTINF:-1 tvg-id="汕尾文化生活" tvg-name="汕尾文化生活" tvg-logo="https://zzf.new.tg/data/logos/992e5511b819.png" group-title="🌴 广东频道",汕尾文化生活
 http://183.16.200.23:55555/udp/239.77.1.190:5146
 #EXTINF:-1 tvg-id="汕尾文化生活" tvg-name="汕尾文化生活" tvg-logo="https://zzf.new.tg/data/logos/992e5511b819.png" group-title="🌴 广东频道",汕尾文化生活
-http://113.95.145.41:8880/udp/239.77.1.190:5146
-#EXTINF:-1 tvg-id="汕尾文化生活" tvg-name="汕尾文化生活" tvg-logo="https://zzf.new.tg/data/logos/992e5511b819.png" group-title="🌴 广东频道",汕尾文化生活
 http://home.szjim.top:4000/udp/239.77.1.190:5146
 #EXTINF:-1 tvg-id="汕尾文化生活" tvg-name="汕尾文化生活" tvg-logo="https://zzf.new.tg/data/logos/992e5511b819.png" group-title="🌴 广东频道",汕尾文化生活
 http://net.manyee.net:18888/udp/239.77.1.190:5146
@@ -9217,8 +9095,6 @@ http://net.manyee.net:18888/udp/239.77.1.190:5146
 http://xhyx.gz.cn:1698/udp/239.77.1.190:5146
 #EXTINF:-1 tvg-id="汕尾文化生活" tvg-name="汕尾文化生活" tvg-logo="https://zzf.new.tg/data/logos/992e5511b819.png" group-title="🌴 广东频道",汕尾文化生活
 http://rfx2025.shunderen.top:2345/udp/239.77.1.190:5146
-#EXTINF:-1 tvg-id="汕尾文化生活" tvg-name="汕尾文化生活" tvg-logo="https://zzf.new.tg/data/logos/992e5511b819.png" group-title="🌴 广东频道",汕尾文化生活
-http://113.95.145.41:8880/udp/239.77.0.187:5146
 #EXTINF:-1 tvg-id="汕尾文化生活" tvg-name="汕尾文化生活" tvg-logo="https://zzf.new.tg/data/logos/992e5511b819.png" group-title="🌴 广东频道",汕尾文化生活
 http://net.manyee.net:18888/udp/239.77.0.187:5146
 #EXTINF:-1 tvg-id="汕尾文化生活" tvg-name="汕尾文化生活" tvg-logo="https://zzf.new.tg/data/logos/992e5511b819.png" group-title="🌴 广东频道",汕尾文化生活
@@ -9230,11 +9106,7 @@ http://vpn.jk960.cn:8686/udp/239.77.0.187:5146
 #EXTINF:-1 tvg-id="汕尾文化生活" tvg-name="汕尾文化生活" tvg-logo="https://zzf.new.tg/data/logos/992e5511b819.png" group-title="🌴 广东频道",汕尾文化生活
 http://rfx2025.shunderen.top:2345/udp/239.77.0.187:5146
 #EXTINF:-1 tvg-id="汕尾新闻综合" tvg-name="汕尾新闻综合" tvg-logo="https://zzf.new.tg/data/logos/3fb6bc3c4705.png" group-title="🌴 广东频道",汕尾新闻综合
-http://113.95.145.41:8880/udp/239.77.1.189:5146
-#EXTINF:-1 tvg-id="汕尾新闻综合" tvg-name="汕尾新闻综合" tvg-logo="https://zzf.new.tg/data/logos/3fb6bc3c4705.png" group-title="🌴 广东频道",汕尾新闻综合
 http://183.16.200.23:55555/udp/239.77.0.25:5146
-#EXTINF:-1 tvg-id="汕尾新闻综合" tvg-name="汕尾新闻综合" tvg-logo="https://zzf.new.tg/data/logos/3fb6bc3c4705.png" group-title="🌴 广东频道",汕尾新闻综合
-http://113.95.145.41:8880/udp/239.77.0.25:5146
 #EXTINF:-1 tvg-id="汕尾新闻综合" tvg-name="汕尾新闻综合" tvg-logo="https://zzf.new.tg/data/logos/3fb6bc3c4705.png" group-title="🌴 广东频道",汕尾新闻综合
 http://183.16.200.23:55555/udp/239.77.1.189:5146
 #EXTINF:-1 tvg-id="汕尾新闻综合" tvg-name="汕尾新闻综合" tvg-logo="https://zzf.new.tg/data/logos/3fb6bc3c4705.png" group-title="🌴 广东频道",汕尾新闻综合
@@ -9258,8 +9130,6 @@ http://xhyx.gz.cn:1698/udp/239.77.0.25:5146
 #EXTINF:-1 tvg-id="汕尾新闻综合" tvg-name="汕尾新闻综合" tvg-logo="https://zzf.new.tg/data/logos/3fb6bc3c4705.png" group-title="🌴 广东频道",汕尾新闻综合
 http://rfx2025.shunderen.top:2345/udp/239.77.0.25:5146
 #EXTINF:-1 tvg-id="江门侨乡生活" tvg-name="江门侨乡生活" tvg-logo="https://zzf.new.tg/data/logos/54c56061a988.png" group-title="🌴 广东频道",江门侨乡生活
-http://113.95.145.41:8880/udp/239.77.0.196:5146
-#EXTINF:-1 tvg-id="江门侨乡生活" tvg-name="江门侨乡生活" tvg-logo="https://zzf.new.tg/data/logos/54c56061a988.png" group-title="🌴 广东频道",江门侨乡生活
 http://xhyx.gz.cn:1698/udp/239.77.0.196:5146
 #EXTINF:-1 tvg-id="江门侨乡生活" tvg-name="江门侨乡生活" tvg-logo="https://zzf.new.tg/data/logos/54c56061a988.png" group-title="🌴 广东频道",江门侨乡生活
 http://rfx2025.shunderen.top:2345/udp/239.77.0.196:5146
@@ -9269,8 +9139,6 @@ http://xhyx.gz.cn:1698/udp/239.77.0.202:5146
 http://183.16.200.23:55555/udp/239.77.0.202:5146
 #EXTINF:-1 tvg-id="江门侨乡生活" tvg-name="江门侨乡生活" tvg-logo="https://zzf.new.tg/data/logos/54c56061a988.png" group-title="🌴 广东频道",江门侨乡生活
 http://rfx2025.shunderen.top:2345/udp/239.77.0.202:5146
-#EXTINF:-1 tvg-id="江门教育" tvg-name="江门教育" tvg-logo="https://zzf.new.tg/data/logos/0228c46d4810.png" group-title="🌴 广东频道",江门教育
-http://113.95.145.41:8880/udp/239.77.0.197:5146
 #EXTINF:-1 tvg-id="江门教育" tvg-name="江门教育" tvg-logo="https://zzf.new.tg/data/logos/0228c46d4810.png" group-title="🌴 广东频道",江门教育
 http://net.manyee.net:18888/udp/239.77.0.197:5146
 #EXTINF:-1 tvg-id="江门教育" tvg-name="江门教育" tvg-logo="https://zzf.new.tg/data/logos/0228c46d4810.png" group-title="🌴 广东频道",江门教育
@@ -9282,21 +9150,15 @@ http://vpn.jk960.cn:8686/udp/239.77.0.197:5146
 #EXTINF:-1 tvg-id="江门教育" tvg-name="江门教育" tvg-logo="https://zzf.new.tg/data/logos/0228c46d4810.png" group-title="🌴 广东频道",江门教育
 http://rfx2025.shunderen.top:2345/udp/239.77.0.197:5146
 #EXTINF:-1 tvg-id="江门教育" tvg-name="江门教育" tvg-logo="https://zzf.new.tg/data/logos/0228c46d4810.png" group-title="🌴 广东频道",江门教育
-http://113.95.145.41:8880/udp/239.77.0.203:5146
-#EXTINF:-1 tvg-id="江门教育" tvg-name="江门教育" tvg-logo="https://zzf.new.tg/data/logos/0228c46d4810.png" group-title="🌴 广东频道",江门教育
 http://net.manyee.net:18888/udp/239.77.0.203:5146
 #EXTINF:-1 tvg-id="江门教育" tvg-name="江门教育" tvg-logo="https://zzf.new.tg/data/logos/0228c46d4810.png" group-title="🌴 广东频道",江门教育
 http://xhyx.gz.cn:1698/udp/239.77.0.203:5146
 #EXTINF:-1 tvg-id="江门教育" tvg-name="江门教育" tvg-logo="https://zzf.new.tg/data/logos/0228c46d4810.png" group-title="🌴 广东频道",江门教育
 http://vpn.jk960.cn:8686/udp/239.77.0.203:5146
 #EXTINF:-1 tvg-id="江门综合" tvg-name="江门综合" tvg-logo="https://zzf.new.tg/data/logos/36985e8d9f99.png" group-title="🌴 广东频道",江门综合
-http://113.95.145.41:8880/udp/239.77.0.201:5146
-#EXTINF:-1 tvg-id="江门综合" tvg-name="江门综合" tvg-logo="https://zzf.new.tg/data/logos/36985e8d9f99.png" group-title="🌴 广东频道",江门综合
 http://183.16.200.23:55555/udp/239.77.0.201:5146
 #EXTINF:-1 tvg-id="江门综合" tvg-name="江门综合" tvg-logo="https://zzf.new.tg/data/logos/36985e8d9f99.png" group-title="🌴 广东频道",江门综合
 http://home.szjim.top:4000/udp/239.77.0.201:5146
-#EXTINF:-1 tvg-id="江门综合" tvg-name="江门综合" tvg-logo="https://zzf.new.tg/data/logos/36985e8d9f99.png" group-title="🌴 广东频道",江门综合
-http://113.95.145.41:8880/udp/239.77.0.195:5146
 #EXTINF:-1 tvg-id="江门综合" tvg-name="江门综合" tvg-logo="https://zzf.new.tg/data/logos/36985e8d9f99.png" group-title="🌴 广东频道",江门综合
 http://net.manyee.net:18888/udp/239.77.0.195:5146
 #EXTINF:-1 tvg-id="江门综合" tvg-name="江门综合" tvg-logo="https://zzf.new.tg/data/logos/36985e8d9f99.png" group-title="🌴 广东频道",江门综合
@@ -9326,8 +9188,6 @@ http://vpn.jk960.cn:8686/udp/239.253.43.216:5146
 #EXTINF:-1 tvg-id="河源公共" tvg-name="河源公共" tvg-logo="https://zzf.new.tg/data/logos/lib/a4f1bd2af5f2.jpg" group-title="🌴 广东频道",河源公共
 http://rfx2025.shunderen.top:2345/udp/239.253.43.216:5146
 #EXTINF:-1 tvg-id="河源公共" tvg-name="河源公共" tvg-logo="https://zzf.new.tg/data/logos/lib/a4f1bd2af5f2.jpg" group-title="🌴 广东频道",河源公共
-http://113.95.145.41:8880/udp/239.253.43.214:5146
-#EXTINF:-1 tvg-id="河源公共" tvg-name="河源公共" tvg-logo="https://zzf.new.tg/data/logos/lib/a4f1bd2af5f2.jpg" group-title="🌴 广东频道",河源公共
 http://linlian123.top:4022/udp/239.253.43.214:5146
 #EXTINF:-1 tvg-id="河源公共" tvg-name="河源公共" tvg-logo="https://zzf.new.tg/data/logos/lib/a4f1bd2af5f2.jpg" group-title="🌴 广东频道",河源公共
 http://net.manyee.net:18888/udp/239.253.43.214:5146
@@ -9344,15 +9204,11 @@ http://183.16.200.23:55555/udp/239.253.43.213:5146
 #EXTINF:-1 tvg-id="河源综合" tvg-name="河源综合" tvg-logo="https://zzf.new.tg/data/logos/15a6a572a6dd.png" group-title="🌴 广东频道",河源综合
 http://home.szjim.top:4000/udp/239.253.43.213:5146
 #EXTINF:-1 tvg-id="河源综合" tvg-name="河源综合" tvg-logo="https://zzf.new.tg/data/logos/15a6a572a6dd.png" group-title="🌴 广东频道",河源综合
-http://113.95.145.41:8880/udp/239.253.43.215:5146
-#EXTINF:-1 tvg-id="河源综合" tvg-name="河源综合" tvg-logo="https://zzf.new.tg/data/logos/15a6a572a6dd.png" group-title="🌴 广东频道",河源综合
 http://xhyx.gz.cn:1698/udp/239.253.43.215:5146
 #EXTINF:-1 tvg-id="河源综合" tvg-name="河源综合" tvg-logo="https://zzf.new.tg/data/logos/15a6a572a6dd.png" group-title="🌴 广东频道",河源综合
 http://vpn.jk960.cn:8686/udp/239.253.43.215:5146
 #EXTINF:-1 tvg-id="河源综合" tvg-name="河源综合" tvg-logo="https://zzf.new.tg/data/logos/15a6a572a6dd.png" group-title="🌴 广东频道",河源综合
 http://rfx2025.shunderen.top:2345/udp/239.253.43.215:5146
-#EXTINF:-1 tvg-id="河源综合" tvg-name="河源综合" tvg-logo="https://zzf.new.tg/data/logos/15a6a572a6dd.png" group-title="🌴 广东频道",河源综合
-http://113.95.145.41:8880/udp/239.253.43.213:5146
 #EXTINF:-1 tvg-id="河源综合" tvg-name="河源综合" tvg-logo="https://zzf.new.tg/data/logos/15a6a572a6dd.png" group-title="🌴 广东频道",河源综合
 http://xhyx.gz.cn:1698/udp/239.253.43.213:5146
 #EXTINF:-1 tvg-id="河源综合" tvg-name="河源综合" tvg-logo="https://zzf.new.tg/data/logos/15a6a572a6dd.png" group-title="🌴 广东频道",河源综合
@@ -9366,8 +9222,6 @@ http://xhyx.gz.cn:1698/udp/239.77.1.224:5146
 #EXTINF:-1 tvg-id="深圳东部" tvg-name="深圳东部" tvg-logo="https://zzf.new.tg/data/logos/887fb272802e.png" group-title="🌴 广东频道",深圳东部
 http://rfx2025.shunderen.top:2345/udp/239.77.1.224:5146
 #EXTINF:-1 tvg-id="深圳众创TV" tvg-name="深圳众创TV" tvg-logo="https://zzf.new.tg/data/logos/lib/961699d58bd7.png" group-title="🌴 广东频道",深圳众创TV
-http://113.95.145.41:8880/udp/239.77.1.247:5146
-#EXTINF:-1 tvg-id="深圳众创TV" tvg-name="深圳众创TV" tvg-logo="https://zzf.new.tg/data/logos/lib/961699d58bd7.png" group-title="🌴 广东频道",深圳众创TV
 http://net.manyee.net:18888/udp/239.77.1.247:5146
 #EXTINF:-1 tvg-id="深圳众创TV" tvg-name="深圳众创TV" tvg-logo="https://zzf.new.tg/data/logos/lib/961699d58bd7.png" group-title="🌴 广东频道",深圳众创TV
 http://xhyx.gz.cn:1698/udp/239.77.1.247:5146
@@ -9380,8 +9234,6 @@ http://rfx2025.shunderen.top:2345/udp/239.77.1.247:5146
 #EXTINF:-1 tvg-id="深圳体育健康" tvg-name="深圳体育健康" tvg-logo="https://zzf.new.tg/data/logos/lib/c0d148c94c2c.png" group-title="🌴 广东频道",深圳体育健康
 http://vpn.jk960.cn:8686/udp/239.77.1.8:5146
 #EXTINF:-1 tvg-id="深圳体育健康" tvg-name="深圳体育健康" tvg-logo="https://zzf.new.tg/data/logos/lib/c0d148c94c2c.png" group-title="🌴 广东频道",深圳体育健康
-http://113.95.145.41:8880/udp/239.77.1.8:5146
-#EXTINF:-1 tvg-id="深圳体育健康" tvg-name="深圳体育健康" tvg-logo="https://zzf.new.tg/data/logos/lib/c0d148c94c2c.png" group-title="🌴 广东频道",深圳体育健康
 http://183.16.200.23:55555/udp/239.77.1.8:5146
 #EXTINF:-1 tvg-id="深圳体育健康" tvg-name="深圳体育健康" tvg-logo="https://zzf.new.tg/data/logos/lib/c0d148c94c2c.png" group-title="🌴 广东频道",深圳体育健康
 http://home.szjim.top:4000/udp/239.77.1.8:5146
@@ -9391,10 +9243,6 @@ http://net.manyee.net:18888/udp/239.77.1.8:5146
 http://xhyx.gz.cn:1698/udp/239.77.1.8:5146
 #EXTINF:-1 tvg-id="深圳体育健康" tvg-name="深圳体育健康" tvg-logo="https://zzf.new.tg/data/logos/lib/c0d148c94c2c.png" group-title="🌴 广东频道",深圳体育健康
 http://rfx2025.shunderen.top:2345/udp/239.77.1.8:5146
-#EXTINF:-1 tvg-id="深圳体育健康" tvg-name="深圳体育健康" tvg-logo="https://zzf.new.tg/data/logos/lib/c0d148c94c2c.png" group-title="🌴 广东频道",深圳体育健康
-http://113.95.145.41:8880/udp/239.77.1.128:5146
-#EXTINF:-1 tvg-id="深圳体育健康" tvg-name="深圳体育健康" tvg-logo="https://zzf.new.tg/data/logos/lib/c0d148c94c2c.png" group-title="🌴 广东频道",深圳体育健康
-http://113.95.145.41:8880/udp/239.77.1.140:5146
 #EXTINF:-1 tvg-id="深圳体育健康" tvg-name="深圳体育健康" tvg-logo="https://zzf.new.tg/data/logos/lib/c0d148c94c2c.png" group-title="🌴 广东频道",深圳体育健康
 http://net.manyee.net:18888/udp/239.77.1.140:5146
 #EXTINF:-1 tvg-id="深圳体育健康" tvg-name="深圳体育健康" tvg-logo="https://zzf.new.tg/data/logos/lib/c0d148c94c2c.png" group-title="🌴 广东频道",深圳体育健康
@@ -9414,13 +9262,9 @@ http://183.16.200.23:55555/udp/239.77.1.9:5146
 #EXTINF:-1 tvg-id="深圳公共" tvg-name="深圳公共" tvg-logo="https://zzf.new.tg/data/logos/lib/d97b08b59e20.png" group-title="🌴 广东频道",深圳公共
 http://home.szjim.top:4000/udp/239.77.1.9:5146
 #EXTINF:-1 tvg-id="深圳公共" tvg-name="深圳公共" tvg-logo="https://zzf.new.tg/data/logos/lib/d97b08b59e20.png" group-title="🌴 广东频道",深圳公共
-http://113.95.145.41:8880/udp/239.77.1.9:5146
-#EXTINF:-1 tvg-id="深圳公共" tvg-name="深圳公共" tvg-logo="https://zzf.new.tg/data/logos/lib/d97b08b59e20.png" group-title="🌴 广东频道",深圳公共
 http://net.manyee.net:18888/udp/239.77.1.9:5146
 #EXTINF:-1 tvg-id="深圳公共" tvg-name="深圳公共" tvg-logo="https://zzf.new.tg/data/logos/lib/d97b08b59e20.png" group-title="🌴 广东频道",深圳公共
 http://xhyx.gz.cn:1698/udp/239.77.1.9:5146
-#EXTINF:-1 tvg-id="深圳公共" tvg-name="深圳公共" tvg-logo="https://zzf.new.tg/data/logos/lib/d97b08b59e20.png" group-title="🌴 广东频道",深圳公共
-http://113.95.145.41:8880/udp/239.77.1.178:5146
 #EXTINF:-1 tvg-id="深圳公共" tvg-name="深圳公共" tvg-logo="https://zzf.new.tg/data/logos/lib/d97b08b59e20.png" group-title="🌴 广东频道",深圳公共
 http://net.manyee.net:18888/udp/239.77.1.126:5146
 #EXTINF:-1 tvg-id="深圳公共" tvg-name="深圳公共" tvg-logo="https://zzf.new.tg/data/logos/lib/d97b08b59e20.png" group-title="🌴 广东频道",深圳公共
@@ -9440,15 +9284,11 @@ http://vpn.jk960.cn:8686/udp/239.77.1.36:5146
 #EXTINF:-1 tvg-id="深圳娱乐" tvg-name="深圳娱乐" tvg-logo="https://zzf.new.tg/data/logos/lib/74f516734211.png" group-title="🌴 广东频道",深圳娱乐
 http://linlian123.top:4022/udp/239.77.1.36:5146
 #EXTINF:-1 tvg-id="深圳娱乐" tvg-name="深圳娱乐" tvg-logo="https://zzf.new.tg/data/logos/lib/74f516734211.png" group-title="🌴 广东频道",深圳娱乐
-http://113.95.145.41:8880/udp/239.77.1.36:5146
-#EXTINF:-1 tvg-id="深圳娱乐" tvg-name="深圳娱乐" tvg-logo="https://zzf.new.tg/data/logos/lib/74f516734211.png" group-title="🌴 广东频道",深圳娱乐
 http://home.szjim.top:4000/udp/239.77.1.36:5146
 #EXTINF:-1 tvg-id="深圳娱乐" tvg-name="深圳娱乐" tvg-logo="https://zzf.new.tg/data/logos/lib/74f516734211.png" group-title="🌴 广东频道",深圳娱乐
 http://xhyx.gz.cn:1698/udp/239.77.1.36:5146
 #EXTINF:-1 tvg-id="深圳娱乐" tvg-name="深圳娱乐" tvg-logo="https://zzf.new.tg/data/logos/lib/74f516734211.png" group-title="🌴 广东频道",深圳娱乐
 http://rfx2025.shunderen.top:2345/udp/239.77.1.36:5146
-#EXTINF:-1 tvg-id="深圳娱乐" tvg-name="深圳娱乐" tvg-logo="https://zzf.new.tg/data/logos/lib/74f516734211.png" group-title="🌴 广东频道",深圳娱乐
-http://113.95.145.41:8880/udp/239.77.1.243:5146
 #EXTINF:-1 tvg-id="深圳娱乐" tvg-name="深圳娱乐" tvg-logo="https://zzf.new.tg/data/logos/lib/74f516734211.png" group-title="🌴 广东频道",深圳娱乐
 http://net.manyee.net:18888/udp/239.77.1.243:5146
 #EXTINF:-1 tvg-id="深圳娱乐" tvg-name="深圳娱乐" tvg-logo="https://zzf.new.tg/data/logos/lib/74f516734211.png" group-title="🌴 广东频道",深圳娱乐
@@ -9461,8 +9301,6 @@ http://vpn.jk960.cn:8686/udp/239.77.1.243:5146
 http://rfx2025.shunderen.top:2345/udp/239.77.1.243:5146
 #EXTINF:-1 tvg-id="深圳宜和购物" tvg-name="深圳宜和购物" tvg-logo="https://zzf.new.tg/data/logos/2fc5ad17aede.png" group-title="🌴 广东频道",深圳宜和购物
 http://183.16.200.23:55555/udp/239.77.1.87:5146
-#EXTINF:-1 tvg-id="深圳宜和购物" tvg-name="深圳宜和购物" tvg-logo="https://zzf.new.tg/data/logos/2fc5ad17aede.png" group-title="🌴 广东频道",深圳宜和购物
-http://113.95.145.41:8880/udp/239.77.1.87:5146
 #EXTINF:-1 tvg-id="深圳宜和购物" tvg-name="深圳宜和购物" tvg-logo="https://zzf.new.tg/data/logos/2fc5ad17aede.png" group-title="🌴 广东频道",深圳宜和购物
 http://home.szjim.top:4000/udp/239.77.1.87:5146
 #EXTINF:-1 tvg-id="深圳宜和购物" tvg-name="深圳宜和购物" tvg-logo="https://zzf.new.tg/data/logos/2fc5ad17aede.png" group-title="🌴 广东频道",深圳宜和购物
@@ -9486,8 +9324,6 @@ http://vpn.jk960.cn:8686/udp/239.77.1.206:5146
 #EXTINF:-1 tvg-id="深圳宝安" tvg-name="深圳宝安" tvg-logo="https://zzf.new.tg/data/logos/lib/0a4094437eb6.png" group-title="🌴 广东频道",深圳宝安
 http://rfx2025.shunderen.top:2345/udp/239.77.1.206:5146
 #EXTINF:-1 tvg-id="深圳宝安" tvg-name="深圳宝安" tvg-logo="https://zzf.new.tg/data/logos/lib/0a4094437eb6.png" group-title="🌴 广东频道",深圳宝安
-http://113.95.145.41:8880/udp/239.77.1.67:5146
-#EXTINF:-1 tvg-id="深圳宝安" tvg-name="深圳宝安" tvg-logo="https://zzf.new.tg/data/logos/lib/0a4094437eb6.png" group-title="🌴 广东频道",深圳宝安
 http://linlian123.top:4022/udp/239.77.1.67:5146
 #EXTINF:-1 tvg-id="深圳宝安" tvg-name="深圳宝安" tvg-logo="https://zzf.new.tg/data/logos/lib/0a4094437eb6.png" group-title="🌴 广东频道",深圳宝安
 http://net.manyee.net:18888/udp/239.77.1.67:5146
@@ -9499,8 +9335,6 @@ http://183.16.200.23:55555/udp/239.77.1.67:5146
 http://vpn.jk960.cn:8686/udp/239.77.1.67:5146
 #EXTINF:-1 tvg-id="深圳宝安" tvg-name="深圳宝安" tvg-logo="https://zzf.new.tg/data/logos/lib/0a4094437eb6.png" group-title="🌴 广东频道",深圳宝安
 http://rfx2025.shunderen.top:2345/udp/239.77.1.67:5146
-#EXTINF:-1 tvg-id="深圳宝安" tvg-name="深圳宝安" tvg-logo="https://zzf.new.tg/data/logos/lib/0a4094437eb6.png" group-title="🌴 广东频道",深圳宝安
-http://113.95.145.41:8880/udp/239.77.1.225:5146
 #EXTINF:-1 tvg-id="深圳宝安" tvg-name="深圳宝安" tvg-logo="https://zzf.new.tg/data/logos/lib/0a4094437eb6.png" group-title="🌴 广东频道",深圳宝安
 http://linlian123.top:4022/udp/239.77.1.225:5146
 #EXTINF:-1 tvg-id="深圳宝安" tvg-name="深圳宝安" tvg-logo="https://zzf.new.tg/data/logos/lib/0a4094437eb6.png" group-title="🌴 广东频道",深圳宝安
@@ -9518,11 +9352,7 @@ http://vpn.jk960.cn:8686/udp/239.77.1.244:5146
 #EXTINF:-1 tvg-id="深圳少儿" tvg-name="深圳少儿" tvg-logo="https://zzf.new.tg/data/logos/lib/8f0238c16d6c.png" group-title="🌴 广东频道",深圳少儿
 http://183.16.200.23:55555/udp/239.77.1.38:5146
 #EXTINF:-1 tvg-id="深圳少儿" tvg-name="深圳少儿" tvg-logo="https://zzf.new.tg/data/logos/lib/8f0238c16d6c.png" group-title="🌴 广东频道",深圳少儿
-http://113.95.145.41:8880/udp/239.77.1.38:5146
-#EXTINF:-1 tvg-id="深圳少儿" tvg-name="深圳少儿" tvg-logo="https://zzf.new.tg/data/logos/lib/8f0238c16d6c.png" group-title="🌴 广东频道",深圳少儿
 http://183.16.200.23:55555/udp/239.77.1.244:5146
-#EXTINF:-1 tvg-id="深圳少儿" tvg-name="深圳少儿" tvg-logo="https://zzf.new.tg/data/logos/lib/8f0238c16d6c.png" group-title="🌴 广东频道",深圳少儿
-http://113.95.145.41:8880/udp/239.77.1.244:5146
 #EXTINF:-1 tvg-id="深圳少儿" tvg-name="深圳少儿" tvg-logo="https://zzf.new.tg/data/logos/lib/8f0238c16d6c.png" group-title="🌴 广东频道",深圳少儿
 http://home.szjim.top:4000/udp/239.77.1.244:5146
 #EXTINF:-1 tvg-id="深圳少儿" tvg-name="深圳少儿" tvg-logo="https://zzf.new.tg/data/logos/lib/8f0238c16d6c.png" group-title="🌴 广东频道",深圳少儿
@@ -9548,21 +9378,15 @@ http://183.16.200.23:55555/udp/239.77.1.125:5146
 #EXTINF:-1 tvg-id="深圳电视剧" tvg-name="深圳电视剧" tvg-logo="https://zzf.new.tg/data/logos/lib/98d13f4900fc.png" group-title="🌴 广东频道",深圳电视剧
 http://183.16.200.23:55555/udp/239.77.1.7:5146
 #EXTINF:-1 tvg-id="深圳电视剧" tvg-name="深圳电视剧" tvg-logo="https://zzf.new.tg/data/logos/lib/98d13f4900fc.png" group-title="🌴 广东频道",深圳电视剧
-http://113.95.145.41:8880/udp/239.77.1.177:5146
-#EXTINF:-1 tvg-id="深圳电视剧" tvg-name="深圳电视剧" tvg-logo="https://zzf.new.tg/data/logos/lib/98d13f4900fc.png" group-title="🌴 广东频道",深圳电视剧
 http://183.16.200.23:55555/udp/239.77.1.177:5146
 #EXTINF:-1 tvg-id="深圳电视剧" tvg-name="深圳电视剧" tvg-logo="https://zzf.new.tg/data/logos/lib/98d13f4900fc.png" group-title="🌴 广东频道",深圳电视剧
 http://home.szjim.top:4000/udp/239.77.1.177:5146
-#EXTINF:-1 tvg-id="深圳电视剧" tvg-name="深圳电视剧" tvg-logo="https://zzf.new.tg/data/logos/lib/98d13f4900fc.png" group-title="🌴 广东频道",深圳电视剧
-http://113.95.145.41:8880/udp/239.77.1.7:5146
 #EXTINF:-1 tvg-id="深圳电视剧" tvg-name="深圳电视剧" tvg-logo="https://zzf.new.tg/data/logos/lib/98d13f4900fc.png" group-title="🌴 广东频道",深圳电视剧
 http://home.szjim.top:4000/udp/239.77.1.7:5146
 #EXTINF:-1 tvg-id="深圳电视剧" tvg-name="深圳电视剧" tvg-logo="https://zzf.new.tg/data/logos/lib/98d13f4900fc.png" group-title="🌴 广东频道",深圳电视剧
 http://home.szjim.top:4000/udp/239.77.1.125:5146
 #EXTINF:-1 tvg-id="深圳电视剧" tvg-name="深圳电视剧" tvg-logo="https://zzf.new.tg/data/logos/lib/98d13f4900fc.png" group-title="🌴 广东频道",深圳电视剧
 http://linlian123.top:4022/udp/239.77.1.177:5146
-#EXTINF:-1 tvg-id="深圳电视剧" tvg-name="深圳电视剧" tvg-logo="https://zzf.new.tg/data/logos/lib/98d13f4900fc.png" group-title="🌴 广东频道",深圳电视剧
-http://113.95.145.41:8880/udp/239.77.1.125:5146
 #EXTINF:-1 tvg-id="深圳电视剧" tvg-name="深圳电视剧" tvg-logo="https://zzf.new.tg/data/logos/lib/98d13f4900fc.png" group-title="🌴 广东频道",深圳电视剧
 http://xhyx.gz.cn:1698/udp/239.77.1.7:5146
 #EXTINF:-1 tvg-id="深圳电视剧" tvg-name="深圳电视剧" tvg-logo="https://zzf.new.tg/data/logos/lib/98d13f4900fc.png" group-title="🌴 广东频道",深圳电视剧
@@ -9586,8 +9410,6 @@ http://183.16.200.23:55555/udp/239.77.1.175:5146
 #EXTINF:-1 tvg-id="深圳移动电视" tvg-name="深圳移动电视" tvg-logo="https://zzf.new.tg/data/logos/ebac46658e0c.png" group-title="🌴 广东频道",深圳移动电视
 http://vpn.jk960.cn:8686/udp/239.77.1.175:5146
 #EXTINF:-1 tvg-id="深圳移动电视" tvg-name="深圳移动电视" tvg-logo="https://zzf.new.tg/data/logos/ebac46658e0c.png" group-title="🌴 广东频道",深圳移动电视
-http://113.95.145.41:8880/udp/239.77.1.175:5146
-#EXTINF:-1 tvg-id="深圳移动电视" tvg-name="深圳移动电视" tvg-logo="https://zzf.new.tg/data/logos/ebac46658e0c.png" group-title="🌴 广东频道",深圳移动电视
 http://home.szjim.top:4000/udp/239.77.1.175:5146
 #EXTINF:-1 tvg-id="深圳移动电视" tvg-name="深圳移动电视" tvg-logo="https://zzf.new.tg/data/logos/ebac46658e0c.png" group-title="🌴 广东频道",深圳移动电视
 http://net.manyee.net:18888/udp/239.77.1.175:5146
@@ -9602,8 +9424,6 @@ http://vpn.jk960.cn:8686/udp/239.77.1.22:5146
 #EXTINF:-1 tvg-id="深圳财经" tvg-name="深圳财经" tvg-logo="https://zzf.new.tg/data/logos/5b115d2bd452.png" group-title="🌴 广东频道",深圳财经
 http://home.szjim.top:4000/udp/239.77.1.22:5146
 #EXTINF:-1 tvg-id="深圳财经" tvg-name="深圳财经" tvg-logo="https://zzf.new.tg/data/logos/5b115d2bd452.png" group-title="🌴 广东频道",深圳财经
-http://113.95.145.41:8880/udp/239.77.1.22:5146
-#EXTINF:-1 tvg-id="深圳财经" tvg-name="深圳财经" tvg-logo="https://zzf.new.tg/data/logos/5b115d2bd452.png" group-title="🌴 广东频道",深圳财经
 http://net.manyee.net:18888/udp/239.77.1.22:5146
 #EXTINF:-1 tvg-id="深圳财经" tvg-name="深圳财经" tvg-logo="https://zzf.new.tg/data/logos/5b115d2bd452.png" group-title="🌴 广东频道",深圳财经
 http://xhyx.gz.cn:1698/udp/239.77.1.22:5146
@@ -9613,8 +9433,6 @@ http://rfx2025.shunderen.top:2345/udp/239.77.1.22:5146
 http://xhyx.gz.cn:1698/udp/239.77.1.242:5146
 #EXTINF:-1 tvg-id="深圳财经" tvg-name="深圳财经" tvg-logo="https://zzf.new.tg/data/logos/5b115d2bd452.png" group-title="🌴 广东频道",深圳财经
 http://rfx2025.shunderen.top:2345/udp/239.77.1.242:5146
-#EXTINF:-1 tvg-id="深圳都市" tvg-name="深圳都市" tvg-logo="https://zzf.new.tg/data/logos/lib/6d05f48d33b0.png" group-title="🌴 广东频道",深圳都市
-http://113.95.145.41:8880/udp/239.77.1.176:5146
 #EXTINF:-1 tvg-id="深圳都市" tvg-name="深圳都市" tvg-logo="https://zzf.new.tg/data/logos/lib/6d05f48d33b0.png" group-title="🌴 广东频道",深圳都市
 http://183.16.200.23:55555/udp/239.77.1.34:5146
 #EXTINF:-1 tvg-id="深圳都市" tvg-name="深圳都市" tvg-logo="https://zzf.new.tg/data/logos/lib/6d05f48d33b0.png" group-title="🌴 广东频道",深圳都市
@@ -9629,10 +9447,6 @@ http://net.manyee.net:18888/udp/239.77.1.176:5146
 http://home.szjim.top:4000/udp/239.77.1.124:5146
 #EXTINF:-1 tvg-id="深圳都市" tvg-name="深圳都市" tvg-logo="https://zzf.new.tg/data/logos/lib/6d05f48d33b0.png" group-title="🌴 广东频道",深圳都市
 http://home.szjim.top:4000/udp/239.77.1.176:5146
-#EXTINF:-1 tvg-id="深圳都市" tvg-name="深圳都市" tvg-logo="https://zzf.new.tg/data/logos/lib/6d05f48d33b0.png" group-title="🌴 广东频道",深圳都市
-http://113.95.145.41:8880/udp/239.77.1.34:5146
-#EXTINF:-1 tvg-id="深圳都市" tvg-name="深圳都市" tvg-logo="https://zzf.new.tg/data/logos/lib/6d05f48d33b0.png" group-title="🌴 广东频道",深圳都市
-http://113.95.145.41:8880/udp/239.77.1.124:5146
 #EXTINF:-1 tvg-id="深圳都市" tvg-name="深圳都市" tvg-logo="https://zzf.new.tg/data/logos/lib/6d05f48d33b0.png" group-title="🌴 广东频道",深圳都市
 http://home.szjim.top:4000/udp/239.77.1.34:5146
 #EXTINF:-1 tvg-id="深圳都市" tvg-name="深圳都市" tvg-logo="https://zzf.new.tg/data/logos/lib/6d05f48d33b0.png" group-title="🌴 广东频道",深圳都市
@@ -9649,8 +9463,6 @@ http://xhyx.gz.cn:1698/udp/239.77.1.124:5146
 http://vpn.jk960.cn:8686/udp/239.77.1.176:5146
 #EXTINF:-1 tvg-id="深圳都市" tvg-name="深圳都市" tvg-logo="https://zzf.new.tg/data/logos/lib/6d05f48d33b0.png" group-title="🌴 广东频道",深圳都市
 http://120.196.235.42:9901/tsfile/live/1001_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="深圳龙岗" tvg-name="深圳龙岗" tvg-logo="https://zzf.new.tg/data/logos/lib/f85641f5602d.png" group-title="🌴 广东频道",深圳龙岗
-http://113.95.145.41:8880/udp/239.77.1.223:5146
 #EXTINF:-1 tvg-id="深圳龙岗" tvg-name="深圳龙岗" tvg-logo="https://zzf.new.tg/data/logos/lib/f85641f5602d.png" group-title="🌴 广东频道",深圳龙岗
 http://183.16.200.23:55555/udp/239.77.1.223:5146
 #EXTINF:-1 tvg-id="深圳龙岗" tvg-name="深圳龙岗" tvg-logo="https://zzf.new.tg/data/logos/lib/f85641f5602d.png" group-title="🌴 广东频道",深圳龙岗
@@ -9670,10 +9482,6 @@ http://183.16.200.23:55555/udp/239.77.0.241:5146
 #EXTINF:-1 tvg-id="清远文旅生活" tvg-name="清远文旅生活" tvg-logo="https://zzf.new.tg/data/logos/0706bb714af3.png" group-title="🌴 广东频道",清远文旅生活
 http://home.szjim.top:4000/udp/239.77.0.241:5146
 #EXTINF:-1 tvg-id="清远文旅生活" tvg-name="清远文旅生活" tvg-logo="https://zzf.new.tg/data/logos/0706bb714af3.png" group-title="🌴 广东频道",清远文旅生活
-http://113.95.145.41:8880/udp/239.77.0.241:5146
-#EXTINF:-1 tvg-id="清远文旅生活" tvg-name="清远文旅生活" tvg-logo="https://zzf.new.tg/data/logos/0706bb714af3.png" group-title="🌴 广东频道",清远文旅生活
-http://113.95.145.41:8880/udp/239.253.43.32:5146
-#EXTINF:-1 tvg-id="清远文旅生活" tvg-name="清远文旅生活" tvg-logo="https://zzf.new.tg/data/logos/0706bb714af3.png" group-title="🌴 广东频道",清远文旅生活
 http://net.manyee.net:18888/udp/239.253.43.32:5146
 #EXTINF:-1 tvg-id="清远文旅生活" tvg-name="清远文旅生活" tvg-logo="https://zzf.new.tg/data/logos/0706bb714af3.png" group-title="🌴 广东频道",清远文旅生活
 http://net.manyee.net:18888/udp/239.77.0.241:5146
@@ -9692,21 +9500,15 @@ http://rfx2025.shunderen.top:2345/udp/239.253.43.32:5146
 #EXTINF:-1 tvg-id="清远文旅生活" tvg-name="清远文旅生活" tvg-logo="https://zzf.new.tg/data/logos/0706bb714af3.png" group-title="🌴 广东频道",清远文旅生活
 http://rfx2025.shunderen.top:2345/udp/239.77.0.241:5146
 #EXTINF:-1 tvg-id="清远文旅生活" tvg-name="清远文旅生活" tvg-logo="https://zzf.new.tg/data/logos/0706bb714af3.png" group-title="🌴 广东频道",清远文旅生活
-http://113.95.145.41:8880/udp/239.253.43.34:5146
-#EXTINF:-1 tvg-id="清远文旅生活" tvg-name="清远文旅生活" tvg-logo="https://zzf.new.tg/data/logos/0706bb714af3.png" group-title="🌴 广东频道",清远文旅生活
 http://net.manyee.net:18888/udp/239.253.43.34:5146
 #EXTINF:-1 tvg-id="清远文旅生活" tvg-name="清远文旅生活" tvg-logo="https://zzf.new.tg/data/logos/0706bb714af3.png" group-title="🌴 广东频道",清远文旅生活
 http://xhyx.gz.cn:1698/udp/239.253.43.34:5146
-#EXTINF:-1 tvg-id="清远综合" tvg-name="清远综合" group-title="🌴 广东频道",清远综合
-http://113.95.145.41:8880/udp/239.253.43.31:5146
 #EXTINF:-1 tvg-id="清远综合" tvg-name="清远综合" group-title="🌴 广东频道",清远综合
 http://xhyx.gz.cn:1698/udp/239.253.43.31:5146
 #EXTINF:-1 tvg-id="清远综合" tvg-name="清远综合" group-title="🌴 广东频道",清远综合
 http://rfx2025.shunderen.top:2345/udp/239.253.43.31:5146
 #EXTINF:-1 tvg-id="清远综合" tvg-name="清远综合" group-title="🌴 广东频道",清远综合
 http://183.16.200.23:55555/udp/239.253.43.33:5146
-#EXTINF:-1 tvg-id="清远综合" tvg-name="清远综合" group-title="🌴 广东频道",清远综合
-http://113.95.145.41:8880/udp/239.253.43.33:5146
 #EXTINF:-1 tvg-id="清远综合" tvg-name="清远综合" group-title="🌴 广东频道",清远综合
 http://home.szjim.top:4000/udp/239.253.43.33:5146
 #EXTINF:-1 tvg-id="清远综合" tvg-name="清远综合" group-title="🌴 广东频道",清远综合
@@ -9724,8 +9526,6 @@ http://vpn.jk960.cn:8686/udp/239.77.0.121:5146
 #EXTINF:-1 tvg-id="湛江公共" tvg-name="湛江公共" tvg-logo="https://zzf.new.tg/data/logos/lib/ceca4645c1fa.jpg" group-title="🌴 广东频道",湛江公共
 http://rfx2025.shunderen.top:2345/udp/239.77.0.121:5146
 #EXTINF:-1 tvg-id="湛江公共" tvg-name="湛江公共" tvg-logo="https://zzf.new.tg/data/logos/lib/ceca4645c1fa.jpg" group-title="🌴 广东频道",湛江公共
-http://113.95.145.41:8880/udp/239.77.0.140:5146
-#EXTINF:-1 tvg-id="湛江公共" tvg-name="湛江公共" tvg-logo="https://zzf.new.tg/data/logos/lib/ceca4645c1fa.jpg" group-title="🌴 广东频道",湛江公共
 http://net.manyee.net:18888/udp/239.77.0.140:5146
 #EXTINF:-1 tvg-id="湛江公共" tvg-name="湛江公共" tvg-logo="https://zzf.new.tg/data/logos/lib/ceca4645c1fa.jpg" group-title="🌴 广东频道",湛江公共
 http://xhyx.gz.cn:1698/udp/239.77.0.140:5146
@@ -9736,8 +9536,6 @@ http://vpn.jk960.cn:8686/udp/239.77.0.140:5146
 #EXTINF:-1 tvg-id="湛江公共" tvg-name="湛江公共" tvg-logo="https://zzf.new.tg/data/logos/lib/ceca4645c1fa.jpg" group-title="🌴 广东频道",湛江公共
 http://rfx2025.shunderen.top:2345/udp/239.77.0.140:5146
 #EXTINF:-1 tvg-id="湛江综合" tvg-name="湛江综合" tvg-logo="https://zzf.new.tg/data/logos/066413be92e0.png" group-title="🌴 广东频道",湛江综合
-http://113.95.145.41:8880/udp/239.77.0.120:5146
-#EXTINF:-1 tvg-id="湛江综合" tvg-name="湛江综合" tvg-logo="https://zzf.new.tg/data/logos/066413be92e0.png" group-title="🌴 广东频道",湛江综合
 http://net.manyee.net:18888/udp/239.77.0.120:5146
 #EXTINF:-1 tvg-id="湛江综合" tvg-name="湛江综合" tvg-logo="https://zzf.new.tg/data/logos/066413be92e0.png" group-title="🌴 广东频道",湛江综合
 http://xhyx.gz.cn:1698/udp/239.77.0.120:5146
@@ -9747,8 +9545,6 @@ http://183.16.200.23:55555/udp/239.77.0.120:5146
 http://183.16.200.23:55555/udp/239.77.0.141:5146
 #EXTINF:-1 tvg-id="湛江综合" tvg-name="湛江综合" tvg-logo="https://zzf.new.tg/data/logos/066413be92e0.png" group-title="🌴 广东频道",湛江综合
 http://net.manyee.net:18888/udp/239.77.0.141:5146
-#EXTINF:-1 tvg-id="湛江综合" tvg-name="湛江综合" tvg-logo="https://zzf.new.tg/data/logos/066413be92e0.png" group-title="🌴 广东频道",湛江综合
-http://113.95.145.41:8880/udp/239.77.0.141:5146
 #EXTINF:-1 tvg-id="湛江综合" tvg-name="湛江综合" tvg-logo="https://zzf.new.tg/data/logos/066413be92e0.png" group-title="🌴 广东频道",湛江综合
 http://home.szjim.top:4000/udp/239.77.0.141:5146
 #EXTINF:-1 tvg-id="湛江综合" tvg-name="湛江综合" tvg-logo="https://zzf.new.tg/data/logos/066413be92e0.png" group-title="🌴 广东频道",湛江综合
@@ -9768,8 +9564,6 @@ http://183.16.200.23:55555/udp/239.77.0.18:5146
 #EXTINF:-1 tvg-id="现代教育" tvg-name="现代教育" tvg-logo="https://zzf.new.tg/data/logos/lib/2b53639b2b00.png" group-title="🌴 广东频道",现代教育
 http://vpn.jk960.cn:8686/udp/239.77.0.18:5146
 #EXTINF:-1 tvg-id="现代教育" tvg-name="现代教育" tvg-logo="https://zzf.new.tg/data/logos/lib/2b53639b2b00.png" group-title="🌴 广东频道",现代教育
-http://113.95.145.41:8880/udp/239.77.0.18:5146
-#EXTINF:-1 tvg-id="现代教育" tvg-name="现代教育" tvg-logo="https://zzf.new.tg/data/logos/lib/2b53639b2b00.png" group-title="🌴 广东频道",现代教育
 http://home.szjim.top:4000/udp/239.77.0.18:5146
 #EXTINF:-1 tvg-id="现代教育" tvg-name="现代教育" tvg-logo="https://zzf.new.tg/data/logos/lib/2b53639b2b00.png" group-title="🌴 广东频道",现代教育
 http://net.manyee.net:18888/udp/239.77.0.18:5146
@@ -9782,11 +9576,7 @@ http://120.198.86.186:9901/tsfile/live/1112_1.m3u8?key=txiptv&playlive=1&authid=
 #EXTINF:-1 tvg-id="珠海-1" tvg-name="珠海-1" tvg-logo="https://zzf.new.tg/data/logos/38136dc5ca89.png" group-title="🌴 广东频道",珠海-1
 http://183.16.200.23:55555/udp/239.77.0.155:5146
 #EXTINF:-1 tvg-id="珠海-1" tvg-name="珠海-1" tvg-logo="https://zzf.new.tg/data/logos/38136dc5ca89.png" group-title="🌴 广东频道",珠海-1
-http://113.95.145.41:8880/udp/239.77.0.155:5146
-#EXTINF:-1 tvg-id="珠海-1" tvg-name="珠海-1" tvg-logo="https://zzf.new.tg/data/logos/38136dc5ca89.png" group-title="🌴 广东频道",珠海-1
 http://home.szjim.top:4000/udp/239.77.0.155:5146
-#EXTINF:-1 tvg-id="珠海-1" tvg-name="珠海-1" tvg-logo="https://zzf.new.tg/data/logos/38136dc5ca89.png" group-title="🌴 广东频道",珠海-1
-http://113.95.145.41:8880/udp/239.77.1.230:5146
 #EXTINF:-1 tvg-id="珠海-1" tvg-name="珠海-1" tvg-logo="https://zzf.new.tg/data/logos/38136dc5ca89.png" group-title="🌴 广东频道",珠海-1
 http://net.manyee.net:18888/udp/239.77.1.230:5146
 #EXTINF:-1 tvg-id="珠海-1" tvg-name="珠海-1" tvg-logo="https://zzf.new.tg/data/logos/38136dc5ca89.png" group-title="🌴 广东频道",珠海-1
@@ -9802,8 +9592,6 @@ http://rfx2025.shunderen.top:2345/udp/239.77.0.155:5146
 #EXTINF:-1 tvg-id="珠海-1" tvg-name="珠海-1" tvg-logo="https://zzf.new.tg/data/logos/38136dc5ca89.png" group-title="🌴 广东频道",珠海-1
 http://120.196.235.42:9901/tsfile/live/1009_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="珠海2" tvg-name="珠海2" tvg-logo="https://zzf.new.tg/data/logos/7703df3e63d8.png" group-title="🌴 广东频道",珠海2
-http://113.95.145.41:8880/udp/239.77.1.231:5146
-#EXTINF:-1 tvg-id="珠海2" tvg-name="珠海2" tvg-logo="https://zzf.new.tg/data/logos/7703df3e63d8.png" group-title="🌴 广东频道",珠海2
 http://net.manyee.net:18888/udp/239.77.1.231:5146
 #EXTINF:-1 tvg-id="珠海2" tvg-name="珠海2" tvg-logo="https://zzf.new.tg/data/logos/7703df3e63d8.png" group-title="🌴 广东频道",珠海2
 http://xhyx.gz.cn:1698/udp/239.77.1.231:5146
@@ -9814,15 +9602,11 @@ http://vpn.jk960.cn:8686/udp/239.77.1.231:5146
 #EXTINF:-1 tvg-id="珠海2" tvg-name="珠海2" tvg-logo="https://zzf.new.tg/data/logos/7703df3e63d8.png" group-title="🌴 广东频道",珠海2
 http://rfx2025.shunderen.top:2345/udp/239.77.1.231:5146
 #EXTINF:-1 tvg-id="珠海2" tvg-name="珠海2" tvg-logo="https://zzf.new.tg/data/logos/7703df3e63d8.png" group-title="🌴 广东频道",珠海2
-http://113.95.145.41:8880/udp/239.77.0.154:5146
-#EXTINF:-1 tvg-id="珠海2" tvg-name="珠海2" tvg-logo="https://zzf.new.tg/data/logos/7703df3e63d8.png" group-title="🌴 广东频道",珠海2
 http://net.manyee.net:18888/udp/239.77.0.154:5146
 #EXTINF:-1 tvg-id="珠海2" tvg-name="珠海2" tvg-logo="https://zzf.new.tg/data/logos/7703df3e63d8.png" group-title="🌴 广东频道",珠海2
 http://xhyx.gz.cn:1698/udp/239.77.0.154:5146
 #EXTINF:-1 tvg-id="珠海2" tvg-name="珠海2" tvg-logo="https://zzf.new.tg/data/logos/7703df3e63d8.png" group-title="🌴 广东频道",珠海2
 http://rfx2025.shunderen.top:2345/udp/239.77.0.154:5146
-#EXTINF:-1 tvg-id="肇庆生活服务" tvg-name="肇庆生活服务" tvg-logo="https://zzf.new.tg/data/logos/b47217cfc9c9.png" group-title="🌴 广东频道",肇庆生活服务
-http://113.95.145.41:8880/udp/239.253.43.4:5146
 #EXTINF:-1 tvg-id="肇庆生活服务" tvg-name="肇庆生活服务" tvg-logo="https://zzf.new.tg/data/logos/b47217cfc9c9.png" group-title="🌴 广东频道",肇庆生活服务
 http://net.manyee.net:18888/udp/239.253.43.4:5146
 #EXTINF:-1 tvg-id="肇庆生活服务" tvg-name="肇庆生活服务" tvg-logo="https://zzf.new.tg/data/logos/b47217cfc9c9.png" group-title="🌴 广东频道",肇庆生活服务
@@ -9834,8 +9618,6 @@ http://vpn.jk960.cn:8686/udp/239.253.43.4:5146
 #EXTINF:-1 tvg-id="肇庆生活服务" tvg-name="肇庆生活服务" tvg-logo="https://zzf.new.tg/data/logos/b47217cfc9c9.png" group-title="🌴 广东频道",肇庆生活服务
 http://rfx2025.shunderen.top:2345/udp/239.253.43.4:5146
 #EXTINF:-1 tvg-id="肇庆生活服务" tvg-name="肇庆生活服务" tvg-logo="https://zzf.new.tg/data/logos/b47217cfc9c9.png" group-title="🌴 广东频道",肇庆生活服务
-http://113.95.145.41:8880/udp/239.253.43.2:5146
-#EXTINF:-1 tvg-id="肇庆生活服务" tvg-name="肇庆生活服务" tvg-logo="https://zzf.new.tg/data/logos/b47217cfc9c9.png" group-title="🌴 广东频道",肇庆生活服务
 http://xhyx.gz.cn:1698/udp/239.253.43.2:5146
 #EXTINF:-1 tvg-id="肇庆生活服务" tvg-name="肇庆生活服务" tvg-logo="https://zzf.new.tg/data/logos/b47217cfc9c9.png" group-title="🌴 广东频道",肇庆生活服务
 http://183.16.200.23:55555/udp/239.253.43.2:5146
@@ -9845,10 +9627,6 @@ http://rfx2025.shunderen.top:2345/udp/239.253.43.2:5146
 http://183.16.200.23:55555/udp/239.253.43.1:5146
 #EXTINF:-1 tvg-id="肇庆综合" tvg-name="肇庆综合" tvg-logo="https://zzf.new.tg/data/logos/54479311b42e.png" group-title="🌴 广东频道",肇庆综合
 http://home.szjim.top:4000/udp/239.253.43.1:5146
-#EXTINF:-1 tvg-id="肇庆综合" tvg-name="肇庆综合" tvg-logo="https://zzf.new.tg/data/logos/54479311b42e.png" group-title="🌴 广东频道",肇庆综合
-http://113.95.145.41:8880/udp/239.253.43.1:5146
-#EXTINF:-1 tvg-id="肇庆综合" tvg-name="肇庆综合" tvg-logo="https://zzf.new.tg/data/logos/54479311b42e.png" group-title="🌴 广东频道",肇庆综合
-http://113.95.145.41:8880/udp/239.253.43.3:5146
 #EXTINF:-1 tvg-id="肇庆综合" tvg-name="肇庆综合" tvg-logo="https://zzf.new.tg/data/logos/54479311b42e.png" group-title="🌴 广东频道",肇庆综合
 http://xhyx.gz.cn:1698/udp/239.253.43.3:5146
 #EXTINF:-1 tvg-id="肇庆综合" tvg-name="肇庆综合" tvg-logo="https://zzf.new.tg/data/logos/54479311b42e.png" group-title="🌴 广东频道",肇庆综合
@@ -9870,8 +9648,6 @@ http://vpn.jk960.cn:8686/udp/239.77.0.207:5146
 #EXTINF:-1 tvg-id="茂名公共" tvg-name="茂名公共" tvg-logo="https://zzf.new.tg/data/logos/ef40d606bc4e.png" group-title="🌴 广东频道",茂名公共
 http://rfx2025.shunderen.top:2345/udp/239.77.0.207:5146
 #EXTINF:-1 tvg-id="茂名综合" tvg-name="茂名综合" tvg-logo="https://zzf.new.tg/data/logos/6632bb7732aa.png" group-title="🌴 广东频道",茂名综合
-http://113.95.145.41:8880/udp/239.77.0.206:5146
-#EXTINF:-1 tvg-id="茂名综合" tvg-name="茂名综合" tvg-logo="https://zzf.new.tg/data/logos/6632bb7732aa.png" group-title="🌴 广东频道",茂名综合
 http://home.szjim.top:4000/udp/239.77.0.206:5146
 #EXTINF:-1 tvg-id="茂名综合" tvg-name="茂名综合" tvg-logo="https://zzf.new.tg/data/logos/6632bb7732aa.png" group-title="🌴 广东频道",茂名综合
 http://183.16.200.23:55555/udp/239.77.0.206:5146
@@ -9890,8 +9666,6 @@ http://net.manyee.net:18888/udp/239.77.0.206:5146
 #EXTINF:-1 tvg-id="茂名综合" tvg-name="茂名综合" tvg-logo="https://zzf.new.tg/data/logos/6632bb7732aa.png" group-title="🌴 广东频道",茂名综合
 http://xhyx.gz.cn:1698/udp/239.77.0.206:5146
 #EXTINF:-1 tvg-id="韶关综合" tvg-name="韶关综合" tvg-logo="https://zzf.new.tg/data/logos/5ad0bf51e4e6.png" group-title="🌴 广东频道",韶关综合
-http://113.95.145.41:8880/udp/239.77.0.116:5146
-#EXTINF:-1 tvg-id="韶关综合" tvg-name="韶关综合" tvg-logo="https://zzf.new.tg/data/logos/5ad0bf51e4e6.png" group-title="🌴 广东频道",韶关综合
 http://net.manyee.net:18888/udp/239.77.0.116:5146
 #EXTINF:-1 tvg-id="韶关综合" tvg-name="韶关综合" tvg-logo="https://zzf.new.tg/data/logos/5ad0bf51e4e6.png" group-title="🌴 广东频道",韶关综合
 http://xhyx.gz.cn:1698/udp/239.77.0.116:5146
@@ -9908,15 +9682,11 @@ http://linlian123.top:4022/udp/239.77.0.117:5146
 #EXTINF:-1 tvg-id="韶关综合" tvg-name="韶关综合" tvg-logo="https://zzf.new.tg/data/logos/5ad0bf51e4e6.png" group-title="🌴 广东频道",韶关综合
 http://home.szjim.top:4000/udp/239.77.0.117:5146
 #EXTINF:-1 tvg-id="韶关综合" tvg-name="韶关综合" tvg-logo="https://zzf.new.tg/data/logos/5ad0bf51e4e6.png" group-title="🌴 广东频道",韶关综合
-http://113.95.145.41:8880/udp/239.77.0.117:5146
-#EXTINF:-1 tvg-id="韶关综合" tvg-name="韶关综合" tvg-logo="https://zzf.new.tg/data/logos/5ad0bf51e4e6.png" group-title="🌴 广东频道",韶关综合
 http://net.manyee.net:18888/udp/239.77.0.117:5146
 #EXTINF:-1 tvg-id="韶关综合" tvg-name="韶关综合" tvg-logo="https://zzf.new.tg/data/logos/5ad0bf51e4e6.png" group-title="🌴 广东频道",韶关综合
 http://xhyx.gz.cn:1698/udp/239.77.0.117:5146
 #EXTINF:-1 tvg-id="韶关综合" tvg-name="韶关综合" tvg-logo="https://zzf.new.tg/data/logos/5ad0bf51e4e6.png" group-title="🌴 广东频道",韶关综合
 http://rfx2025.shunderen.top:2345/udp/239.77.0.117:5146
-#EXTINF:-1 tvg-id="韶关绿色生活" tvg-name="韶关绿色生活" tvg-logo="https://zzf.new.tg/data/logos/39c4ec4c5024.png" group-title="🌴 广东频道",韶关绿色生活
-http://113.95.145.41:8880/udp/239.77.0.118:5146
 #EXTINF:-1 tvg-id="韶关绿色生活" tvg-name="韶关绿色生活" tvg-logo="https://zzf.new.tg/data/logos/39c4ec4c5024.png" group-title="🌴 广东频道",韶关绿色生活
 http://xhyx.gz.cn:1698/udp/239.77.0.118:5146
 #EXTINF:-1 tvg-id="韶关绿色生活" tvg-name="韶关绿色生活" tvg-logo="https://zzf.new.tg/data/logos/39c4ec4c5024.png" group-title="🌴 广东频道",韶关绿色生活
@@ -9927,8 +9697,6 @@ http://rfx2025.shunderen.top:2345/udp/239.77.0.118:5146
 http://vpn.jk960.cn:8686/udp/239.77.0.119:5146
 #EXTINF:-1 tvg-id="韶关绿色生活" tvg-name="韶关绿色生活" tvg-logo="https://zzf.new.tg/data/logos/39c4ec4c5024.png" group-title="🌴 广东频道",韶关绿色生活
 http://183.16.200.23:55555/udp/239.77.0.119:5146
-#EXTINF:-1 tvg-id="韶关绿色生活" tvg-name="韶关绿色生活" tvg-logo="https://zzf.new.tg/data/logos/39c4ec4c5024.png" group-title="🌴 广东频道",韶关绿色生活
-http://113.95.145.41:8880/udp/239.77.0.119:5146
 #EXTINF:-1 tvg-id="韶关绿色生活" tvg-name="韶关绿色生活" tvg-logo="https://zzf.new.tg/data/logos/39c4ec4c5024.png" group-title="🌴 广东频道",韶关绿色生活
 http://home.szjim.top:4000/udp/239.77.0.119:5146
 #EXTINF:-1 tvg-id="韶关绿色生活" tvg-name="韶关绿色生活" tvg-logo="https://zzf.new.tg/data/logos/39c4ec4c5024.png" group-title="🌴 广东频道",韶关绿色生活
@@ -11721,6 +11489,8 @@ http://e1.woc.iiiya.cn:18888/rtp/239.61.2.64:8378
 http://e3.woc.iiiya.cn:18888/rtp/239.61.2.64:8378
 #EXTINF:-1 tvg-id="中国气像" tvg-name="中国气像" tvg-logo="https://zzf.new.tg/data/logos/f62ad4131d40.png" group-title="📌 其他频道",中国气像
 http://remote.jackye.site:8000/rtp/239.61.2.64:8378
+#EXTINF:-1 tvg-id="中央新影老故事" tvg-name="中央新影老故事" tvg-logo="https://zzf.new.tg/data/logos/422855bbaf92.png" group-title="📌 其他频道",中央新影老故事
+http://123.162.221.153:8000/rtp/239.16.20.133:11330
 #EXTINF:-1 tvg-id="中甲联赛HD" tvg-name="中甲联赛HD" tvg-logo="https://zzf.new.tg/data/logos/e2d04120a542.png" group-title="📌 其他频道",中甲联赛HD
 http://hsza.f3322.net:4000/rtp/238.1.79.39:4424
 #EXTINF:-1 tvg-id="中甲联赛HD" tvg-name="中甲联赛HD" tvg-logo="https://zzf.new.tg/data/logos/e2d04120a542.png" group-title="📌 其他频道",中甲联赛HD
@@ -12260,8 +12030,6 @@ http://120.198.86.186:9901/tsfile/live/1127_1.m3u8?key=txiptv&playlive=1&authid=
 #EXTINF:-1 tvg-id="广东嘉佳卡通高清" tvg-name="广东嘉佳卡通高清" tvg-logo="https://zzf.new.tg/data/logos/a4818f7e9839.png" group-title="📌 其他频道",广东嘉佳卡通高清
 http://120.198.86.186:9901/tsfile/live/1053_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="广东移动" tvg-name="广东移动" tvg-logo="https://zzf.new.tg/data/logos/lib/3c17e14b54bf.png" group-title="📌 其他频道",广东移动
-http://113.95.145.41:8880/udp/239.77.0.20:5146
-#EXTINF:-1 tvg-id="广东移动" tvg-name="广东移动" tvg-logo="https://zzf.new.tg/data/logos/lib/3c17e14b54bf.png" group-title="📌 其他频道",广东移动
 http://183.16.200.23:55555/udp/239.77.0.20:5146
 #EXTINF:-1 tvg-id="广东移动" tvg-name="广东移动" tvg-logo="https://zzf.new.tg/data/logos/lib/3c17e14b54bf.png" group-title="📌 其他频道",广东移动
 http://home.szjim.top:4000/udp/239.77.0.20:5146
@@ -12286,8 +12054,6 @@ http://home.pinkfloyd.cn:5000/rtp/238.1.78.213:7576
 #EXTINF:-1 tvg-id="广播" tvg-name="广播" group-title="📌 其他频道",广播
 http://122.5.194.152:8899/udp/239.21.2.36:5002
 #EXTINF:-1 tvg-id="广视课堂 初一" tvg-name="广视课堂 初一" tvg-logo="https://zzf.new.tg/data/logos/0d80ff9e5f0e.png" group-title="📌 其他频道",广视课堂 初一
-http://113.95.145.41:8880/udp/239.253.43.89:5146
-#EXTINF:-1 tvg-id="广视课堂 初一" tvg-name="广视课堂 初一" tvg-logo="https://zzf.new.tg/data/logos/0d80ff9e5f0e.png" group-title="📌 其他频道",广视课堂 初一
 http://net.manyee.net:18888/udp/239.253.43.89:5146
 #EXTINF:-1 tvg-id="广视课堂 初一" tvg-name="广视课堂 初一" tvg-logo="https://zzf.new.tg/data/logos/0d80ff9e5f0e.png" group-title="📌 其他频道",广视课堂 初一
 http://xhyx.gz.cn:1698/udp/239.253.43.89:5146
@@ -12297,8 +12063,6 @@ http://183.16.200.23:55555/udp/239.253.43.89:5146
 http://vpn.jk960.cn:8686/udp/239.253.43.89:5146
 #EXTINF:-1 tvg-id="广视课堂 初一" tvg-name="广视课堂 初一" tvg-logo="https://zzf.new.tg/data/logos/0d80ff9e5f0e.png" group-title="📌 其他频道",广视课堂 初一
 http://rfx2025.shunderen.top:2345/udp/239.253.43.89:5146
-#EXTINF:-1 tvg-id="广视课堂 初三" tvg-name="广视课堂 初三" tvg-logo="https://zzf.new.tg/data/logos/6f3196c8589d.png" group-title="📌 其他频道",广视课堂 初三
-http://113.95.145.41:8880/udp/239.253.43.91:5146
 #EXTINF:-1 tvg-id="广视课堂 初三" tvg-name="广视课堂 初三" tvg-logo="https://zzf.new.tg/data/logos/6f3196c8589d.png" group-title="📌 其他频道",广视课堂 初三
 http://net.manyee.net:18888/udp/239.253.43.91:5146
 #EXTINF:-1 tvg-id="广视课堂 初三" tvg-name="广视课堂 初三" tvg-logo="https://zzf.new.tg/data/logos/6f3196c8589d.png" group-title="📌 其他频道",广视课堂 初三
@@ -12311,8 +12075,6 @@ http://net.manyee.net:18888/udp/239.253.43.90:5146
 http://xhyx.gz.cn:1698/udp/239.253.43.90:5146
 #EXTINF:-1 tvg-id="广视课堂 初二" tvg-name="广视课堂 初二" tvg-logo="https://zzf.new.tg/data/logos/b635c478117f.png" group-title="📌 其他频道",广视课堂 初二
 http://rfx2025.shunderen.top:2345/udp/239.253.43.90:5146
-#EXTINF:-1 tvg-id="广视课堂 小学一" tvg-name="广视课堂 小学一" tvg-logo="https://zzf.new.tg/data/logos/d5e4d1d91e04.png" group-title="📌 其他频道",广视课堂 小学一
-http://113.95.145.41:8880/udp/239.253.43.76:5146
 #EXTINF:-1 tvg-id="广视课堂 小学一" tvg-name="广视课堂 小学一" tvg-logo="https://zzf.new.tg/data/logos/d5e4d1d91e04.png" group-title="📌 其他频道",广视课堂 小学一
 http://linlian123.top:4022/udp/239.253.43.76:5146
 #EXTINF:-1 tvg-id="广视课堂 小学一" tvg-name="广视课堂 小学一" tvg-logo="https://zzf.new.tg/data/logos/d5e4d1d91e04.png" group-title="📌 其他频道",广视课堂 小学一
@@ -12338,8 +12100,6 @@ http://vpn.jk960.cn:8686/udp/239.253.43.77:5146
 #EXTINF:-1 tvg-id="广视课堂 小学二" tvg-name="广视课堂 小学二" tvg-logo="https://zzf.new.tg/data/logos/a5c830cc694a.png" group-title="📌 其他频道",广视课堂 小学二
 http://rfx2025.shunderen.top:2345/udp/239.253.43.77:5146
 #EXTINF:-1 tvg-id="广视课堂 小学五" tvg-name="广视课堂 小学五" tvg-logo="https://zzf.new.tg/data/logos/d56a216148c6.png" group-title="📌 其他频道",广视课堂 小学五
-http://113.95.145.41:8880/udp/239.253.43.80:5146
-#EXTINF:-1 tvg-id="广视课堂 小学五" tvg-name="广视课堂 小学五" tvg-logo="https://zzf.new.tg/data/logos/d56a216148c6.png" group-title="📌 其他频道",广视课堂 小学五
 http://xhyx.gz.cn:1698/udp/239.253.43.80:5146
 #EXTINF:-1 tvg-id="广视课堂 小学五" tvg-name="广视课堂 小学五" tvg-logo="https://zzf.new.tg/data/logos/d56a216148c6.png" group-title="📌 其他频道",广视课堂 小学五
 http://rfx2025.shunderen.top:2345/udp/239.253.43.80:5146
@@ -12349,8 +12109,6 @@ http://net.manyee.net:18888/udp/239.253.43.81:5146
 http://xhyx.gz.cn:1698/udp/239.253.43.81:5146
 #EXTINF:-1 tvg-id="广视课堂 小学六" tvg-name="广视课堂 小学六" tvg-logo="https://zzf.new.tg/data/logos/76b4f4378d15.png" group-title="📌 其他频道",广视课堂 小学六
 http://rfx2025.shunderen.top:2345/udp/239.253.43.81:5146
-#EXTINF:-1 tvg-id="广视课堂 小学四" tvg-name="广视课堂 小学四" tvg-logo="https://zzf.new.tg/data/logos/a4d476c807b5.png" group-title="📌 其他频道",广视课堂 小学四
-http://113.95.145.41:8880/udp/239.253.43.79:5146
 #EXTINF:-1 tvg-id="广视课堂 小学四" tvg-name="广视课堂 小学四" tvg-logo="https://zzf.new.tg/data/logos/a4d476c807b5.png" group-title="📌 其他频道",广视课堂 小学四
 http://net.manyee.net:18888/udp/239.253.43.79:5146
 #EXTINF:-1 tvg-id="广视课堂 小学四" tvg-name="广视课堂 小学四" tvg-logo="https://zzf.new.tg/data/logos/a4d476c807b5.png" group-title="📌 其他频道",广视课堂 小学四
@@ -12363,8 +12121,6 @@ http://xhyx.gz.cn:1698/udp/239.253.43.92:5146
 http://vpn.jk960.cn:8686/udp/239.253.43.92:5146
 #EXTINF:-1 tvg-id="广视课堂 高一" tvg-name="广视课堂 高一" tvg-logo="https://zzf.new.tg/data/logos/dc8ceec8e309.png" group-title="📌 其他频道",广视课堂 高一
 http://rfx2025.shunderen.top:2345/udp/239.253.43.92:5146
-#EXTINF:-1 tvg-id="广视课堂 高二" tvg-name="广视课堂 高二" tvg-logo="https://zzf.new.tg/data/logos/ae627ff78c7f.png" group-title="📌 其他频道",广视课堂 高二
-http://113.95.145.41:8880/udp/239.253.43.93:5146
 #EXTINF:-1 tvg-id="广视课堂 高二" tvg-name="广视课堂 高二" tvg-logo="https://zzf.new.tg/data/logos/ae627ff78c7f.png" group-title="📌 其他频道",广视课堂 高二
 http://net.manyee.net:18888/udp/239.253.43.93:5146
 #EXTINF:-1 tvg-id="广视课堂 高二" tvg-name="广视课堂 高二" tvg-logo="https://zzf.new.tg/data/logos/ae627ff78c7f.png" group-title="📌 其他频道",广视课堂 高二
